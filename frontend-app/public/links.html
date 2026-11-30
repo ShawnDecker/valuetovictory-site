@@ -14,11 +14,11 @@
   <link rel="manifest" href="/site.webmanifest" />
   <meta property="og:title" content="Value to Victory" />
   <meta property="og:description" content="Free 5-minute value assessment, the book, and coaching with Shawn E. Decker." />
-  <meta property="og:image" content="https://valuetovictory.com/og-links.jpg" />
+  <meta property="og:image" content="https://valuetovictory.com/og-links-v3.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://valuetovictory.com/og-links.jpg" />
+  <meta name="twitter:image" content="https://valuetovictory.com/og-links-v3.jpg" />
   <meta property="og:url" content="https://valuetovictory.com/links" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -111,6 +111,25 @@
 
     .section-label { margin: 22px 4px 2px; font: 700 11px/1 'Inter', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #8d8676; }
 
+
+    /* Which step are you on? */
+    .steps { display: grid; gap: 12px; margin-top: 4px; }
+    .step { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 16px 14px;
+      box-shadow: 0 1px 2px rgba(16,21,33,.04), 0 6px 18px rgba(16,21,33,.06); }
+    .step-head { display: flex; align-items: center; gap: 10px; }
+    .step-num { flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+      background: var(--navy); color: var(--gold); font: 800 14px/1 'Montserrat', sans-serif; }
+    .step h2 { margin: 0; font: 800 17px/1.2 'Montserrat', sans-serif; color: var(--navy); }
+    .step .for { margin: 8px 0 6px; font: italic 600 16px/1.3 'Cormorant Garamond', Georgia, serif; color: #8a6a1c; }
+    .step ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+    .step li { position: relative; padding-left: 24px; font-size: 14.5px; line-height: 1.4; color: var(--ink); }
+    .step li::before { content: ""; position: absolute; left: 2px; top: 4px; width: 14px; height: 14px; border-radius: 50%;
+      background: var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a1322' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/9px no-repeat; }
+    a.btn.mini { min-height: 0; margin-top: 12px; padding: 10px 14px; border-radius: 12px; justify-content: space-between;
+      background: var(--navy); border-color: var(--navy); color: #fff; font: 700 14px/1.2 'Inter', sans-serif; box-shadow: none; }
+    a.btn.mini .arrow { color: var(--gold); margin-left: 8px; }
+    .step.featured { border-color: var(--gold); box-shadow: 0 10px 26px rgba(217,154,28,.18); }
+
     footer { text-align: center; margin-top: 30px; font-size: 13px; color: var(--muted); }
     footer .sig { display: block; margin-bottom: 8px; font: italic 600 17px 'Cormorant Garamond', Georgia, serif; color: #8d8676; }
     footer a { color: var(--muted); }
@@ -129,7 +148,7 @@
       <img class="crest" src="/brand/vtv-crest-gold.png" alt="" width="44" height="67" />
     </div>
     <h1>Shawn E. Decker</h1>
-    <p class="role">Author &middot; Speaker &middot; Founder</p>
+    <p class="role">Coach &middot; Author &middot; Speaker &middot; AI Integration</p>
     <p class="tag">See where your time and value are leaking &mdash; and fix it.</p>
   </header>
 
@@ -140,6 +159,29 @@
         <span class="txt"><span class="badge">Start here &middot; Free</span><strong>Take the Free Assessment</strong><span>5 minutes &middot; your P.I.N.K. value score</span></span>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
+
+
+      <div class="section-label">Which step are you on?</div>
+      <div class="steps">
+        <section class="step featured" aria-labelledby="step1">
+          <div class="step-head"><span class="step-num">1</span><h2 id="step1">Free Assessment</h2></div>
+          <p class="for">For you if you&hellip;</p>
+          <ul><li>Want an honest read, not more opinions</li><li>Want a clear place to start, fast</li><li>Want to see where your time and value leak</li></ul>
+          <a class="btn mini" data-link="step-assessment" href="https://assessment.valuetovictory.com/join">Take the free assessment<span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        </section>
+        <section class="step" aria-labelledby="step2">
+          <div class="step-head"><span class="step-num">2</span><h2 id="step2">Membership</h2></div>
+          <p class="for">Solo or as a couple, if you&hellip;</p>
+          <ul><li>Want progress you can track</li><li>Need a rhythm that keeps you consistent</li><li>Want it all in one place, not five apps</li><li>Want to grow together as a couple, with shared reports</li></ul>
+          <a class="btn mini" data-link="step-membership" href="https://assessment.valuetovictory.com/pricing">See membership &middot; from $29/mo<span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        </section>
+        <section class="step" aria-labelledby="step3">
+          <div class="step-head"><span class="step-num">3</span><h2 id="step3">Coaching</h2></div>
+          <p class="for">Excel if you&hellip;</p>
+          <ul><li>Want someone who tells you the truth</li><li>Want accountability from a person, not an app</li><li>Want a plan built around your life and business</li></ul>
+          <a class="btn mini" data-link="step-coaching" href="https://assessment.valuetovictory.com/consult">Book a call with Shawn<span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        </section>
+      </div>
 
       <div class="section-label">Books</div>
       <a class="btn" data-link="loav-list" href="https://valuetovictory.com/loav">

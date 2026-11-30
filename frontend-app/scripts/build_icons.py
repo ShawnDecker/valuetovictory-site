@@ -97,7 +97,7 @@ def tiny_icon(size):
     return img.resize((size, size), Image.LANCZOS)
 
 
-def og_card(lines, sub, label, out_dir=None):
+def og_card(lines, sub, label, out_dir=None, ladder=None):
     """1200x630 share card: crest + name block, serif headline (list of (text, gold?)), sub line, URL pill, headshot right."""
     W, H = 1200, 630
     S = 2
@@ -121,7 +121,7 @@ def og_card(lines, sub, label, out_dir=None):
     x = 110
     d.text((x + c.width + 36, 120), "SHAWN E. DECKER", font=ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 36),
            fill=GOLD_SOFT + (255,))
-    d.text((x + c.width + 36, 162), "Coach · Author · Speaker", font=ImageFont.truetype(str(FONTS / "segoeui.ttf"), 34),
+    d.text((x + c.width + 36, 162), "Coach · Author · Speaker · AI Integration", font=ImageFont.truetype(str(FONTS / "segoeui.ttf"), 34),
            fill=(200, 210, 228, 255))
     d.rectangle([x, 336, x + 120, 342], fill=GOLD + (255,))
     # headline: largest size that fits 1180px wide and the vertical band 360..(sub)
@@ -138,8 +138,25 @@ def og_card(lines, sub, label, out_dir=None):
         d.text((x, y), t, font=f, fill=(GOLD if gold else (255, 255, 255)) + (255,))
         y += lh
     y += 30
-    d.text((x, y), sub, font=ImageFont.truetype(str(FONTS / "segoeui.ttf"), 46), fill=(214, 222, 236, 255))
-    pill_y = y + 100
+    if ladder:
+        # numbered steps: (title, descriptor)
+        tf = ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 42)
+        df = ImageFont.truetype(str(FONTS / "segoeui.ttf"), 38)
+        nf = ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 30)
+        for i, (title, desc) in enumerate(ladder, 1):
+            r = 26
+            cx, cy = x + r, y + 30
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=GOLD + (255,))
+            nw = d.textlength(str(i), font=nf)
+            d.text((cx - nw / 2, cy - 21), str(i), font=nf, fill=NAVY_OUT + (255,))
+            d.text((x + 2 * r + 22, y + 2), title, font=tf, fill=(255, 255, 255, 255))
+            tw = d.textlength(title, font=tf)
+            d.text((x + 2 * r + 22 + tw + 18, y + 6), desc, font=df, fill=(190, 202, 222, 255))
+            y += 74
+        pill_y = y + 26
+    else:
+        d.text((x, y), sub, font=ImageFont.truetype(str(FONTS / "segoeui.ttf"), 46), fill=(214, 222, 236, 255))
+        pill_y = y + 100
     url = ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 34)
     tw = d.textlength(label, font=url)
     d.rounded_rectangle([x, pill_y, x + tw + 64, pill_y + 76], radius=38, fill=GOLD + (255,))
@@ -152,9 +169,12 @@ def og_card(lines, sub, label, out_dir=None):
     return base.resize((W, H), Image.LANCZOS).convert("RGB")
 
 
+LADDER = [("Free Assessment", "see where your value leaks"), ("Membership", "for those ready to go further"), ("Coaching", "for those who want to excel")]
+
+
 def og_links():
-    return og_card([("Value to", False), ("Victory", True)], "Free assessment · The book · Coaching",
-                   "valuetovictory.com/links")
+    return og_card([("Value to", False), ("Victory", True)], "", "valuetovictory.com/links",
+                   ladder=LADDER)
 
 
 def main():
@@ -168,13 +188,13 @@ def main():
     app_icon(512).save(ROOT / "icon-512.png", optimize=True)
     # maskable: keep the crest inside the 80% safe circle
     app_icon(512, crest_h=0.62, ring=False).save(ROOT / "icon-maskable-512.png", optimize=True)
-    og_links().save(ROOT / "og-links.jpg", quality=88, optimize=True, progressive=True)
-    og_card([("Value to", False), ("Victory", True)], "Free assessment · The book · Coaching",
-            "valuetovictory.com").save(ROOT / "og-home.jpg", quality=88, optimize=True, progressive=True)
+    og_links().save(ROOT / "og-links-v3.jpg", quality=88, optimize=True, progressive=True)
+    og_card([("Value to", False), ("Victory", True)], "", "valuetovictory.com",
+            ladder=LADDER).save(ROOT / "og-home-v3.jpg", quality=88, optimize=True, progressive=True)
     # assessment.valuetovictory.com card (copied into the vtv-assessment repo)
     og_card([("You Are Not Broke.", False), ("You Are Mispricing", False), ("Your Life.", True)],
             "Free 5-minute value score", "Run your free score  →").save(
-        ROOT / "og-assessment.jpg", quality=88, optimize=True, progressive=True)
+        ROOT / "og-assessment-v2.jpg", quality=88, optimize=True, progressive=True)
     (ROOT / "site.webmanifest").write_text("""{
   "name": "Value to Victory",
   "short_name": "VTV",
