@@ -121,7 +121,7 @@ def og_card(lines, sub, label, out_dir=None):
     x = 110
     d.text((x + c.width + 36, 120), "SHAWN E. DECKER", font=ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 36),
            fill=GOLD_SOFT + (255,))
-    d.text((x + c.width + 36, 162), "Coach · Author · Speaker", font=ImageFont.truetype(str(FONTS / "segoeui.ttf"), 34),
+    d.text((x + c.width + 36, 162), "Coach · Author · Speaker · AI Integration", font=ImageFont.truetype(str(FONTS / "segoeui.ttf"), 34),
            fill=(200, 210, 228, 255))
     d.rectangle([x, 336, x + 120, 342], fill=GOLD + (255,))
     # headline: largest size that fits 1180px wide and the vertical band 360..(sub)
@@ -168,13 +168,13 @@ def main():
     app_icon(512).save(ROOT / "icon-512.png", optimize=True)
     # maskable: keep the crest inside the 80% safe circle
     app_icon(512, crest_h=0.62, ring=False).save(ROOT / "icon-maskable-512.png", optimize=True)
-    og_links().save(ROOT / "og-links.jpg", quality=88, optimize=True, progressive=True)
+    og_links().save(ROOT / "og-links-v2.jpg", quality=88, optimize=True, progressive=True)
     og_card([("Value to", False), ("Victory", True)], "Free assessment · The book · Coaching",
-            "valuetovictory.com").save(ROOT / "og-home.jpg", quality=88, optimize=True, progressive=True)
+            "valuetovictory.com").save(ROOT / "og-home-v2.jpg", quality=88, optimize=True, progressive=True)
     # assessment.valuetovictory.com card (copied into the vtv-assessment repo)
     og_card([("You Are Not Broke.", False), ("You Are Mispricing", False), ("Your Life.", True)],
             "Free 5-minute value score", "Run your free score  →").save(
-        ROOT / "og-assessment.jpg", quality=88, optimize=True, progressive=True)
+        ROOT / "og-assessment-v2.jpg", quality=88, optimize=True, progressive=True)
     (ROOT / "site.webmanifest").write_text("""{
   "name": "Value to Victory",
   "short_name": "VTV",
