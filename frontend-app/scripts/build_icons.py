@@ -97,11 +97,11 @@ def tiny_icon(size):
     return img.resize((size, size), Image.LANCZOS)
 
 
-def og_links():
+def og_card(lines, sub, label, out_dir=None):
+    """1200x630 share card: crest + name block, serif headline (list of (text, gold?)), sub line, URL pill, headshot right."""
     W, H = 1200, 630
     S = 2
     img = radial_bg((W * S, H * S), cy=0.35).convert("RGBA")
-    # headshot on the right, faded into navy
     hs = Image.open(HEADSHOT).convert("RGB")
     ph = H * S
     hs = hs.resize((ph, ph), Image.LANCZOS).convert("RGBA")
@@ -112,34 +112,49 @@ def og_links():
         md.line([(x, 0), (x, ph)], fill=int(255 * (x / fade) ** 1.6))
     hs.putalpha(mask)
     img.alpha_composite(hs, (W * S - ph, 0))
+    base = img
+    img = Image.new("RGBA", base.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    # gold rule top + bottom
-    d.rectangle([0, 0, W * S, 8], fill=GOLD + (255,))
-    d.rectangle([0, H * S - 8, W * S, H * S], fill=GOLD + (255,))
-    # crest
     ch = 230
     c = crest.resize((int(crest.width * ch / crest.height), ch), Image.LANCZOS)
     img.alpha_composite(c, (110, 90))
-    serif_b = ImageFont.truetype(str(FONTS / "georgiab.ttf"), 136)
-    sans_b = ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 36)
-    sans = ImageFont.truetype(str(FONTS / "segoeui.ttf"), 46)
-    url = ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 34)
     x = 110
-    d.text((x + c.width + 36, 120), "SHAWN E. DECKER", font=sans_b, fill=GOLD_SOFT + (255,))
+    d.text((x + c.width + 36, 120), "SHAWN E. DECKER", font=ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 36),
+           fill=GOLD_SOFT + (255,))
     d.text((x + c.width + 36, 162), "Coach · Author · Speaker", font=ImageFont.truetype(str(FONTS / "segoeui.ttf"), 34),
            fill=(200, 210, 228, 255))
-    d.text((x, 360), "Value to", font=serif_b, fill=(255, 255, 255, 255))
-    d.text((x, 500), "Victory", font=serif_b, fill=GOLD + (255,))
-    d.text((x, 690), "Free assessment · The book · Coaching", font=sans, fill=(214, 222, 236, 255))
-    # URL pill
-    pill_y = 790
-    label = "valuetovictory.com/links"
+    d.rectangle([x, 336, x + 120, 342], fill=GOLD + (255,))
+    # headline: largest size that fits 1180px wide and the vertical band 360..(sub)
+    max_w, band = 1180, 330 if len(lines) <= 2 else 330
+    size = 136 if len(lines) <= 2 else 104
+    while True:
+        f = ImageFont.truetype(str(FONTS / "georgiab.ttf"), size)
+        if max(d.textlength(t, font=f) for t, _ in lines) <= max_w:
+            break
+        size -= 4
+    y = 360
+    lh = int(size * 1.03)
+    for t, gold in lines:
+        d.text((x, y), t, font=f, fill=(GOLD if gold else (255, 255, 255)) + (255,))
+        y += lh
+    y += 30
+    d.text((x, y), sub, font=ImageFont.truetype(str(FONTS / "segoeui.ttf"), 46), fill=(214, 222, 236, 255))
+    pill_y = y + 100
+    url = ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 34)
     tw = d.textlength(label, font=url)
     d.rounded_rectangle([x, pill_y, x + tw + 64, pill_y + 76], radius=38, fill=GOLD + (255,))
     d.text((x + 32, pill_y + 15), label, font=url, fill=NAVY_OUT + (255,))
-    # second gold rule detail under name block
-    d.rectangle([x, 336, x + 120, 342], fill=GOLD + (255,))
-    return img.resize((W, H), Image.LANCZOS).convert("RGB")
+    top, bot = img.getbbox()[1], img.getbbox()[3]
+    base.alpha_composite(img, (0, (H * S - (bot - top)) // 2 - top))
+    bd = ImageDraw.Draw(base)
+    bd.rectangle([0, 0, W * S, 8], fill=GOLD + (255,))
+    bd.rectangle([0, H * S - 8, W * S, H * S], fill=GOLD + (255,))
+    return base.resize((W, H), Image.LANCZOS).convert("RGB")
+
+
+def og_links():
+    return og_card([("Value to", False), ("Victory", True)], "Free assessment · The book · Coaching",
+                   "valuetovictory.com/links")
 
 
 def main():
@@ -154,6 +169,12 @@ def main():
     # maskable: keep the crest inside the 80% safe circle
     app_icon(512, crest_h=0.62, ring=False).save(ROOT / "icon-maskable-512.png", optimize=True)
     og_links().save(ROOT / "og-links.jpg", quality=88, optimize=True, progressive=True)
+    og_card([("Value to", False), ("Victory", True)], "Free assessment · The book · Coaching",
+            "valuetovictory.com").save(ROOT / "og-home.jpg", quality=88, optimize=True, progressive=True)
+    # assessment.valuetovictory.com card (copied into the vtv-assessment repo)
+    og_card([("You Are Not Broke.", False), ("You Are Mispricing", False), ("Your Life.", True)],
+            "Free 5-minute value score", "Run your free score  →").save(
+        ROOT / "og-assessment.jpg", quality=88, optimize=True, progressive=True)
     (ROOT / "site.webmanifest").write_text("""{
   "name": "Value to Victory",
   "short_name": "VTV",
