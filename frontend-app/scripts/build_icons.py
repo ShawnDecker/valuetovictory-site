@@ -169,7 +169,7 @@ def og_card(lines, sub, label, out_dir=None, ladder=None):
     return base.resize((W, H), Image.LANCZOS).convert("RGB")
 
 
-LADDER = [("Free Assessment", "see where your value leaks"), ("Membership", "for those ready to go further"), ("Coaching", "for those who want to excel")]
+LADDER = [("Free Assessment", "see where your value leaks"), ("Membership", "solo or as a couple"), ("Coaching", "for those who want to excel")]
 
 
 def og_links():
@@ -188,9 +188,9 @@ def main():
     app_icon(512).save(ROOT / "icon-512.png", optimize=True)
     # maskable: keep the crest inside the 80% safe circle
     app_icon(512, crest_h=0.62, ring=False).save(ROOT / "icon-maskable-512.png", optimize=True)
-    og_links().save(ROOT / "og-links-v3.jpg", quality=88, optimize=True, progressive=True)
+    og_links().save(ROOT / "og-links-v4.jpg", quality=88, optimize=True, progressive=True)
     og_card([("Value to", False), ("Victory", True)], "", "valuetovictory.com",
-            ladder=LADDER).save(ROOT / "og-home-v3.jpg", quality=88, optimize=True, progressive=True)
+            ladder=LADDER).save(ROOT / "og-home-v4.jpg", quality=88, optimize=True, progressive=True)
     # assessment.valuetovictory.com card (copied into the vtv-assessment repo)
     og_card([("You Are Not Broke.", False), ("You Are Mispricing", False), ("Your Life.", True)],
             "Free 5-minute value score", "Run your free score  →").save(
