@@ -69,7 +69,7 @@ const Resources = () => {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className={`inline-flex items-center gap-2 mb-6 transition-all duration-600 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}>
             <div className="w-8 h-[2px] bg-[var(--gold)]" />
-            <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold)]">Free Tools</span>
+            <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold-text)]">Free Tools</span>
             <div className="w-8 h-[2px] bg-[var(--gold)]" />
           </div>
 
@@ -90,15 +90,15 @@ const Resources = () => {
               className={`group bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-500 hover:-translate-y-1 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-12 opacity-0'}`}
               style={{ transitionDelay: `${300 + index * 80}ms` }}
             >
-              <div className="w-12 h-12 bg-[var(--gold)]/10 rounded-xl flex items-center justify-center mb-4 text-[var(--gold)] group-hover:bg-[var(--gold)] group-hover:text-black transition-all duration-300">
+              <div className="w-12 h-12 bg-[var(--gold)]/10 rounded-xl flex items-center justify-center mb-4 text-[var(--gold-text)] group-hover:bg-[var(--gold)] group-hover:text-black transition-all duration-300">
                 {resource.icon}
               </div>
-              <div className="text-xs text-[var(--gold)] font-semibold mb-2">{resource.type}</div>
-              <h4 className="text-lg font-bold text-black mb-2 group-hover:text-[var(--gold)] transition-colors">{resource.title}</h4>
+              <div className="text-xs text-[var(--gold-text)] font-semibold mb-2">{resource.type}</div>
+              <h4 className="text-lg font-bold text-black mb-2 group-hover:text-[var(--gold-text)] transition-colors">{resource.title}</h4>
               <p className="text-sm text-[var(--text-body)] mb-5">{resource.description}</p>
               <button
                 onClick={() => go(VTV.assessment)}
-                className="inline-flex items-center gap-2 text-sm font-semibold text-black group-hover:text-[var(--gold)] transition-colors"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-black group-hover:text-[var(--gold-text)] transition-colors"
               >
                 <Download className="w-4 h-4" />
                 Open the free tool
@@ -115,7 +115,7 @@ const Resources = () => {
               <p className="text-white/70">Free tools, templates, and insights — delivered to your inbox.</p>
             </div>
             <form onSubmit={handleEmailSubmit} className="flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3 w-full min-w-0">
-              <input
+              <input aria-label="Email address"
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}

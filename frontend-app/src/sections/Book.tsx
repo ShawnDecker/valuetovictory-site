@@ -53,7 +53,7 @@ const Book = () => {
             <div {...fade(100)}>
               <div className="inline-flex items-center gap-2 mb-6">
                 <div className="w-8 h-[2px] bg-[var(--gold)]" />
-                <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold)]">Books</span>
+                <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold-text)]">Books</span>
               </div>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-black mb-3">Running From Miracles</h2>
               <p className="text-lg font-semibold text-[var(--text-body)] mb-6">It&rsquo;s Time to Come Home &middot; Shawn E. Decker</p>
@@ -93,7 +93,7 @@ const Book = () => {
                     href={s.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-gray-300 text-black hover:border-[var(--gold)] hover:text-[var(--gold)] transition-colors"
+                    className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-gray-300 text-black hover:border-[var(--gold)] hover:text-[var(--gold-text)] transition-colors"
                   >
                     {s.name} <ExternalLink className="w-4 h-4" />
                   </a>

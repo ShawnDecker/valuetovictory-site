@@ -57,11 +57,11 @@ const Products = () => {
       description: "The foundational guide to understanding value through the P.I.N.K. framework.",
       price: 17.77,
       type: "digital",
-      format: "Digital book · releases December 1, 2026",
+      format: "Digital book · out now",
       category: "Foundation",
       features: ["Complete P.I.N.K. framework", "Author's success story", "5 core principles", "Action steps", "Reflection questions"],
       image: "/product-book.png",
-      preorder: "https://shawnedecker.com/books.html"
+      preorder: "/loav?utm_source=valuetovictory&utm_medium=site&utm_content=products-card"
     },
     {
       id: 2,
@@ -170,7 +170,7 @@ const Products = () => {
       type: "membership",
       format: "Monthly membership",
       category: "Membership",
-      features: ["The Lost Art of Value, with early access November 1, 2026", "1 coaching session a month (1 hr personal or 30 min real estate)", "20% off real estate and personal coaching", "VIP Mastermind group", "Direct author access", "Every member workbook and the Running From Miracles audiobook"],
+      features: ["The Lost Art of Value, included", "1 coaching session a month (1 hr personal or 30 min real estate)", "20% off real estate and personal coaching", "VIP Mastermind group", "Direct author access", "Every member workbook and the Running From Miracles audiobook"],
       image: "/product-book.png",
       ctaLabel: "Go VIP · $497/mo",
       ctaHref: VTV.joinVip,
@@ -198,7 +198,7 @@ const Products = () => {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className={`inline-flex items-center gap-2 mb-6 transition-all duration-600 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}>
             <div className="w-8 h-[2px] bg-[var(--gold)]" />
-            <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold)]">Products</span>
+            <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold-text)]">Products</span>
             <div className="w-8 h-[2px] bg-[var(--gold)]" />
           </div>
 
@@ -207,7 +207,7 @@ const Products = () => {
           </h2>
 
           <p className={`text-lg text-[var(--text-body)] transition-all duration-600 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`} style={{ transitionDelay: '200ms' }}>
-            Member workbooks are <span className="font-semibold text-black">included with your membership</span>. <em>The Lost Art of Value</em> is included with annual and Victory VIP plans, with early access November 1; monthly members can pre-order it for $17.77. Three workbooks are ready now; the rest are in development and arrive free when they ship.
+            Member workbooks are <span className="font-semibold text-black">included with your membership</span>. <em>The Lost Art of Value</em> is included with annual and Victory VIP plans, and anyone can order it today for $17.77. Three workbooks are ready now; the rest are in development and arrive free when they ship.
           </p>
         </div>
 
@@ -227,13 +227,13 @@ const Products = () => {
                   <ul className="space-y-2 mb-8">
                     {product.features.map((feature, i) => (
                       <li key={i} className="flex items-center gap-2 text-white/80">
-                        <Check className="w-5 h-5 text-[var(--gold)]" />
+                        <Check className="w-5 h-5 text-[var(--gold-text)]" />
                         {feature}
                       </li>
                     ))}
                   </ul>
                   <div className="flex items-center gap-4">
-                    <span className="text-4xl font-bold text-[var(--gold)]">${product.price}{product.period && <span className="text-xl text-white/60">{product.period}</span>}</span>
+                    <span className="text-4xl font-bold text-[var(--gold-text)]">${product.price}{product.period && <span className="text-xl text-white/60">{product.period}</span>}</span>
                     {product.originalPrice !== undefined && (
                       <>
                         <span className="text-xl text-white/50 line-through">${product.originalPrice}</span>
@@ -276,7 +276,7 @@ const Products = () => {
                 )}
                 {product.preorder && (
                   <div className="absolute top-4 left-4 bg-[var(--gold)] text-black px-3 py-1 rounded-full text-xs font-semibold">
-                    Pre-order
+                    Out now
                   </div>
                 )}
                 <div className="absolute top-4 right-4 bg-black/70 text-white px-3 py-1 rounded-full text-xs flex items-center gap-1">
@@ -286,15 +286,15 @@ const Products = () => {
               </div>
               
               <div className="p-6">
-                <div className="text-xs text-[var(--gold)] font-semibold uppercase mb-2">{product.category}</div>
-                <h3 className="text-xl font-bold text-black mb-2 group-hover:text-[var(--gold)] transition-colors">{product.name}</h3>
+                <div className="text-xs text-[var(--gold-text)] font-semibold uppercase mb-2">{product.category}</div>
+                <h3 className="text-xl font-bold text-black mb-2 group-hover:text-[var(--gold-text)] transition-colors">{product.name}</h3>
                 <p className="text-[var(--text-body)] text-sm mb-4 line-clamp-2">{product.description}</p>
                 
                 {product.preorder ? (
                   <>
                     <div className="flex items-center gap-2 mb-4">
-                      <span className="text-base font-bold text-[var(--gold)]">${product.price}</span>
-                      <span className="text-sm text-[var(--text-body)]">releases Dec 1, 2026</span>
+                      <span className="text-base font-bold text-[var(--gold-text)]">${product.price}</span>
+                      <span className="text-sm text-[var(--text-body)]">out now</span>
                       <span className="text-sm text-[var(--text-body)] ml-auto">included with annual and VIP</span>
                     </div>
 
@@ -302,14 +302,14 @@ const Products = () => {
                       href={product.preorder}
                       className="w-full py-3 bg-[var(--gold)] text-black rounded-xl font-semibold hover:bg-black hover:text-white transition-all duration-300 flex items-center justify-center gap-2"
                     >
-                      Pre-order for ${product.price}
+                      Order today · ${product.price}
                       <ArrowRight className="w-4 h-4" />
                     </a>
                   </>
                 ) : (
                   <>
                     <div className="flex items-center gap-2 mb-4">
-                      <span className="text-base font-bold text-[var(--gold)]">Included</span>
+                      <span className="text-base font-bold text-[var(--gold-text)]">Included</span>
                       <span className="text-sm text-[var(--text-body)]">with membership</span>
                       {product.originalPrice !== undefined && <span className="text-sm text-[var(--text-body)] line-through ml-auto">${product.originalPrice} value</span>}
                     </div>
@@ -341,19 +341,19 @@ const Products = () => {
                 <img src={selectedProduct.image} alt={selectedProduct.name} className="rounded-xl" />
                 <div>
                   <p className="text-[var(--text-body)] mb-4">{selectedProduct.description}</p>
-                  <div className="text-sm text-[var(--gold)] font-semibold mb-4">{selectedProduct.format}</div>
+                  <div className="text-sm text-[var(--gold-text)] font-semibold mb-4">{selectedProduct.format}</div>
                   
                   <ul className="space-y-2 mb-6">
                     {selectedProduct.features.map((feature, i) => (
                       <li key={i} className="flex items-center gap-2 text-sm">
-                        <Check className="w-4 h-4 text-[var(--gold)]" />
+                        <Check className="w-4 h-4 text-[var(--gold-text)]" />
                         {feature}
                       </li>
                     ))}
                   </ul>
 
                   <div className="flex items-center gap-3 mb-6">
-                    <span className="text-lg font-bold text-[var(--gold)]">Included</span>
+                    <span className="text-lg font-bold text-[var(--gold-text)]">Included</span>
                     <span className="text-sm text-[var(--text-body)]">with membership</span>
                     {selectedProduct.originalPrice !== undefined && <span className="text-sm text-[var(--text-body)] line-through ml-auto">${selectedProduct.originalPrice} value</span>}
                   </div>

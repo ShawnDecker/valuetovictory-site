@@ -68,7 +68,7 @@ const AISkills = () => {
         <div {...fade(100, "max-w-4xl mx-auto bg-white border border-[var(--border-light)] divide-y divide-[var(--border-light)]")}>
           {LEVELS.map((l) => (
             <div key={l.level} className="flex items-start sm:items-center gap-4 px-5 sm:px-6 py-4">
-              <div className="w-10 h-10 rounded-sm bg-[#14161a] text-[var(--gold)] flex items-center justify-center flex-shrink-0 [&>svg]:w-5 [&>svg]:h-5">{l.icon}</div>
+              <div className="w-10 h-10 rounded-sm bg-[#14161a] text-[var(--gold-text)] flex items-center justify-center flex-shrink-0 [&>svg]:w-5 [&>svg]:h-5">{l.icon}</div>
               <div className="flex-1 sm:flex sm:items-baseline sm:gap-4">
                 <h3 className="text-lg text-black sm:w-48 flex-shrink-0">{l.level}</h3>
                 <p className="md:hidden text-xs font-semibold uppercase tracking-[0.14em] text-[var(--burgundy)] mb-1">{l.plan}</p>

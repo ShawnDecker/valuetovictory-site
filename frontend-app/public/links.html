@@ -109,7 +109,7 @@
     .arrow svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; display: block; }
     .primary .arrow { color: var(--navy); }
 
-    .section-label { margin: 22px 4px 2px; font: 700 11px/1 'Inter', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #8d8676; }
+    .section-label { margin: 22px 4px 2px; font: 700 11px/1 'Inter', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #6b6456; }
 
 
     /* Which step are you on? */
@@ -130,8 +130,17 @@
     a.btn.mini .arrow { color: var(--gold); margin-left: 8px; }
     .step.featured { border-color: var(--gold); box-shadow: 0 10px 26px rgba(217,154,28,.18); }
 
+    /* Follow row */
+    .social { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+    .social a { flex: 1 1 calc(33.333% - 8px); min-width: 96px; text-align: center; text-decoration: none;
+      padding: 11px 8px; border-radius: 12px; background: var(--navy); color: var(--gold-soft);
+      font: 600 13.5px/1.2 'Inter', sans-serif; border: 1px solid rgba(242,182,54,.35); transition: border-color .2s, transform .12s; }
+    .social a:hover { border-color: var(--gold); }
+    .social a:active { transform: scale(.97); }
+    .social a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
     footer { text-align: center; margin-top: 30px; font-size: 13px; color: var(--muted); }
-    footer .sig { display: block; margin-bottom: 8px; font: italic 600 17px 'Cormorant Garamond', Georgia, serif; color: #8d8676; }
+    footer .sig { display: block; margin-bottom: 8px; font: italic 600 17px 'Cormorant Garamond', Georgia, serif; color: #6b6456; }
     footer a { color: var(--muted); }
 
     @media (prefers-reduced-motion: reduce) { a.btn { transition: none; } a.btn:active { transform: none; } }
@@ -186,7 +195,7 @@
       <div class="section-label">Books</div>
       <a class="btn" data-link="loav-list" href="https://valuetovictory.com/loav">
         <img class="cover" src="/brand/loav-cover-thumb.jpg" alt="" width="44" height="62" />
-        <span class="txt"><strong id="loavTitle">The Lost Art of Value &mdash; Pre-order</strong><span id="loavSub">$17.77 &middot; out December 1</span></span>
+        <span class="txt"><strong id="loavTitle">The Lost Art of Value &mdash; Out now</strong><span id="loavSub">Get the eBook &middot; $17.77</span></span>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="btn" data-link="free-book" href="https://assessment.valuetovictory.com/free-book.html">
@@ -226,6 +235,18 @@
         <span class="txt"><strong>Visit the Website</strong><span>valuetovictory.com</span></span>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
+
+      <div class="section-label">Follow Shawn</div>
+      <div class="social" aria-label="Shawn's social profiles">
+        <a href="https://www.instagram.com/valuetovictory/" rel="me noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@shawndecker74" rel="me noopener">TikTok</a>
+        <a href="https://www.youtube.com/@ShawnDecker-x8i" rel="me noopener">YouTube</a>
+        <a href="https://www.facebook.com/valuetovictory" rel="me noopener">Facebook</a>
+        <a href="https://x.com/valuevictory" rel="me noopener">X</a>
+        <a href="https://www.linkedin.com/in/shawnedecker" rel="me noopener">LinkedIn</a>
+        <a href="https://www.threads.net/@valuetovictory" rel="me noopener">Threads</a>
+        <a href="https://www.pinterest.com/thepowerofvalue/" rel="me noopener">Pinterest</a>
+      </div>
     </nav>
 
     <footer>
@@ -257,6 +278,7 @@
     })();
   </script>
   <script src="/js/vtv-tracking.js" defer></script>
+  <script src="/js/inapp-escape.js" data-hijack="a.btn" defer></script>
 <script>
   // 2026-11-27: the book button switches itself at 00:00 ET on Tue 1 Dec 2026 (release).
   (function(){

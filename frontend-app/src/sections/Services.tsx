@@ -17,7 +17,7 @@ const ServiceCard = ({ icon, title, description, delay, isVisible }: ServiceCard
       className={`group flex items-start gap-4 bg-white border border-[var(--border-light)] border-t-[3px] border-t-[var(--burgundy)] p-5 hover:shadow-[0_18px_40px_-24px_rgba(20,22,26,.35)] transition-all duration-500 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
       style={{ transitionDelay: `${delay}ms` }}
     >
-      <div className="w-10 h-10 rounded-sm bg-[#14161a] text-[var(--gold)] flex items-center justify-center flex-shrink-0 [&>svg]:w-5 [&>svg]:h-5">
+      <div className="w-10 h-10 rounded-sm bg-[#14161a] text-[var(--gold-text)] flex items-center justify-center flex-shrink-0 [&>svg]:w-5 [&>svg]:h-5">
         {icon}
       </div>
       <div>

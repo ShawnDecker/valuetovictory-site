@@ -31,8 +31,8 @@ export const VTV = {
   // socials (real)
   facebook: 'https://www.facebook.com/valuetovictory',
   instagram: 'https://www.instagram.com/valuetovictory',
-  twitter: 'https://x.com/valuetovictory',
-  youtube: 'https://www.youtube.com/@valuetovictory2791',
+  twitter: 'https://x.com/valuevictory',
+  youtube: 'https://www.youtube.com/@ShawnDecker-x8i',
   linkedin: 'https://www.linkedin.com/in/shawnedecker',
 } as const;
 

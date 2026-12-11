@@ -31,6 +31,7 @@
     /* Editorial theme 2026-11-27 (matches /loav): gold -> antique gold, burgundy accent, paper + ink */
     --gold: #b8985a;
     --gold-dark: #a08048;
+    --gold-text: #8a6420; /* gold for TEXT on light backgrounds: 5.35:1 on white (WCAG AA); --gold stays for fills and dark sections */
     --burgundy: #8c1d3f;
     --burgundy-dark: #701531;
     --black: #14161a;
