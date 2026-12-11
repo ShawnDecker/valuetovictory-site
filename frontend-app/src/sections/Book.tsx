@@ -3,9 +3,10 @@ import { BookOpen, Headphones, ExternalLink } from 'lucide-react';
 import { VTV, go } from '@/lib/vtv-links';
 
 // Running From Miracles — where to get it.
-// Store links verified live 2026-11-17. Not listed (not buyable right now, re-checked on a schedule):
-// Amazon Kindle (no edition), Amazon paperback ("Currently unavailable"), Barnes & Noble (no listing found).
+// Store links verified live 2026-11-17; Amazon Kindle (ASIN B0HCX8KMK1, live on KDP) added 2026-12-11.
+// Amazon stays PAID; the free ebook is only on this site. Not listed: Barnes & Noble (no listing found).
 const STORES = [
+  { name: 'Amazon Kindle', href: 'https://www.amazon.com/dp/B0HCX8KMK1' },
   { name: 'Apple Books', href: 'https://books.apple.com/us/book/running-from-miracles/id1447698134' },
   { name: 'Kobo', href: 'https://www.kobo.com/us/en/ebook/running-from-miracles' },
   { name: 'Everand', href: 'https://www.everand.com/book/396163823/Running-from-Miracles' },
