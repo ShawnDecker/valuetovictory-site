@@ -29,7 +29,7 @@ const Hero = () => {
           className={`absolute -right-20 top-1/4 w-[500px] h-[500px] rounded-full bg-[var(--gold)] opacity-20 blur-3xl transition-all duration-1000 ${isLoaded ? 'scale-100 opacity-20' : 'scale-0 opacity-0'}`}
           style={{ transitionDelay: '400ms' }}
         />
-        <div className="absolute right-10 bottom-20 w-32 h-32 rounded-full bg-[var(--gold)] opacity-30 animate-float-slow" />
+        <div className="hidden lg:block absolute right-10 bottom-20 w-32 h-32 rounded-full bg-[var(--gold)] opacity-30 animate-float-slow" />
         <div className="absolute left-20 top-40 w-4 h-4 rounded-full bg-[var(--gold)] animate-float" />
         <div className="absolute right-1/3 top-20 w-3 h-3 rounded-full bg-black opacity-20 animate-float" style={{ animationDelay: '1s' }} />
         <div className="absolute left-1/3 bottom-40 w-2 h-2 rounded-full bg-[var(--gold)] animate-float" style={{ animationDelay: '2s' }} />
@@ -42,7 +42,7 @@ const Hero = () => {
           <div className="order-2 lg:order-1 max-w-2xl">
             {/* Badge */}
             <div 
-              className={`inline-flex items-center gap-2 bg-[var(--gold)]/10 text-[var(--gold)] px-4 py-2 rounded-full text-sm font-semibold mb-6 transition-all duration-600 ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'}`}
+              className={`inline-flex items-center gap-2 bg-[var(--gold)]/10 text-[var(--gold-text)] px-4 py-2 rounded-full text-sm font-semibold mb-6 transition-all duration-600 ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'}`}
               style={{ transitionDelay: '200ms' }}
             >
               <BookOpen className="w-4 h-4" />
@@ -94,21 +94,34 @@ const Hero = () => {
 
             {/* Stats */}
             <div 
-              className={`flex gap-8 mt-12 pt-8 border-t border-[var(--border-light)] transition-all duration-600 ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
+              className={`mt-12 pt-8 border-t border-[var(--border-light)] transition-all duration-600 ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
               style={{ transitionTimingFunction: 'var(--ease-expo-out)', transitionDelay: '900ms' }}
             >
-              <div>
-                <div className="text-3xl font-bold text-black">24+</div>
-                <div className="text-sm text-[var(--text-body)]">Years Valuing</div>
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-8 gap-y-6">
+                <div>
+                  <div className="text-3xl font-bold text-black">12K+</div>
+                  <div className="text-sm text-[var(--text-body)]">Clients Served</div>
+                </div>
+                <div>
+                  <div className="text-3xl font-bold text-black">100s</div>
+                  <div className="text-sm text-[var(--text-body)]">Helped</div>
+                </div>
+                <div>
+                  <div className="text-3xl font-bold text-black">2</div>
+                  <div className="text-sm text-[var(--text-body)]">Books</div>
+                </div>
+                <div>
+                  <div className="text-3xl font-bold text-black">20+</div>
+                  <div className="text-sm text-[var(--text-body)]">Years Building a Business</div>
+                </div>
               </div>
-              <div>
-                <div className="text-3xl font-bold text-black">$4.2B+</div>
-                <div className="text-sm text-[var(--text-body)]">Homes Valued</div>
-              </div>
-              <div>
-                <div className="text-3xl font-bold text-black">12K+</div>
-                <div className="text-sm text-[var(--text-body)]">Homes Appraised</div>
-              </div>
+              <button
+                onClick={() => go(VTV.join)}
+                className="mt-6 flex items-start gap-2 text-left text-lg font-semibold text-[var(--burgundy)] hover:underline"
+              >
+                Five minutes, and I can help you too.
+                <ArrowRight className="w-5 h-5" />
+              </button>
             </div>
           </div>
 
@@ -140,8 +153,8 @@ const Hero = () => {
                     <Star className="w-6 h-6 text-black" />
                   </div>
                   <div>
-                    <div className="font-semibold text-black">Shawn Decker</div>
-                    <div className="text-sm text-[var(--text-body)]">Author & Appraiser</div>
+                    <div className="font-semibold text-black">Shawn E. Decker</div>
+                    <div className="text-sm text-[var(--text-body)]">Author & Coach</div>
                   </div>
                 </div>
               </div>
@@ -152,11 +165,11 @@ const Hero = () => {
               >
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 bg-black rounded-full flex items-center justify-center">
-                    <Users className="w-6 h-6 text-[var(--gold)]" />
+                    <Users className="w-6 h-6 text-[var(--gold-text)]" />
                   </div>
                   <div>
-                    <div className="font-semibold text-black">24 Years</div>
-                    <div className="text-sm text-[var(--text-body)]">Real Experience</div>
+                    <div className="font-semibold text-black">20+ Years</div>
+                    <div className="text-sm text-[var(--text-body)]">Building a Business</div>
                   </div>
                 </div>
               </div>

@@ -111,7 +111,7 @@ const Transformation = () => {
             style={{ transitionTimingFunction: 'var(--ease-expo-out)' }}
           >
             <div className="w-8 h-[2px] bg-[var(--gold)]" />
-            <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold)]">Our Impact</span>
+            <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold-text)]">The Experience</span>
             <div className="w-8 h-[2px] bg-[var(--gold)]" />
           </div>
 
@@ -119,15 +119,15 @@ const Transformation = () => {
             className={`text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6 transition-all duration-800 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
             style={{ transitionTimingFunction: 'var(--ease-expo-out)', transitionDelay: '100ms' }}
           >
-            Transformations That{' '}
-            <span className="text-[var(--gold)]">Speak Volumes</span>
+            Built on{' '}
+            <span className="text-[var(--gold-text)]">24 Years of Valuing</span>
           </h2>
 
           <p 
             className={`text-lg text-white/80 transition-all duration-600 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
             style={{ transitionTimingFunction: 'var(--ease-expo-out)', transitionDelay: '200ms' }}
           >
-            Real results from real people who dared to transform their lives
+            Everything here comes from a career of telling people what things are really worth
           </p>
         </div>
 

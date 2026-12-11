@@ -26,8 +26,14 @@ import WelcomePopup from './sections/WelcomePopup';
 function App() {
   return (
     <div className="min-h-screen bg-white">
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[10000] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-black focus:text-white focus:outline focus:outline-2 focus:outline-[var(--gold)]"
+      >
+        Skip to main content
+      </a>
       <Navigation />
-      <main>
+      <main id="main" tabIndex={-1} className="focus:outline-none">
         <Hero />
         <About />
         <Book />

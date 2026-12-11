@@ -60,7 +60,7 @@ const VideoDesign = () => {
             </div>
             <div className="p-7 lg:p-9 flex flex-col justify-center">
               <div className="flex items-center gap-3 mb-3">
-                <div className="w-10 h-10 rounded-sm bg-[#14161a] text-[var(--gold)] flex items-center justify-center">{s.icon}</div>
+                <div className="w-10 h-10 rounded-sm bg-[#14161a] text-[var(--gold-text)] flex items-center justify-center">{s.icon}</div>
                 <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--burgundy)]">{s.fmt}</span>
               </div>
               <h3 className="text-2xl text-black mb-2">{s.title}</h3>
@@ -78,7 +78,7 @@ const VideoDesign = () => {
               </div>
               <div className="p-6">
                 <div className="flex items-center gap-3 mb-2">
-                  <div className="w-9 h-9 rounded-sm bg-[#14161a] text-[var(--gold)] flex items-center justify-center">{s.icon}</div>
+                  <div className="w-9 h-9 rounded-sm bg-[#14161a] text-[var(--gold-text)] flex items-center justify-center">{s.icon}</div>
                   <h3 className="text-xl text-black">{s.title}</h3>
                 </div>
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--burgundy)] mb-2">{s.fmt}</p>

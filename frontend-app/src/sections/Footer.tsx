@@ -21,9 +21,9 @@ const Footer = () => {
   const footerLinks = {
     company: [
       { label: 'About Us', href: '#about' },
-      { label: 'Our Story', href: '#about' },
-      { label: 'Careers', href: '#' },
-      { label: 'Press', href: '#' }
+      { label: 'The Book', href: '#book' },
+      { label: 'Free Assessment', href: VTV.assessment },
+      { label: 'Links & Socials', href: '/links' }
     ],
     services: [
       { label: 'Life Coaching', href: '#services' },
@@ -33,9 +33,10 @@ const Footer = () => {
     ],
     support: [
       { label: 'Contact Us', href: '#cta' },
-      { label: 'FAQ', href: '#' },
-      { label: 'Help Center', href: '#' },
-      { label: 'Privacy Policy', href: '#' }
+      { label: 'FAQ', href: `${VTV.assessment}/faq` },
+      { label: 'Member Log In', href: VTV.member },
+      { label: 'Privacy Policy', href: '/privacy' },
+      { label: 'Terms of Service', href: '/terms' }
     ]
   };
 
@@ -74,10 +75,14 @@ const Footer = () => {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Enter your email"
+                  aria-label="Email address"
+                  autoComplete="email"
+                  required
                   className="flex-1 px-4 py-3 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--gold)] text-white placeholder:text-white/50"
                 />
                 <button 
                   type="submit"
+                  aria-label="Subscribe"
                   className="px-4 py-3 bg-[var(--gold)] text-black rounded-lg font-semibold hover:bg-[var(--gold-dark)] transition-colors duration-300"
                 >
                   <ArrowRight className="w-5 h-5" />
@@ -193,6 +198,30 @@ const Footer = () => {
           </div>
         </div>
       </div>
+
+      {/* On this page: table of contents for the one-page homepage */}
+      <nav aria-label="On this page" className="border-t border-white/10">
+        <div className="section-container py-6">
+          <h4 className="font-semibold mb-3 text-[var(--gold)]">On this page</h4>
+          <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+            {[
+              ['About', 'about'], ['The Book', 'book'], ['Services', 'services'], ['AI Skills', 'ai-skills'],
+              ['Video & Design', 'video-design'], ['Products', 'products'], ['Resources', 'resources'],
+              ['Membership', 'subscriptions'], ['Contact', 'cta'],
+            ].map(([label, id]) => (
+              <li key={id}>
+                <a
+                  href={`#${id}`}
+                  onClick={(e) => { e.preventDefault(); scrollToSection(id); }}
+                  className="text-white/80 hover:text-[var(--gold)] underline-offset-4 hover:underline"
+                >
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </nav>
 
       {/* Bottom bar */}
       <div className="border-t border-white/10">

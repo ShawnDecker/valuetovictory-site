@@ -122,7 +122,7 @@ const Subscriptions = () => {
         <div className="text-center max-w-3xl mx-auto mb-12">
           <div className={`inline-flex items-center gap-2 mb-6 transition-all duration-600 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}>
             <div className="w-8 h-[2px] bg-[var(--gold)]" />
-            <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold)]">Membership</span>
+            <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold-text)]">Membership</span>
             <div className="w-8 h-[2px] bg-[var(--gold)]" />
           </div>
 
@@ -155,7 +155,7 @@ const Subscriptions = () => {
             Already a member?{' '}
             <button
               onClick={() => go(VTV.member)}
-              className="font-semibold text-black underline underline-offset-4 hover:text-[var(--gold)] transition-colors"
+              className="font-semibold text-black underline underline-offset-4 hover:text-[var(--gold-text)] transition-colors"
             >
               Log in
             </button>
@@ -249,15 +249,15 @@ const Subscriptions = () => {
         {/* Trust Badges */}
         <div className={`flex flex-wrap justify-center gap-8 mt-12 text-[var(--text-body)] text-sm transition-all duration-600 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`} style={{ transitionDelay: '800ms' }}>
           <div className="flex items-center gap-2">
-            <Check className="w-5 h-5 text-[var(--gold)]" />
+            <Check className="w-5 h-5 text-[var(--gold-text)]" />
             Cancel anytime
           </div>
           <div className="flex items-center gap-2">
-            <Check className="w-5 h-5 text-[var(--gold)]" />
+            <Check className="w-5 h-5 text-[var(--gold-text)]" />
             Free assessment — no card needed
           </div>
           <div className="flex items-center gap-2">
-            <Check className="w-5 h-5 text-[var(--gold)]" />
+            <Check className="w-5 h-5 text-[var(--gold-text)]" />
             Secure Stripe checkout
           </div>
         </div>

@@ -64,10 +64,10 @@ const About = () => {
                     className={`bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-500 hover:-translate-y-1 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
                     style={{ transitionDelay: `${200 + index * 100}ms` }}
                   >
-                    <div className="w-12 h-12 bg-[var(--gold)]/10 rounded-xl flex items-center justify-center mb-4 text-[var(--gold)]">
+                    <div className="w-12 h-12 bg-[var(--gold)]/10 rounded-xl flex items-center justify-center mb-4 text-[var(--gold-text)]">
                       {element.icon}
                     </div>
-                    <div className="text-3xl font-bold text-[var(--gold)] mb-1">{element.letter}</div>
+                    <div className="text-3xl font-bold text-[var(--gold-text)] mb-1">{element.letter}</div>
                     <div className="font-bold text-black mb-2">{element.word}</div>
                     <div className="text-sm text-[var(--text-body)]">{element.desc}</div>
                   </div>
@@ -80,7 +80,7 @@ const About = () => {
                 style={{ transitionDelay: '600ms' }}
               >
                 <div className="flex items-center justify-center gap-2 mb-2">
-                  <Clock className="w-5 h-5 text-[var(--gold)]" />
+                  <Clock className="w-5 h-5 text-[var(--gold-text)]" />
                   <span className="text-[var(--gold)] font-semibold">All Contained Within</span>
                 </div>
                 <div className="text-2xl font-bold text-white">TIME</div>
@@ -97,7 +97,7 @@ const About = () => {
               style={{ transitionTimingFunction: 'var(--ease-expo-out)' }}
             >
               <div className="w-8 h-[2px] bg-[var(--gold)]" />
-              <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold)]">The Story</span>
+              <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold-text)]">The Story</span>
             </div>
 
             {/* Heading */}
@@ -115,13 +115,13 @@ const About = () => {
               style={{ transitionTimingFunction: 'var(--ease-expo-out)', transitionDelay: '200ms' }}
             >
               <p className="text-lg text-[var(--text-body)] leading-relaxed">
-                For 24 years I've valued homes for a living — nearly 12,000 of them, more than $4.2 billion in property. That work taught me a truth that reaches far beyond real estate: <strong>value is the currency of life</strong>.
+                For more than 20 years I've built a business on one skill: seeing what something is really worth. Across more than 12,000 clients, the same truth kept showing up, and it reaches far beyond business: <strong>value is the currency of life</strong>.
               </p>
               <p className="text-lg text-[var(--text-body)] leading-relaxed">
-                Out of years of study and practice, I built the <strong>P.I.N.K. framework</strong>: a system for understanding and maximizing value across People, Influence, Numbers, Knowledge, and Time.
+                Out of years of study and practice, I built the <strong>Time for P.I.N.K. Framework</strong>: a system for understanding and growing value across People, Influence, Numbers and Knowledge, all within the container of Time.
               </p>
               <p className="text-lg text-[var(--text-body)] leading-relaxed">
-                Now I'm leaving a six-figure appraisal career to teach it full-time — through coaching, courses, and speaking.
+                Now I teach it through my books, coaching and speaking, so you can see where your time and value are leaking, and fix it.
               </p>
             </div>
 
