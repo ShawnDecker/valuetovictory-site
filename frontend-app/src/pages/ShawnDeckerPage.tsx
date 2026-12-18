@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Star, BookOpen, Gift, Tv, Quote, Mail, User, MapPin, Flame, AlertTriangle, Facebook, Phone, Headphones, BookText } from 'lucide-react';
+import { Star, BookOpen, Gift, Tv, Quote, Mail, User, Flame, AlertTriangle, Facebook, Instagram, Youtube, Linkedin, Twitter, Phone, Headphones, BookText, Newspaper, Compass } from 'lucide-react';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
@@ -57,7 +57,7 @@ export default function ShawnDeckerPage() {
             </p>
             <div className="scratched-divider my-6"></div>
             <p className="text-center text-gray-500 text-sm">
-              Featured on national television reaching millions
+              Featured on <em>God-Made Millionaire</em> TV with TC Bradley
             </p>
           </div>
         </div>
@@ -70,9 +70,9 @@ export default function ShawnDeckerPage() {
             <div className="text-center">
               <div className="relative inline-block">
                 <img
-                  src={`${IMG}/book-cover.jpg`}
-                  alt="Book Cover"
-                  className="w-full max-w-md rounded-lg shadow-2xl mx-auto"
+                  src={`${IMG}/rfm-cover.jpg`}
+                  alt="Running From Miracles by Shawn E. Decker, book cover"
+                  className="w-full max-w-sm rounded-sm shadow-2xl mx-auto"
                 />
                 <div className="absolute -bottom-4 -right-4 bg-[#1a1a1a] border border-gray-800 px-4 py-2">
                   <p className="text-xs rust-accent uppercase tracking-wider">Limited Giveaway</p>
@@ -87,7 +87,7 @@ export default function ShawnDeckerPage() {
             <div className="text-center md:text-left">
               <div className="relative inline-block mb-6">
                 <img
-                  src={`${IMG}/shawn-real.png`}
+                  src={`${IMG}/shawn-author.jpg`}
                   alt="Shawn Decker"
                   className="w-48 h-48 md:w-56 md:h-56 object-cover mx-auto md:mx-0 border-2 border-gray-800 shadow-xl"
                 />
@@ -97,7 +97,7 @@ export default function ShawnDeckerPage() {
               <p className="text-lg text-gray-500 mb-6 italic">"I'm still figuring it out, just like you."</p>
               <div className="space-y-4 text-gray-400">
                 <p className="text-sm leading-relaxed">
-                  Father. Coach. Author. Entrepreneur. Founder of <span className="rust-accent">Value to Victory</span>. Motivational speaker with <span className="rust-accent">The Power of Value</span>. I've worn all these hats. I've built businesses. I've been on TV. From the outside, it looks like success.
+                  Father. Coach. Author. Entrepreneur. Founder of <span className="rust-accent">Value to Victory</span>. Motivational speaker with <span className="rust-accent">The Power of Value</span>. I've worn all these hats. Author of <em>Running From Miracles</em> and <em>The Lost Art of Value</em>. I've built businesses. I've been on TV. From the outside, it looks like success.
                 </p>
                 <p className="text-sm leading-relaxed">
                   But here's what they don't tell you: <span className="rust-accent">success without purpose is just noise.</span> I spent years running from the very thing I needed most.
@@ -108,7 +108,7 @@ export default function ShawnDeckerPage() {
               </div>
               <div className="mt-4 pt-4 border-t border-gray-800">
                 <p className="text-xs text-gray-600">
-                  <span className="rust-accent">4,136</span> followers · Roanoke, VA · Savannah native
+                  Roanoke, Virginia
                 </p>
               </div>
               <div className="mt-6 pt-6 border-t border-gray-800">
@@ -119,7 +119,6 @@ export default function ShawnDeckerPage() {
                 <p className="text-gray-500 text-sm italic">
                   "This book doesn't give you easy answers. It gives you honest questions."
                 </p>
-                <p className="text-gray-600 text-xs mt-1">- Early Reader</p>
               </div>
             </div>
           </div>
@@ -146,19 +145,19 @@ export default function ShawnDeckerPage() {
           </div>
           <div className="grid md:grid-cols-3 gap-6 mb-10">
             <div className="border border-gray-800 p-6 bg-black/20">
-              <p className="text-3xl rust-accent font-bold mb-2">93M</p>
-              <p className="text-gray-500 text-sm">Homes Reached</p>
-              <p className="text-gray-600 text-xs mt-2">And I still feel like I'm shouting into the void</p>
-            </div>
-            <div className="border border-gray-800 p-6 bg-black/20">
-              <p className="text-3xl rust-accent font-bold mb-2">200</p>
-              <p className="text-gray-500 text-sm">Nations</p>
-              <p className="text-gray-600 text-xs mt-2">But I'm still searching for where I belong</p>
-            </div>
-            <div className="border border-gray-800 p-6 bg-black/20">
               <p className="text-3xl rust-accent font-bold mb-2">1M</p>
               <p className="text-gray-500 text-sm">Books To Give Away</p>
               <p className="text-gray-600 text-xs mt-2">Because I can't keep this to myself anymore</p>
+            </div>
+            <div className="border border-gray-800 p-6 bg-black/20">
+              <p className="text-3xl rust-accent font-bold mb-2">5</p>
+              <p className="text-gray-500 text-sm">Languages</p>
+              <p className="text-gray-600 text-xs mt-2">English, Spanish, French, German and Portuguese</p>
+            </div>
+            <div className="border border-gray-800 p-6 bg-black/20">
+              <p className="text-3xl rust-accent font-bold mb-2">65</p>
+              <p className="text-gray-500 text-sm">Chapters</p>
+              <p className="text-gray-600 text-xs mt-2">Every one of them true. Some of them hard to write.</p>
             </div>
           </div>
           <button
@@ -180,13 +179,10 @@ export default function ShawnDeckerPage() {
           </div>
           <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16 mb-12">
             <div className="border border-gray-800 px-8 py-4 bg-black/40">
-              <span className="text-xl font-bold text-gray-500">WORD Network</span>
+              <span className="text-xl font-bold text-gray-400">God-Made Millionaire TV</span>
             </div>
             <div className="border border-gray-800 px-8 py-4 bg-black/40">
-              <span className="text-xl font-bold text-gray-500">BNC</span>
-            </div>
-            <div className="border border-gray-800 px-8 py-4 bg-black/40">
-              <span className="text-xl font-bold text-gray-500">God-Made Millionaire</span>
+              <span className="text-xl font-bold text-gray-500">GEB Network</span>
             </div>
           </div>
           <div className="grid md:grid-cols-2 gap-8 items-center">
@@ -199,21 +195,14 @@ export default function ShawnDeckerPage() {
               />
             </div>
             <div>
-              <p className="text-gray-500 mb-4 text-sm">
-                On the set of <em>God-Made Millionaire</em> with TC Bradley. Nationally syndicated. Millions watching.
+              <p className="text-gray-400 mb-4 text-base leading-relaxed">
+                On the set of <em>God-Made Millionaire</em> TV with host TC Bradley. Nationally syndicated on the GEB Network.
               </p>
-              <div className="worn-quote pl-6 py-4">
-                <Quote className="w-6 h-6 rust-accent mb-3 opacity-50" />
-                <p className="text-gray-400 italic leading-relaxed text-lg">
-                  "Shawn Decker doesn't pretend to have all the answers. That's exactly why people need to hear what he has to say. He's proof that you can be successful and still be searching."
-                </p>
-                <p className="text-gray-500 mt-4 font-bold">- TC Bradley</p>
-              </div>
               <img
                 src={`${IMG}/gmm-interview.jpg`}
                 alt="Shawn Decker being interviewed by TC Bradley on God-Made Millionaire"
                 loading="lazy"
-                className="rounded-sm shadow-xl w-full border border-gray-800 mt-6"
+                className="rounded-sm shadow-xl w-full border border-gray-800"
               />
             </div>
           </div>
@@ -277,8 +266,32 @@ export default function ShawnDeckerPage() {
             </div>
           </div>
           <p className="text-gray-600 text-sm">
-            It's great to have options! Order your own copy today.
+            Prefer to read on a screen? The ebook is free. Scroll down and it's yours.
           </p>
+        </div>
+      </section>
+
+      {/* The Next Book */}
+      <section className="py-16 md:py-20 dimmed-section border-t border-gray-800">
+        <div className="container mx-auto px-4 max-w-5xl">
+          <div className="grid md:grid-cols-[260px_1fr] gap-10 items-center">
+            <a href={VTV.loav} className="block">
+              <img src="/loav/cover.jpg" alt="The Lost Art of Value: Time for P.I.N.K. by Shawn E. Decker, book cover" loading="lazy" className="w-56 md:w-full mx-auto shadow-2xl border border-gray-800 rounded-sm" />
+            </a>
+            <div className="text-center md:text-left">
+              <p className="text-xs rust-accent uppercase tracking-widest mb-3">New &middot; The Next Book</p>
+              <h2 className="text-2xl md:text-4xl stressed-heading text-gray-200 mb-3">The Lost Art of Value</h2>
+              <p className="text-gray-500 italic mb-4">Time for P.I.N.K.</p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-6 max-w-xl">
+                <em>Running From Miracles</em> is how I stopped running. This one is what I built after: a practical way to measure what your time, people, influence and money are really worth, and to stop trading the things that matter for the things that don't.
+              </p>
+              <div className="flex flex-wrap justify-center md:justify-start gap-3">
+                <a href={VTV.loav} className="worn-button text-gray-200 font-bold px-6 py-2 uppercase tracking-wider text-sm">Ebook $17.77</a>
+                <a href="https://www.amazon.com/dp/B0HTKV43XC" target="_blank" rel="noopener noreferrer" className="worn-button text-gray-200 font-bold px-6 py-2 uppercase tracking-wider text-sm">Paperback on Amazon</a>
+                <a href="https://www.amazon.com/dp/B0HTKGNLMH" target="_blank" rel="noopener noreferrer" className="worn-button text-gray-200 font-bold px-6 py-2 uppercase tracking-wider text-sm">Hardcover on Amazon</a>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -316,9 +329,23 @@ export default function ShawnDeckerPage() {
           </button>
           <p className="text-gray-600 text-sm mt-4">Delivered to your inbox. No spam. Just the book.</p>
           <div className="mt-12 pt-8 border-t border-gray-800">
-            <p className="text-gray-500 text-sm italic">
-              <span className="rust-accent font-bold not-italic">P.S.</span> Watch your inbox for another special offer from me!
+            <p className="text-gray-500 text-sm italic mb-6">
+              <span className="rust-accent font-bold not-italic">P.S.</span> Want to keep going after the book? Start here.
             </p>
+            <div className="grid md:grid-cols-2 gap-4 max-w-3xl mx-auto">
+              <a href={VTV.newsletter} className="block border border-gray-800 bg-black/30 p-6 text-left hover:border-[#cd7f32] transition-colors">
+                <Newspaper className="w-6 h-6 rust-accent mb-3" />
+                <p className="text-gray-200 font-bold uppercase tracking-wider text-sm mb-2">The Free Newsletter</p>
+                <p className="text-gray-500 text-sm mb-3">Sign up for the Newsletter. Get your free email.</p>
+                <span className="rust-accent text-xs uppercase tracking-wider">Sign up free &rarr;</span>
+              </a>
+              <a href={VTV.assessment} className="block border border-gray-800 bg-black/30 p-6 text-left hover:border-[#cd7f32] transition-colors">
+                <Compass className="w-6 h-6 rust-accent mb-3" />
+                <p className="text-gray-200 font-bold uppercase tracking-wider text-sm mb-2">The Free Assessment</p>
+                <p className="text-gray-500 text-sm mb-3">See where your time, people, influence and money stand today.</p>
+                <span className="rust-accent text-xs uppercase tracking-wider">Take it free &rarr;</span>
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -351,35 +378,42 @@ export default function ShawnDeckerPage() {
                 The Platform
               </h3>
               <p className="text-sm text-gray-600">
-                They put me on TV. Millions watched. And I'm still just a guy trying to figure it out.
+                They put me on TV. And I'm still just a guy trying to figure it out.
               </p>
             </div>
           </div>
           <div className="scratched-divider mb-8"></div>
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 flex-wrap">
-            <div className="flex items-center gap-2 text-gray-600">
-              <MapPin className="w-4 h-4" />
-              <span className="text-xs">3735 Franklin Rd SW, #143, Roanoke, VA 24014</span>
-            </div>
-            <div className="flex items-center gap-2 text-gray-600">
+            <a href={`mailto:${VTV.email}`} className="flex items-center gap-2 text-gray-600 hover:text-[#cd7f32]">
+              <Mail className="w-4 h-4" />
+              <span className="text-xs">{VTV.email}</span>
+            </a>
+            <a href={VTV.phoneHref} className="flex items-center gap-2 text-gray-600 hover:text-[#cd7f32]">
               <Phone className="w-4 h-4" />
-              <span className="text-xs">540-632-6503</span>
-            </div>
-            <p className="text-gray-700 text-xs">Shawn E. Decker - ©2020 All Rights Reserved</p>
+              <span className="text-xs">{VTV.phoneDisplay}</span>
+            </a>
+            <p className="text-gray-700 text-xs">Shawn E. Decker &middot; &copy;{new Date().getFullYear()} All Rights Reserved</p>
           </div>
           <div className="text-center mt-8">
             <p className="text-xl rust-accent tracking-widest uppercase">Value to Victory</p>
             <p className="text-xs text-gray-700 mt-2">Still under construction. Like all of us.</p>
-            <a
-              href="https://www.facebook.com/ShawnVTV"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 mt-4 text-gray-500 hover:text-[#cd7f32] transition-colors"
-              aria-label="Shawn Decker on Facebook"
-            >
-              <Facebook className="w-5 h-5" />
-              <span className="text-sm">Facebook</span>
-            </a>
+            <div className="flex justify-center gap-5 mt-5">
+              <a href={"https://www.facebook.com/ShawnVTV"} target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#cd7f32] transition-colors" aria-label="Shawn Decker on Facebook">
+                <Facebook className="w-5 h-5" />
+              </a>
+              <a href={VTV.instagram} target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#cd7f32] transition-colors" aria-label="Shawn Decker on Instagram">
+                <Instagram className="w-5 h-5" />
+              </a>
+              <a href={VTV.youtube} target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#cd7f32] transition-colors" aria-label="Shawn Decker on YouTube">
+                <Youtube className="w-5 h-5" />
+              </a>
+              <a href={VTV.linkedin} target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#cd7f32] transition-colors" aria-label="Shawn Decker on LinkedIn">
+                <Linkedin className="w-5 h-5" />
+              </a>
+              <a href={VTV.twitter} target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#cd7f32] transition-colors" aria-label="Shawn Decker on X">
+                <Twitter className="w-5 h-5" />
+              </a>
+            </div>
           </div>
         </div>
       </footer>
