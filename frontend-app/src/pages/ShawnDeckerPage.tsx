@@ -185,16 +185,22 @@ export default function ShawnDeckerPage() {
             <div className="border border-gray-800 px-8 py-4 bg-black/40">
               <span className="text-xl font-bold text-gray-500">BNC</span>
             </div>
+            <div className="border border-gray-800 px-8 py-4 bg-black/40">
+              <span className="text-xl font-bold text-gray-500">God-Made Millionaire</span>
+            </div>
           </div>
           <div className="grid md:grid-cols-2 gap-8 items-center">
-            <img
-              src={`${IMG}/shawn-tv.png`}
-              alt="Shawn Decker on TV set"
-              className="rounded-sm shadow-xl w-full grayscale-[40%] contrast-110 border border-gray-800"
-            />
+            <div>
+              <img
+                src={`${IMG}/gmm-tc-bradley-set.jpg`}
+                alt="Shawn Decker with TC Bradley on the God-Made Millionaire set"
+                loading="lazy"
+                className="rounded-sm shadow-xl w-full border border-gray-800"
+              />
+            </div>
             <div>
               <p className="text-gray-500 mb-4 text-sm">
-                On set with TC Bradley. Nationally syndicated. Millions watching.
+                On the set of <em>God-Made Millionaire</em> with TC Bradley. Nationally syndicated. Millions watching.
               </p>
               <div className="worn-quote pl-6 py-4">
                 <Quote className="w-6 h-6 rust-accent mb-3 opacity-50" />
@@ -203,6 +209,12 @@ export default function ShawnDeckerPage() {
                 </p>
                 <p className="text-gray-500 mt-4 font-bold">- TC Bradley</p>
               </div>
+              <img
+                src={`${IMG}/gmm-interview.jpg`}
+                alt="Shawn Decker being interviewed by TC Bradley on God-Made Millionaire"
+                loading="lazy"
+                className="rounded-sm shadow-xl w-full border border-gray-800 mt-6"
+              />
             </div>
           </div>
         </div>
@@ -216,26 +228,40 @@ export default function ShawnDeckerPage() {
             <span className="text-sm rust-accent uppercase tracking-widest">A Special Offer</span>
           </div>
           <h2 className="text-2xl md:text-3xl stressed-heading text-gray-200 mb-4">
-            Want To Listen While You Work Or Drive?
+            The Story That Made Me Stop Running
           </h2>
           <h3 className="text-lg md:text-xl text-gray-500 mb-8">
-            Prefer To Turn Real Pages?
+            Hear it on the drive home. Or hold it and mark it up.
           </h3>
           <div className="grid md:grid-cols-2 gap-6 mb-8">
-            <div className="weathered-card p-8 text-center">
-              <Headphones className="w-12 h-12 rust-accent mx-auto mb-4" />
-              <h4 className="text-xl stressed-heading text-gray-300 mb-2">AUDIOBOOK</h4>
-              <p className="text-gray-500 text-sm mb-4">Listen on the go. In your car. At the gym. While you work.</p>
-              <p className="text-3xl rust-accent font-bold mb-2">$9.97</p>
-              <button onClick={() => go(VTV.audiobook)} className="worn-button text-gray-200 font-bold px-6 py-2 uppercase tracking-wider text-sm mt-4">
+            <div className="weathered-card p-8 text-center flex flex-col">
+              <img src={`${IMG}/rfm-audiobook-mini.jpg`} alt="Running From Miracles audiobook cover" loading="lazy" className="w-40 h-40 mx-auto mb-5 shadow-2xl border border-gray-700 object-cover" />
+              <div className="flex flex-wrap justify-center gap-2 mb-4">
+                <span className="inline-flex items-center gap-1 border border-gray-700 bg-black/40 text-gray-400 text-[11px] uppercase tracking-wider px-2 py-1"><Headphones className="w-3 h-3" /> Audiobook</span>
+                <span className="inline-flex items-center gap-1 border border-gray-700 bg-black/40 text-gray-400 text-[11px] uppercase tracking-wider px-2 py-1">6 hrs 10 min</span>
+                <span className="inline-flex items-center gap-1 border border-gray-700 bg-black/40 text-gray-400 text-[11px] uppercase tracking-wider px-2 py-1">65 chapters</span>
+              </div>
+              <h4 className="text-xl stressed-heading text-gray-300 mb-2">PRESS PLAY. KEEP DRIVING.</h4>
+              <p className="text-gray-500 text-sm mb-4">The whole story, start to finish, in your car, at the gym, or while you work. MP3 chapters plus the full M4B file.</p>
+              <p className="text-3xl rust-accent font-bold mb-2 mt-auto">$9.97</p>
+              <button onClick={() => go(VTV.audiobook)} className="worn-button text-gray-200 font-bold px-6 py-2 uppercase tracking-wider text-sm mt-4 self-center">
                 Get Audiobook
               </button>
             </div>
-            <div className="weathered-card p-8 text-center">
-              <BookText className="w-12 h-12 rust-accent mx-auto mb-4" />
-              <h4 className="text-xl stressed-heading text-gray-300 mb-2">PAPERBACK &amp; HARDCOVER</h4>
-              <p className="text-gray-500 text-sm mb-4">Hold it in your hands. Underline the parts that hit home. Printed and shipped by Amazon.</p>
-              <p className="text-3xl rust-accent font-bold mb-2">$14.99</p>
+            <div className="weathered-card p-8 text-center flex flex-col">
+              <div className="flex justify-center items-end gap-3 mb-5 h-40">
+                <img src={`${IMG}/rfm-print-mini.jpg`} alt="Running From Miracles paperback cover" loading="lazy" className="h-40 shadow-2xl border border-gray-700" />
+                <img src={`${IMG}/rfm-es-mini.jpg`} alt="Huyendo de los milagros, Spanish edition cover" loading="lazy" className="h-28 shadow-xl border border-gray-700 opacity-90" />
+              </div>
+              <div className="flex flex-wrap justify-center gap-2 mb-4">
+                <span className="inline-flex items-center gap-1 border border-gray-700 bg-black/40 text-gray-400 text-[11px] uppercase tracking-wider px-2 py-1"><BookText className="w-3 h-3" /> Paperback</span>
+                <span className="inline-flex items-center gap-1 border border-gray-700 bg-black/40 text-gray-400 text-[11px] uppercase tracking-wider px-2 py-1">Hardcover</span>
+                <span className="inline-flex items-center gap-1 border border-gray-700 bg-black/40 text-gray-400 text-[11px] uppercase tracking-wider px-2 py-1">Espa&ntilde;ol</span>
+                <span className="inline-flex items-center gap-1 border border-gray-700 bg-black/40 text-gray-400 text-[11px] uppercase tracking-wider px-2 py-1">Ships from Amazon</span>
+              </div>
+              <h4 className="text-xl stressed-heading text-gray-300 mb-2">HOLD IT. MARK IT UP. PASS IT ON.</h4>
+              <p className="text-gray-500 text-sm mb-4">Underline the parts that hit home, then hand it to someone who needs it. Printed and shipped by Amazon.</p>
+              <p className="text-3xl rust-accent font-bold mb-2 mt-auto">$14.99</p>
               <p className="text-xs text-gray-500 uppercase tracking-wider">Paperback &middot; Hardcover $27.77</p>
               <div className="flex flex-wrap justify-center gap-3 mt-4">
                 <a href="https://www.amazon.com/dp/B0HT4N49ZF" target="_blank" rel="noopener noreferrer" className="worn-button text-gray-200 font-bold px-6 py-2 uppercase tracking-wider text-sm">
