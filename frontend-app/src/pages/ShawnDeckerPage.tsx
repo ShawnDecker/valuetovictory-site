@@ -231,28 +231,23 @@ export default function ShawnDeckerPage() {
                 Get Audiobook
               </button>
             </div>
-            <div className="weathered-card p-8 text-center border-gray-700 relative">
-              <div className="absolute top-4 right-4 bg-red-900/80 text-red-200 px-3 py-1 text-xs font-bold uppercase tracking-wider">
-                Sold Out
+            <div className="weathered-card p-8 text-center">
+              <BookText className="w-12 h-12 rust-accent mx-auto mb-4" />
+              <h4 className="text-xl stressed-heading text-gray-300 mb-2">PAPERBACK &amp; HARDCOVER</h4>
+              <p className="text-gray-500 text-sm mb-4">Hold it in your hands. Underline the parts that hit home. Printed and shipped by Amazon.</p>
+              <p className="text-3xl rust-accent font-bold mb-2">$14.99</p>
+              <p className="text-xs text-gray-500 uppercase tracking-wider">Paperback &middot; Hardcover $27.77</p>
+              <div className="flex flex-wrap justify-center gap-3 mt-4">
+                <a href="https://www.amazon.com/dp/B0HT4N49ZF" target="_blank" rel="noopener noreferrer" className="worn-button text-gray-200 font-bold px-6 py-2 uppercase tracking-wider text-sm">
+                  Paperback on Amazon
+                </a>
+                <a href="https://www.amazon.com/dp/B0HTF1XZQ1" target="_blank" rel="noopener noreferrer" className="worn-button text-gray-200 font-bold px-6 py-2 uppercase tracking-wider text-sm">
+                  Hardcover on Amazon
+                </a>
               </div>
-              <BookText className="w-12 h-12 text-gray-600 mx-auto mb-4" />
-              <h4 className="text-xl stressed-heading text-gray-500 mb-2">PAPERBACK</h4>
-              <p className="text-gray-600 text-sm mb-4">Hold it in your hands. Underline the parts that hit home.</p>
-              <p className="text-3xl text-gray-600 font-bold mb-2 line-through">$11.97</p>
-              <p className="text-xs text-gray-600 uppercase tracking-wider line-through">FREE Shipping</p>
-              <div className="mt-6 pt-6 border-t border-gray-800">
-                <p className="text-sm text-gray-400 mb-3">Get notified when back in stock:</p>
-                <div className="flex gap-2">
-                  <input
-                    type="email"
-                    placeholder="Your email"
-                    className="flex-1 bg-[#0a0a0a] border border-gray-700 text-gray-300 text-sm px-3 py-2 placeholder:text-gray-600"
-                  />
-                  <button type="button" className="bg-gray-700 text-gray-300 text-xs font-bold uppercase tracking-wider px-4 py-2 hover:bg-gray-600 transition-colors">
-                    Notify Me
-                  </button>
-                </div>
-              </div>
+              <p className="text-gray-500 text-sm mt-4">
+                En espa&ntilde;ol: <a href="https://www.amazon.com/dp/B0HT4X6SJL" target="_blank" rel="noopener noreferrer" className="rust-accent underline">Huyendo de los milagros (paperback)</a>
+              </p>
             </div>
           </div>
           <p className="text-gray-600 text-sm">
