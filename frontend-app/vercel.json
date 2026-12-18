@@ -4,6 +4,17 @@
   "installCommand": "npm install",
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.valuetovictory.com"
+        }
+      ],
+      "destination": "https://valuetovictory.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/free-book",
       "destination": "https://assessment.valuetovictory.com/free-book.html"
     },
@@ -62,6 +73,11 @@
     {
       "source": "/terms-of-service.html",
       "destination": "https://assessment.valuetovictory.com/terms"
+    },
+    {
+      "source": "/shawnedecker",
+      "destination": "https://shawnedecker.com/",
+      "permanent": true
     }
   ],
   "rewrites": [
