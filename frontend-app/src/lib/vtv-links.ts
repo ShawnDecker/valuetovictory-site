@@ -22,6 +22,8 @@ export const VTV = {
   member: `${FUNNEL}/member.html`,          // member portal / login
   skillPack: `${FUNNEL}/professionals.html`,// VTV Top-10 Pro Skill Pack ($197)
   challenge: `${FUNNEL}/challenge.html`,     // 30-Day Value Challenge
+  newsletter: `${FUNNEL}/daily`,            // FREE daily Newsletter sign-up (ask #1)
+  loav: 'https://valuetovictory.com/loav',  // The Lost Art of Value ebook ($17.77)
 
   // contact (real)
   email: 'valuetovictory@gmail.com',
