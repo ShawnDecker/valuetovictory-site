@@ -1,4 +1,4 @@
-import { ArrowRight, BookOpen, Briefcase, Crown, HeartHandshake, User } from 'lucide-react';
+import { ArrowRight, BookOpen, Briefcase, Crown, HeartHandshake } from 'lucide-react';
 import { PAGES } from '@/lib/site-pages';
 
 // Home page: one card per page, so the home page stays short and every topic has its own page.
@@ -21,8 +21,8 @@ const DOORS = [
     href: PAGES.business,
     icon: <Briefcase className="w-6 h-6" />,
     kicker: 'For Your Business',
-    title: 'AI skills, video and social posts',
-    text: 'Practical AI for small business owners, video design help, and ready-made social posts.',
+    title: 'Websites, AI skills, video and social posts',
+    text: 'Website design, practical AI for small business owners, video design help, and ready-made social posts.',
   },
   {
     href: PAGES.books,
@@ -30,13 +30,6 @@ const DOORS = [
     kicker: 'Books',
     title: 'Running From Miracles and The Lost Art of Value',
     text: "Shawn's two books: the free e-book, the audiobook, and the P.I.N.K. framework in full.",
-  },
-  {
-    href: PAGES.about,
-    icon: <User className="w-6 h-6" />,
-    kicker: 'About',
-    title: 'Value is the currency of life',
-    text: 'Who Shawn is, the 24 years of valuing behind the P.I.N.K. framework, and why it works.',
   },
 ];
 
@@ -54,7 +47,7 @@ const Doorways = () => (
         </h2>
       </div>
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
         {DOORS.map((d) => (
           <a
             key={d.href}

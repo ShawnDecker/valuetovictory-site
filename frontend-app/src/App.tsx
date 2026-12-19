@@ -8,6 +8,7 @@ import CoachingHero from './sections/CoachingHero';
 import MembershipCompact from './sections/MembershipCompact';
 import AISkills from './sections/AISkills';
 import VideoDesign from './sections/VideoDesign';
+import WebsiteDesign from './sections/WebsiteDesign';
 import DesignSamples from './sections/DesignSamples';
 import Transformation from './sections/Transformation';
 import Subscriptions from './sections/Subscriptions';
@@ -35,13 +36,10 @@ const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
     <>
       <Hero />
       <StartBlock variant="top" page="home" />
-      <Doorways />
-    </>
-  ),
-  about: () => (
-    <>
+      {/* About lives on the home page (Shawn 12-19: "put home and about together"). */}
       <About />
       <Transformation />
+      <Doorways />
     </>
   ),
   books: () => <Book />,
@@ -57,6 +55,7 @@ const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
   business: () => (
     <>
       <AISkills />
+      <WebsiteDesign />
       <VideoDesign />
       <DesignSamples />
     </>

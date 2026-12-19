@@ -4,7 +4,7 @@
 // after any page change. A missing snapshot is skipped (that page keeps an empty root).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
-const PAGES = { home: 'dist/index.html', about: 'dist/about/index.html', books: 'dist/books/index.html',
+const PAGES = { home: 'dist/index.html', books: 'dist/books/index.html',
   coaching: 'dist/coaching/index.html', business: 'dist/business/index.html', memberships: 'dist/memberships/index.html' };
 const marker = '<div id="root"></div>';
 

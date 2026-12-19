@@ -109,6 +109,14 @@
       "source": "/about/beliefs/:path+",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/#about"
+    },
+    {
+      "source": "/about/",
+      "destination": "/#about"
     }
   ],
   "rewrites": [
@@ -123,10 +131,6 @@
     {
       "source": "/links",
       "destination": "/links.html"
-    },
-    {
-      "source": "/about",
-      "destination": "/about/index.html"
     },
     {
       "source": "/books",

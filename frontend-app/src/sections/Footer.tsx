@@ -15,7 +15,7 @@ const Footer = () => {
 
   const footerLinks = {
     company: [
-      { label: 'About Us', href: PAGES.about },
+      { label: 'About Us', href: `${PAGES.home}#about` },
       { label: 'The Books', href: PAGES.books },
       { label: 'Free Assessment', href: VTV.assessment },
       { label: 'Free Newsletter', href: `${VTV.newsletter}?utm_source=valuetovictory&utm_medium=web&utm_campaign=site-footer&utm_content=footer_newsletter` },
@@ -24,7 +24,7 @@ const Footer = () => {
     services: [
       { label: 'Life Coaching', href: PAGES.coaching },
       { label: 'Coaching Rates', href: `${PAGES.coaching}#coaching-prices` },
-      { label: 'AI Skills, Video & Design', href: PAGES.business },
+      { label: 'Websites, AI & Video', href: PAGES.business },
       { label: 'Membership', href: PAGES.memberships }
     ],
     support: [
@@ -183,7 +183,7 @@ const Footer = () => {
           <h4 className="font-semibold mb-3 text-[var(--gold)]">Pages</h4>
           <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
             {[
-              ['Home', PAGES.home], ['About', PAGES.about], ['Books', PAGES.books], ['Coaching', PAGES.coaching],
+              ['Home', PAGES.home], ['About', `${PAGES.home}#about`], ['Books', PAGES.books], ['Coaching', PAGES.coaching],
               ['Business', PAGES.business], ['Membership', PAGES.memberships], ['The Lost Art of Value', '/loav/'],
               ['Links & Socials', '/links'],
             ].map(([label, href]) => (

@@ -78,7 +78,7 @@ class Text(HTMLParser):
             self.out.append(data)
 
 
-PAGES = [("home", ""), ("about", "about/"), ("books", "books/"), ("coaching", "coaching/"),
+PAGES = [("home", ""), ("books", "books/"), ("coaching", "coaching/"),
          ("business", "business/"), ("memberships", "memberships/")]
 
 
