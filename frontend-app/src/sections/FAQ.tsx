@@ -101,7 +101,7 @@ const FAQ = () => {
     },
     {
       question: "Do you offer corporate or team pricing?",
-      answer: "Yes! We offer special pricing for teams of 5 or more. This includes bulk licenses, team dashboards, and optional private workshops. Contact us at valuetovictory@gmail.com for a custom quote based on your team size and needs.",
+      answer: "Yes! We offer special pricing for teams of 5 or more. This includes bulk licenses, team dashboards, and optional private workshops. Contact us at hello@valuetovictory.com for a custom quote based on your team size and needs.",
       category: "Support"
     }
   ];
@@ -190,7 +190,7 @@ const FAQ = () => {
             <h3 className="text-xl font-bold text-black mb-3">Still have questions?</h3>
             <p className="text-[var(--text-body)] mb-6">Can't find the answer you're looking for? Our team is here to help.</p>
             <a 
-              href="mailto:valuetovictory@gmail.com"
+              href="mailto:hello@valuetovictory.com"
               className="inline-flex items-center gap-2 btn-primary"
             >
               Contact Support
