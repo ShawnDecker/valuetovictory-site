@@ -8,6 +8,10 @@
       "destination": "https://assessment.valuetovictory.com/daily?utm_source=valuetovictory&utm_medium=short-link&utm_campaign=newsletter"
     },
     {
+      "source": "/assessments",
+      "destination": "https://assessment.valuetovictory.com/?utm_source=valuetovictory&utm_medium=short-link&utm_campaign=assessment"
+    },
+    {
       "source": "/free-book",
       "destination": "https://assessment.valuetovictory.com/free-book.html"
     },
