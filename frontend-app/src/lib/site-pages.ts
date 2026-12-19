@@ -31,6 +31,24 @@ const SECTION_PAGE: Record<string, string> = {
   subscriptions: PAGES.memberships,
 };
 
+// Old one-page links still out there (emails, posts, bookmarks): valuetovictory.com/#services etc.
+// Arriving on the home page with one of these, main.tsx forwards to where the section lives now.
+const LEGACY_HASH: Record<string, string> = {
+  coaching: `${PAGES.coaching}#coaching-prices`,
+  books: PAGES.books,
+  business: PAGES.business,
+  membership: `${PAGES.memberships}#subscriptions`,
+  memberships: `${PAGES.memberships}#subscriptions`,
+  pricing: `${PAGES.memberships}#subscriptions`,
+};
+
+// Where an old home-page link (/#id) should go now, or null if it still lives on the home page.
+export const movedSectionHref = (id: string): string | null => {
+  if (LEGACY_HASH[id]) return LEGACY_HASH[id];
+  const page = SECTION_PAGE[id];
+  return page && page !== PAGES.home ? `${page}#${id}` : null;
+};
+
 // The link target for a section: "/memberships#subscriptions".
 export const sectionHref = (id: string): string => `${SECTION_PAGE[id] ?? PAGES.home}#${id}`;
 
