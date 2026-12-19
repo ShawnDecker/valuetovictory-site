@@ -15,8 +15,9 @@ export const COACHING_RATES = [
 export const firstSessionPrice = (price: number) => Math.round(price * (1 - FIRST_SESSION_DISCOUNT));
 
 export const COACHING_LINKS = {
-  freeCall: `${FUNNEL}/consult`,    // free 30-minute call with Shawn (same link as the coaching page)
-  freeCallMinutes: 30,
+  // Free 15-minute intro call (Shawn's 12-19 table; same Calendly event the Six Paths button uses).
+  freeCall: 'https://calendly.com/valuetovictory/15min?utm_source=valuetovictory.com&utm_campaign=coaching_rates',
+  freeCallMinutes: 15,
   fullPage: `${FUNNEL}/coaching`,   // full coaching page with booking + member discounts
   pricing: `${FUNNEL}/pricing`,
 } as const;
