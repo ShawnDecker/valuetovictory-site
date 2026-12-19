@@ -70,6 +70,34 @@
     {
       "source": "/terms-of-service.html",
       "destination": "https://assessment.valuetovictory.com/terms"
+    },
+    {
+      "source": "/coaching/",
+      "destination": "https://assessment.valuetovictory.com/coaching?utm_source=valuetovictory&utm_medium=short-link&utm_campaign=coaching"
+    },
+    {
+      "source": "/terms.html",
+      "destination": "https://assessment.valuetovictory.com/terms"
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "https://assessment.valuetovictory.com/privacy"
+    },
+    {
+      "source": "/product/running-from-miracles",
+      "destination": "https://assessment.valuetovictory.com/free-book.html"
+    },
+    {
+      "source": "/product/running-from-miracles/",
+      "destination": "https://assessment.valuetovictory.com/free-book.html"
+    },
+    {
+      "source": "/donation-history",
+      "destination": "/"
+    },
+    {
+      "source": "/donation-history/",
+      "destination": "/"
     }
   ],
   "rewrites": [
