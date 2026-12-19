@@ -6,8 +6,6 @@ const CONSULT = 'https://assessment.valuetovictory.com/consult';
 const SITES = [
   { name: 'shawnedecker.com', what: 'Author and speaker site', href: 'https://shawnedecker.com/', img: '/samples/web-shawnedecker.jpg' },
   { name: 'The Value Engine', what: 'Free assessment, membership and checkout', href: 'https://assessment.valuetovictory.com/', img: '/samples/web-value-engine.jpg' },
-  { name: 'Value to Victory · Roanoke', what: 'Local services page', href: '/roanoke/', img: '/samples/web-roanoke.jpg' },
-  { name: 'D & D Appraisal Services', what: 'Local business site with request form', href: '/appraisal/', img: '/samples/web-appraisal.jpg' },
 ];
 
 const POINTS = [
