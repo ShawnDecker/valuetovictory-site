@@ -13,11 +13,11 @@
     },
     {
       "source": "/free-book",
-      "destination": "https://assessment.valuetovictory.com/free-book.html"
+      "destination": "https://assessment.valuetovictory.com/free-book"
     },
     {
       "source": "/book",
-      "destination": "https://assessment.valuetovictory.com/free-book.html"
+      "destination": "https://assessment.valuetovictory.com/free-book"
     },
     {
       "source": "/audiobook",
@@ -25,7 +25,7 @@
     },
     {
       "source": "/devotional",
-      "destination": "https://assessment.valuetovictory.com/free-book.html"
+      "destination": "https://assessment.valuetovictory.com/free-book"
     },
     {
       "source": "/assessment",
@@ -85,11 +85,11 @@
     },
     {
       "source": "/product/running-from-miracles",
-      "destination": "https://assessment.valuetovictory.com/free-book.html"
+      "destination": "https://assessment.valuetovictory.com/free-book"
     },
     {
       "source": "/product/running-from-miracles/",
-      "destination": "https://assessment.valuetovictory.com/free-book.html"
+      "destination": "https://assessment.valuetovictory.com/free-book"
     },
     {
       "source": "/donation-history",
