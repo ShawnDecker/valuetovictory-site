@@ -23,14 +23,16 @@ const Navigation = () => {
     }
   };
 
-  const navLinks = [
+  // href = a section on this page; url = another page (opens in the same tab)
+  const navLinks: { label: string; href: string; url?: string }[] = [
     { label: 'Home', href: 'hero' },
     { label: 'About', href: 'about' },
     { label: 'Books', href: 'book' },
     { label: 'Coaching', href: 'services' },
     { label: 'AI Skills', href: 'ai-skills' },
     { label: 'Video Design', href: 'video-design' },
-    { label: 'Membership', href: 'subscriptions' }
+    { label: 'Membership', href: 'subscriptions' },
+    { label: 'Newsletter', href: 'newsletter', url: `${VTV.newsletter}?utm_source=valuetovictory&utm_medium=web&utm_campaign=site-menu&utm_content=nav_newsletter` }
   ];
 
   return (
@@ -88,8 +90,9 @@ const Navigation = () => {
               {navLinks.map((link, index) => (
                 <a
                   key={index}
-                  href={`#${link.href}`}
+                  href={link.url ?? `#${link.href}`}
                   onClick={(e) => {
+                    if (link.url) { setIsMobileMenuOpen(false); return; }
                     e.preventDefault();
                     scrollToSection(link.href);
                   }}
@@ -160,8 +163,9 @@ const Navigation = () => {
               {navLinks.map((link, index) => (
                 <a
                   key={index}
-                  href={`#${link.href}`}
+                  href={link.url ?? `#${link.href}`}
                   onClick={(e) => {
+                    if (link.url) { setIsMobileMenuOpen(false); return; }
                     e.preventDefault();
                     scrollToSection(link.href);
                   }}
