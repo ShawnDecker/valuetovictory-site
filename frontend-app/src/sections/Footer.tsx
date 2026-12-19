@@ -23,6 +23,7 @@ const Footer = () => {
       { label: 'About Us', href: '#about' },
       { label: 'The Book', href: '#book' },
       { label: 'Free Assessment', href: VTV.assessment },
+      { label: 'Free Newsletter', href: `${VTV.newsletter}?utm_source=valuetovictory&utm_medium=web&utm_campaign=site-footer&utm_content=footer_newsletter` },
       { label: 'Links & Socials', href: '/links' }
     ],
     services: [
