@@ -100,7 +100,17 @@
       "destination": "/"
     },
     {
-      "source": "/about/beliefs/:path*",
+      "source": "/about/beliefs",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about/beliefs/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about/beliefs/:path+",
       "destination": "/",
       "permanent": true
     }
