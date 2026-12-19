@@ -9,7 +9,6 @@ import MembershipCompact from './sections/MembershipCompact';
 import AISkills from './sections/AISkills';
 import VideoDesign from './sections/VideoDesign';
 import WebsiteDesign from './sections/WebsiteDesign';
-import DesignSamples from './sections/DesignSamples';
 import Transformation from './sections/Transformation';
 import Subscriptions from './sections/Subscriptions';
 import Resources from './sections/Resources';
@@ -57,7 +56,6 @@ const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
       <AISkills />
       <WebsiteDesign />
       <VideoDesign />
-      <DesignSamples />
     </>
   ),
   memberships: () => (

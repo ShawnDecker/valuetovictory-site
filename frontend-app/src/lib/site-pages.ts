@@ -25,7 +25,7 @@ const SECTION_PAGE: Record<string, string> = {
   'ai-skills': PAGES.business,
   'website-design': PAGES.business,
   'video-design': PAGES.business,
-  'design-samples': PAGES.business,
+  'design-samples': PAGES.business, // inside #video-design since 12-19
   products: PAGES.memberships,
   resources: PAGES.memberships,
   subscriptions: PAGES.memberships,

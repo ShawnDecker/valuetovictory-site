@@ -24,7 +24,8 @@ const Footer = () => {
     services: [
       { label: 'Life Coaching', href: PAGES.coaching },
       { label: 'Coaching Rates', href: `${PAGES.coaching}#coaching-prices` },
-      { label: 'Websites, AI & Video', href: PAGES.business },
+      { label: 'Websites & AI Skills', href: PAGES.business },
+      { label: 'Video & Design', href: `${PAGES.business}#video-design` },
       { label: 'Membership', href: PAGES.memberships }
     ],
     support: [

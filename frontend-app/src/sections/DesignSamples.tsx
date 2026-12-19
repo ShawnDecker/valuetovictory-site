@@ -21,7 +21,7 @@ const Label = ({ title, fmt }: { title: string; fmt: string }) => (
   </div>
 );
 
-const DesignSamples = () => {
+const DesignSamples = ({ embedded = false }: { embedded?: boolean }) => {
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
@@ -60,7 +60,7 @@ const DesignSamples = () => {
   );
 
   return (
-    <section ref={sectionRef} id="design-samples" className="relative w-full py-16 lg:py-24 bg-[var(--bg-light)]">
+    <div ref={sectionRef} id="design-samples" className={`relative w-full ${embedded ? 'pt-20 lg:pt-24 mt-16 border-t border-[var(--border-light)]' : 'py-16 lg:py-24 bg-[var(--bg-light)]'}`}>
       <div className="section-container relative z-10">
         <div {...fade(0, 'text-center max-w-3xl mx-auto mb-12')}>
           <div className="inline-flex items-center gap-2 mb-5">
@@ -68,9 +68,9 @@ const DesignSamples = () => {
             <span className="text-sm font-semibold uppercase tracking-wider text-[var(--burgundy)]">Design</span>
             <div className="w-8 h-[2px] bg-[var(--gold)]" />
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl text-black mb-4">
+          <h3 className="text-2xl sm:text-3xl lg:text-4xl text-black mb-4">
             Social posts, carousels and <span className="text-gradient">everyday marketing</span>
-          </h2>
+          </h3>
           <p className="text-lg text-[var(--text-body)]">
             The pieces a small business needs every week, designed as one system so every post, flyer and email looks like you.
           </p>
@@ -153,7 +153,7 @@ const DesignSamples = () => {
           </a>
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 

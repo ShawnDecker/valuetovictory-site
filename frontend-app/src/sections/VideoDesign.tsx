@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Clapperboard, Smartphone, Captions, Megaphone, ArrowRight } from 'lucide-react';
+import DesignSamples from './DesignSamples';
 
 const CONSULT = 'https://assessment.valuetovictory.com/consult';
 
@@ -35,20 +36,22 @@ const VideoDesign = () => {
   });
 
   return (
-    <section ref={sectionRef} id="video-design" className="relative w-full py-20 lg:py-32 bg-white">
+    // Video and Design are one section (Shawn 12-19: "put video design and design together").
+    // #design-samples still exists inside, so old links land here.
+    <section ref={sectionRef} id="video-design" className="relative w-full py-20 lg:py-28 bg-white">
       <div className="section-container relative z-10">
         <div {...fade(0, "text-center max-w-3xl mx-auto mb-14")}>
           <div className="inline-flex items-center gap-2 mb-6">
             <div className="w-8 h-[2px] bg-[var(--gold)]" />
-            <span className="text-sm font-semibold uppercase tracking-wider text-[var(--burgundy)]">Video Design</span>
+            <span className="text-sm font-semibold uppercase tracking-wider text-[var(--burgundy)]">Video &amp; Design</span>
             <div className="w-8 h-[2px] bg-[var(--gold)]" />
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl text-black mb-6">
-            Video design help for <span className="text-gradient">social media</span>
+            Video and design for <span className="text-gradient">social media</span>
           </h2>
           <p className="text-lg text-[var(--text-body)]">
-            Need videos for your business but don&rsquo;t have the time or the tools? We help small businesses plan, edit and
-            design social media video that tells your story and gives people a next step.
+            Need videos, posts and marketing pieces but don&rsquo;t have the time or the tools? We plan, edit and design
+            social media video and everyday marketing that tells your story and gives people a next step.
           </p>
         </div>
 
@@ -90,12 +93,14 @@ const VideoDesign = () => {
 
         <p {...fade(400, "text-center text-sm text-[var(--text-body)] mt-6")}>Samples made from our own footage. Tap a video to play it with sound.</p>
 
-        <div {...fade(450, "flex justify-center mt-12")}>
+        <div {...fade(450, "flex justify-center mt-10")}>
           <a href={CONSULT} className="btn-primary flex items-center justify-center gap-2">
             Book a free 30-minute call <ArrowRight className="w-5 h-5" />
           </a>
         </div>
       </div>
+
+      <DesignSamples embedded />
     </section>
   );
 };
