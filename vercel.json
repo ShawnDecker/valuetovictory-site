@@ -36,6 +36,10 @@
       "destination": "https://assessment.valuetovictory.com/join"
     },
     {
+      "source": "/coaching",
+      "destination": "https://assessment.valuetovictory.com/coaching?utm_source=valuetovictory&utm_medium=short-link&utm_campaign=coaching"
+    },
+    {
       "source": "/pricing",
       "destination": "https://assessment.valuetovictory.com/pricing.html"
     },
