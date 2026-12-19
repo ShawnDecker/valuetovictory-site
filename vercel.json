@@ -4,6 +4,10 @@
   "installCommand": "cd frontend-app && npm install",
   "redirects": [
     {
+      "source": "/newsletter",
+      "destination": "https://assessment.valuetovictory.com/daily?utm_source=valuetovictory&utm_medium=short-link&utm_campaign=newsletter"
+    },
+    {
       "source": "/free-book",
       "destination": "https://assessment.valuetovictory.com/free-book.html"
     },
