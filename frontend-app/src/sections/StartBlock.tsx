@@ -21,7 +21,7 @@ interface StartBlockProps {
 // Order T, P, I, N, K (Shawn 12-19): Time first, the container for the other four.
 // Mini version of the assessment site's hero (Shawn 12-19: "the one like the other"):
 // cream panel with the headline, navy panel with the gauge mark and the five pillars in T P I N K order.
-const PILLARS = ['T', 'P', 'I', 'N', 'K'] as const;
+const PILLAR_ROWS = [['T', 'Time', 36], ['P', 'People', 72], ['I', 'Influence', 48], ['N', 'Numbers', 84], ['K', 'Knowledge', 60]] as const;
 
 const AssessmentThumb = () => (
   <div className="relative aspect-[16/9] rounded-2xl overflow-hidden border border-[var(--gold)]/40 grid grid-cols-[1.45fr_1fr]" aria-hidden="true">
@@ -33,13 +33,17 @@ const AssessmentThumb = () => (
       <span className="mt-2.5 self-start rounded-md bg-[#c9952e] text-[#14161a] text-[9px] sm:text-[10px] font-semibold px-2.5 py-1">Take the Free Assessment</span>
     </div>
     {/* Gauge moved up, T P I N K as score bars (Shawn 12-19). */}
-    <div className="bg-[radial-gradient(ellipse_at_50%_20%,#1d2b4a,#0b1220_80%)] flex flex-col items-center justify-start pt-3 sm:pt-4 pb-3 gap-2 sm:gap-3 border-l-2 border-[#c9952e]">
-      <img src="/brand/assessment-gauge.svg" alt="" width={64} height={64} className="w-11 h-11 sm:w-14 sm:h-14 drop-shadow-xl" />
-      <div className="flex-1 flex items-end gap-1.5 sm:gap-2 w-full justify-center px-3">
-        {PILLARS.map((l, i) => (
-          <div key={l} className="flex flex-col items-center gap-1 h-full justify-end">
-            <div className="w-3 sm:w-5 rounded-t-sm bg-gradient-to-t from-[#8a5a1a] to-[#e7c27a]" style={{ height: `${[78, 55, 66, 40, 88][i]}%` }} />
-            <span className="text-[7px] sm:text-[10px] font-bold text-[#e7c27a] leading-none">{l}</span>
+    <div className="bg-[radial-gradient(ellipse_at_50%_20%,#1d2b4a,#0b1220_80%)] flex flex-col items-center justify-start pt-2.5 sm:pt-3 pb-2.5 gap-1.5 sm:gap-2 border-l-2 border-[#c9952e]">
+      <img src="/brand/assessment-gauge.svg" alt="" width={64} height={64} className="w-9 h-9 sm:w-12 sm:h-12 drop-shadow-xl" />
+      {/* Score rows like the earlier card (Shawn 12-19: "like you had earlier"). */}
+      <div className="flex-1 w-full flex flex-col justify-center gap-1 px-2 sm:px-3">
+        {PILLAR_ROWS.map(([l, name, v], k) => (
+          <div key={l} className={`rounded-md px-1.5 sm:px-2 py-[3px] sm:py-1 flex items-center gap-1.5 ${k === 0 ? 'bg-white' : 'bg-white/10'}`}>
+            <span className={`text-[8px] sm:text-[10px] font-bold w-2 sm:w-2.5 ${k === 0 ? 'text-[var(--burgundy)]' : 'text-[#e7c27a]'}`}>{l}</span>
+            <span className={`text-[7px] sm:text-[9px] w-11 sm:w-12 truncate ${k === 0 ? 'text-black' : 'text-white/80'}`}>{name}</span>
+            <span className={`flex-1 h-1 sm:h-1.5 rounded-full ${k === 0 ? 'bg-black/10' : 'bg-white/10'}`}>
+              <span className="block h-full rounded-full bg-gradient-to-r from-[#8b5a2b] to-[#e7c27a]" style={{ width: `${v}%` }} />
+            </span>
           </div>
         ))}
       </div>
