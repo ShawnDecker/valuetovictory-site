@@ -21,7 +21,7 @@
     },
     {
       "source": "/audiobook",
-      "destination": "https://assessment.valuetovictory.com/audiobook.html"
+      "destination": "https://assessment.valuetovictory.com/audiobook"
     },
     {
       "source": "/devotional",
@@ -37,15 +37,15 @@
     },
     {
       "source": "/pricing",
-      "destination": "https://assessment.valuetovictory.com/pricing.html"
+      "destination": "https://assessment.valuetovictory.com/pricing"
     },
     {
       "source": "/member",
-      "destination": "https://assessment.valuetovictory.com/member.html"
+      "destination": "https://assessment.valuetovictory.com/member"
     },
     {
       "source": "/professionals",
-      "destination": "https://assessment.valuetovictory.com/professionals.html"
+      "destination": "https://assessment.valuetovictory.com/professionals"
     },
     {
       "source": "/privacy",
@@ -98,6 +98,21 @@
     {
       "source": "/donation-history/",
       "destination": "/"
+    },
+    {
+      "source": "/about/beliefs",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about/beliefs/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about/beliefs/:path+",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "rewrites": [
