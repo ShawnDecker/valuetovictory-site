@@ -13,7 +13,7 @@ const ServiceCard = ({ icon, title, description, delay, isVisible }: ServiceCard
   // Condensed 2026-11-27: icon + title + one line. Feature bullets and per-card links removed.
   return (
     <a
-      href="#subscriptions"
+      href="#coaching-prices"
       className={`group flex items-start gap-4 bg-white border border-[var(--border-light)] border-t-[3px] border-t-[var(--burgundy)] p-5 hover:shadow-[0_18px_40px_-24px_rgba(20,22,26,.35)] transition-all duration-500 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
       style={{ transitionDelay: `${delay}ms` }}
     >

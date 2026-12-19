@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, Clock, Users, TrendingUp, Brain, BookOpen } from 'lucide-react';
+import { goToSection, sectionHref } from '@/lib/site-pages';
 
 const About = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -138,11 +139,8 @@ const About = () => {
 
             {/* CTA Link */}
             <a
-              href="#subscriptions"
-              onClick={(e) => {
-                e.preventDefault();
-                document.getElementById('subscriptions')?.scrollIntoView({ behavior: 'smooth' });
-              }}
+              href={sectionHref('subscriptions')}
+              onClick={(e) => goToSection('subscriptions', e)}
               className={`inline-flex items-center gap-2 text-black font-semibold group transition-all duration-400 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
               style={{ transitionTimingFunction: 'var(--ease-expo-out)', transitionDelay: '400ms' }}
             >

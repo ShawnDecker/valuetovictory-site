@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, Play, BookOpen, Users, Star } from 'lucide-react';
 import { VTV, go } from '@/lib/vtv-links';
+import { goToSection } from '@/lib/site-pages';
 
 const Hero = () => {
   const [isLoaded, setIsLoaded] = useState(false);
@@ -9,13 +10,6 @@ const Hero = () => {
   useEffect(() => {
     setIsLoaded(true);
   }, []);
-
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
 
   return (
     <section 
@@ -84,7 +78,7 @@ const Hero = () => {
                 <ArrowRight className="ml-2 w-5 h-5 transition-transform duration-300 group-hover:translate-x-2" />
               </button>
               <button
-                onClick={() => scrollToSection('subscriptions')}
+                onClick={() => goToSection('subscriptions')}
                 className="btn-secondary group"
               >
                 <Play className="mr-2 w-5 h-5" />
