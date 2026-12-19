@@ -25,10 +25,10 @@ const About = () => {
   }, []);
 
   const pinkElements = [
-    { letter: 'P', word: 'People', icon: <Users className="w-6 h-6" />, desc: 'The relationships that shape your life' },
-    { letter: 'I', word: 'Influence', icon: <TrendingUp className="w-6 h-6" />, desc: 'Your ability to impact others' },
-    { letter: 'N', word: 'Numbers', icon: <BookOpen className="w-6 h-6" />, desc: 'The unbiased language of value' },
-    { letter: 'K', word: 'Knowledge', icon: <Brain className="w-6 h-6" />, desc: 'Wisdom that multiplies success' }
+    { letter: 'P', word: 'People', icon: <Users className="w-6 h-6" />, desc: 'The relationships that shape your life', pains: ['Relationships that drain you', 'Feeling unheard at home or work', 'No one in your corner'] },
+    { letter: 'I', word: 'Influence', icon: <TrendingUp className="w-6 h-6" />, desc: 'Your ability to impact others', pains: ['Your ideas get passed over', 'Hard to lead or persuade', 'Stuck in the same role'] },
+    { letter: 'N', word: 'Numbers', icon: <BookOpen className="w-6 h-6" />, desc: 'The unbiased language of value', pains: ['Money leaks you can’t see', 'Working hard, not getting ahead', 'Guessing instead of knowing'] },
+    { letter: 'K', word: 'Knowledge', icon: <Brain className="w-6 h-6" />, desc: 'Wisdom that multiplies success', pains: ['Learning you never use', 'Too much info, no plan', 'Skills falling behind'] }
   ];
 
   return (
@@ -65,12 +65,23 @@ const About = () => {
                     className={`bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-500 hover:-translate-y-1 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
                     style={{ transitionDelay: `${200 + index * 100}ms` }}
                   >
-                    <div className="w-12 h-12 bg-[var(--gold)]/10 rounded-xl flex items-center justify-center mb-4 text-[var(--gold-text)]">
-                      {element.icon}
+                    {/* Letter on top, icon moved to the corner, pain points as bullets (Shawn 12-19). */}
+                    <div className="flex items-start justify-between mb-1">
+                      <div className="text-4xl font-bold text-[var(--gold-text)] leading-none">{element.letter}</div>
+                      <div className="w-9 h-9 bg-[var(--gold)]/10 rounded-lg flex items-center justify-center text-[var(--gold-text)] [&>svg]:w-5 [&>svg]:h-5">
+                        {element.icon}
+                      </div>
                     </div>
-                    <div className="text-3xl font-bold text-[var(--gold-text)] mb-1">{element.letter}</div>
-                    <div className="font-bold text-black mb-2">{element.word}</div>
-                    <div className="text-sm text-[var(--text-body)]">{element.desc}</div>
+                    <div className="font-bold text-black mb-1">{element.word}</div>
+                    <div className="text-sm text-[var(--text-body)] mb-3">{element.desc}</div>
+                    <ul className="space-y-1.5 border-t border-[var(--border-light)] pt-3">
+                      {element.pains.map((pain) => (
+                        <li key={pain} className="flex items-start gap-2 text-xs text-[var(--text-body)]">
+                          <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[var(--burgundy)] flex-shrink-0" />
+                          {pain}
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 ))}
               </div>
@@ -86,6 +97,11 @@ const About = () => {
                 </div>
                 <div className="text-2xl font-bold text-white">TIME</div>
                 <div className="text-white/60 text-sm mt-1">86,400 seconds every day</div>
+                <ul className="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-1.5 text-xs text-white/75">
+                  {['Busy all day, nothing done', 'No time for what matters', 'Always catching up'].map((pain) => (
+                    <li key={pain} className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-[var(--gold)]" />{pain}</li>
+                  ))}
+                </ul>
               </div>
             </div>
           </div>

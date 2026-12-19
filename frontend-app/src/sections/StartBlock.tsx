@@ -19,23 +19,26 @@ interface StartBlockProps {
 // Card thumbnails: the assessment's copper gauge mark over a P.I.N.K. pillar chart, and the
 // Newsletter's gold envelope over a small inbox preview. Same marks the assessment app uses.
 // Order T, P, I, N, K (Shawn 12-19): Time first, the container for the other four.
-// Same look as the Newsletter thumbnail (Shawn 12-19: "make similar to the top of the newsletter").
-const PILLARS = [['T', 'Time', 36], ['P', 'People', 72], ['I', 'Influence', 48], ['N', 'Numbers', 84], ['K', 'Knowledge', 60]] as const;
+// Mini version of the assessment site's hero (Shawn 12-19: "the one like the other"):
+// cream panel with the headline, navy panel with the gauge mark and the five pillars in T P I N K order.
+const PILLARS = ['T', 'P', 'I', 'N', 'K'] as const;
 
 const AssessmentThumb = () => (
-  <div className="relative aspect-[16/9] rounded-2xl overflow-hidden bg-[linear-gradient(135deg,#1a1c21,#0c0d10)] border border-[var(--gold)]/40" aria-hidden="true">
-    <img src="/brand/assessment-gauge.svg" alt="" width={64} height={64} className="absolute left-5 top-5 w-16 h-16 sm:w-20 sm:h-20 drop-shadow-xl" />
-    <div className="absolute left-5 bottom-4 text-[11px] uppercase tracking-[0.16em] text-[var(--gold)] font-semibold">Your P.I.N.K. score</div>
-    <div className="absolute right-4 top-4 bottom-4 w-[52%] flex flex-col justify-between">
-      {PILLARS.map(([l, name, v], i) => (
-        <div key={l} className={`rounded-lg px-3 py-1.5 flex items-center gap-2 ${i === 0 ? 'bg-white' : 'bg-white/10'}`}>
-          <span className={`text-[11px] font-bold w-3 ${i === 0 ? 'text-[var(--burgundy)]' : 'text-[var(--gold)]'}`}>{l}</span>
-          <span className={`text-[10px] w-14 truncate ${i === 0 ? 'text-black' : 'text-white/80'}`}>{name}</span>
-          <span className={`flex-1 h-1.5 rounded-full ${i === 0 ? 'bg-black/10' : 'bg-white/10'}`}>
-            <span className="block h-full rounded-full bg-gradient-to-r from-[#8b5a2b] to-[var(--gold)]" style={{ width: `${v}%` }} />
-          </span>
-        </div>
-      ))}
+  <div className="relative aspect-[16/9] rounded-2xl overflow-hidden border border-[var(--gold)]/40 grid grid-cols-[1.45fr_1fr]" aria-hidden="true">
+    <div className="bg-[#faf7f1] flex flex-col justify-center px-4 sm:px-5">
+      <div className="text-[8px] sm:text-[9px] font-semibold tracking-[0.18em] uppercase text-[#9a6b1f] mb-1.5">Free 5-minute assessment</div>
+      <div className="text-[#14213d] font-extrabold leading-[1.05] text-lg sm:text-2xl">
+        What&rsquo;s your <span className="block font-serif italic font-normal text-[#a07a2c]">Master Value</span>Score?
+      </div>
+      <span className="mt-2.5 self-start rounded-md bg-[#c9952e] text-[#14161a] text-[9px] sm:text-[10px] font-semibold px-2.5 py-1">Take the Free Assessment</span>
+    </div>
+    <div className="bg-[radial-gradient(ellipse_at_50%_20%,#1d2b4a,#0b1220_80%)] flex flex-col items-center justify-center gap-3 border-l-2 border-[#c9952e]">
+      <img src="/brand/assessment-gauge.svg" alt="" width={64} height={64} className="w-14 h-14 sm:w-16 sm:h-16 drop-shadow-xl" />
+      <div className="flex gap-1 sm:gap-1.5">
+        {PILLARS.map((l) => (
+          <span key={l} className="w-4 h-4 sm:w-6 sm:h-6 rounded-full border border-[#c9952e]/70 text-[#e7c27a] text-[7px] sm:text-[10px] font-bold flex items-center justify-center">{l}</span>
+        ))}
+      </div>
     </div>
   </div>
 );
