@@ -80,7 +80,7 @@ const AISkills = () => {
         </div>
 
         <div {...fade(250, "flex flex-col sm:flex-row gap-3 justify-center mt-10")}>
-          <a href="#subscriptions" className="btn-primary flex items-center justify-center gap-2">
+          <a href="/memberships#subscriptions" className="btn-primary flex items-center justify-center gap-2">
             See which plan includes what <ArrowRight className="w-5 h-5" />
           </a>
           <button

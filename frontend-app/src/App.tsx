@@ -1,19 +1,28 @@
-import Navigation from './sections/Navigation';
+import SiteLayout from './layout/SiteLayout';
 import Hero from './sections/Hero';
 import About from './sections/About';
 import Book from './sections/Book';
 import Services from './sections/Services';
+import CoachingPrices from './sections/CoachingPrices';
+import CoachingHero from './sections/CoachingHero';
+import MembershipCompact from './sections/MembershipCompact';
 import AISkills from './sections/AISkills';
 import VideoDesign from './sections/VideoDesign';
-import DesignSamples from './sections/DesignSamples';
+import WebsiteDesign from './sections/WebsiteDesign';
 import Transformation from './sections/Transformation';
 import Subscriptions from './sections/Subscriptions';
 import Resources from './sections/Resources';
 import Products from './sections/Products';
-import CTA from './sections/CTA';
-import Footer from './sections/Footer';
+import StartBlock from './sections/StartBlock';
+import Doorways from './sections/Doorways';
+import BooksBar from './sections/BooksBar';
 import WelcomePopup from './sections/WelcomePopup';
+import type { ReactElement } from 'react';
+import type { PageKey } from './lib/site-pages';
 
+// Shawn 2026-12-19: the long one-page site is split into a short home page and one page per topic.
+// Each HTML entry (index.html, about/index.html, ...) sets <body data-page="..."> and this picks the page.
+//
 // Template sections with fabricated content are intentionally NOT rendered until the
 // marketing-page rebuild replaces them with REAL content:
 //   SuccessStories + Testimonials — fabricated endorsements + "98%/5,000+" stats
@@ -21,37 +30,58 @@ import WelcomePopup from './sections/WelcomePopup';
 //   Pricing       — duplicate fake card-collection checkout + wrong prices + false money-back
 //   Challenges    — fake "redirect to purchase" alert
 //   FAQ           — wrong prices/tiers + false 14-day money-back + placeholder email
-// Kept sections were verified free of false stats/testimonials/guarantees.
 
-function App() {
+const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
+  home: () => (
+    <>
+      <Hero />
+      <StartBlock variant="top" page="home" />
+      {/* Small books bar between the free-start cards and The Story (Shawn 12-19). */}
+      <BooksBar />
+      {/* About lives on the home page (Shawn 12-19: "put home and about together"). */}
+      <About />
+      <Transformation />
+      <Doorways />
+    </>
+  ),
+  books: () => <Book />,
+  // Coaching first, membership smaller underneath (the reverse of /memberships). Shawn 12-19.
+  coaching: () => (
+    <>
+      <CoachingHero />
+      <CoachingPrices />
+      <Services />
+      <MembershipCompact />
+    </>
+  ),
+  business: () => (
+    <>
+      <AISkills />
+      <WebsiteDesign />
+      <VideoDesign />
+    </>
+  ),
+  memberships: () => (
+    <>
+      <Subscriptions />
+      {/* Coaching rates right under the plans (Shawn 12-19: "membership, and below that coaching rates"). */}
+      <CoachingPrices />
+      <Products />
+      {/* Free tools sit under the products (Shawn 12-19). */}
+      <Resources />
+    </>
+  ),
+};
+
+function App({ page }: { page: PageKey }) {
+  const Sections = PAGE_SECTIONS[page];
   return (
-    <div className="min-h-screen bg-white">
-      <a
-        href="#main"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[10000] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-black focus:text-white focus:outline focus:outline-2 focus:outline-[var(--gold)]"
-      >
-        Skip to main content
-      </a>
-      <Navigation />
-      <main id="main" tabIndex={-1} className="focus:outline-none">
-        <Hero />
-        <About />
-        <Book />
-        <Services />
-        <AISkills />
-        <VideoDesign />
-        <DesignSamples />
-        <Products />
-        <Transformation />
-        {/* Resources re-added 2026-07-10 as an honest section: free tools open the
-            real assessment, email -> real signup, no fake downloads. */}
-        <Resources />
-        <Subscriptions />
-        <CTA />
-      </main>
-      <Footer />
-      <WelcomePopup />
-    </div>
+    <>
+      <SiteLayout page={page}>
+        <Sections />
+      </SiteLayout>
+      {page === 'home' && <WelcomePopup />}
+    </>
   );
 }
 

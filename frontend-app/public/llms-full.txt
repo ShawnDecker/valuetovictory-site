@@ -9,6 +9,13 @@
 - [About the P.I.N.K. framework](https://assessment.valuetovictory.com/about-pink)
 - [FAQ](https://assessment.valuetovictory.com/faq)
 
+## Site pages
+
+- [Coaching](https://valuetovictory.com/coaching): the six paths, coaching rates and a free call.
+- [Membership](https://valuetovictory.com/memberships): VictoryPath, Value Builder and Victory VIP side by side, member workbooks, free tools.
+- [Business](https://valuetovictory.com/business): website design, AI skills, video design help, social posts.
+- [Books](https://valuetovictory.com/books): Running From Miracles and The Lost Art of Value.
+
 ## Membership, coaching and books
 
 - [Pricing](https://assessment.valuetovictory.com/pricing): VictoryPath $29/mo or $290/yr, Value Builder $47/mo or $470/yr, Victory VIP $497/mo.
@@ -17,10 +24,10 @@
 
 ## AI skills, video design and coaching
 
-- [AI Skills](https://valuetovictory.com/#ai-skills): Practical AI for small business owners, included in every membership. Level 1 (every plan): 100 prompts, which AI to use for what, 12 simple workflows, safety basics. Level 2 (Value Builder, Victory VIP): all 10 Top-10 AI Skill Packs with playbooks for 10 professions. Level 3 (Victory VIP): your own AI assistants, multi-step workflows, automations and agents with a human trust check.
+- [AI Skills](https://valuetovictory.com/business#ai-skills): Practical AI for small business owners, included in every membership. Level 1 (every plan): 100 prompts, which AI to use for what, 12 simple workflows, safety basics. Level 2 (Value Builder, Victory VIP): all 10 Top-10 AI Skill Packs with playbooks for 10 professions. Level 3 (Victory VIP): your own AI assistants, multi-step workflows, automations and agents with a human trust check.
 - [AI Skill Packs](https://assessment.valuetovictory.com/professionals): Playbooks applying AI to 10 professions.
-- [Video design help](https://valuetovictory.com/#video-design): Short-form reels, brand and promo videos, captions and editing, and video ads for small business social media. Start with a free 30-minute call.
-- [Coaching](https://valuetovictory.com/#services): Life, business and relationship coaching with Shawn Decker. [Book a free 30-minute call](https://assessment.valuetovictory.com/consult).
+- [Video & Design](https://valuetovictory.com/business#video-design): Short-form reels, brand and promo videos, captions and editing, video ads, plus social posts, carousels, flyers and banners for small business. Start with a free 30-minute call.
+- [Coaching](https://valuetovictory.com/coaching): Life coaching ($300 / 60 min) and real estate consulting ($300 / 30 min, $500 / 60 min) with Shawn Decker; first session 20% off. [Book a free 30-minute call](https://assessment.valuetovictory.com/consult).
 
 ## Local
 
@@ -32,27 +39,23 @@
 - [Privacy policy](https://assessment.valuetovictory.com/privacy)
 - [Terms of service](https://assessment.valuetovictory.com/terms)
 
-## Full homepage text (https://valuetovictory.com/)
+## Full text of https://valuetovictory.com/
 
 Skip to main content
 New here? See where your time and value stand.Take the Free Assessment
 Member Log In
 Value to Victory
 Home
-About
 Books
 Coaching
-AI Skills
-Video Design
+Business
 Membership
 Newsletter
 Join Now
 Home
-About
 Books
 Coaching
-AI Skills
-Video Design
+Business
 Membership
 Newsletter
 Member Log In
@@ -76,21 +79,63 @@ Shawn E. Decker
 Author & Coach
 20+ Years
 Building a Business
+Start Here, Free
+Two free ways to start today
+Free 5-minute assessment
+What’s your Master ValueScore?Take the Free Assessment
+TTime
+PPeople
+IInfluence
+NNumbers
+KKnowledge
+Take the free assessment
+25 questions, about 5 minutes. See your P.I.N.K. score across People, Influence, Numbers, Knowledge and Time, and where your value is leaking.
+No credit card
+Free score and report
+A personal action plan
+Take the Free Assessment
+VALUE TO VICTORY
+The Newsletter
+✦
+Master Your Value
+Free · every day
+Get the free Newsletter
+A short daily email from Shawn: one idea about time, value and people you can use the same day.
+FreeGet the Newsletter→
+Free. Unsubscribe any time.
+Two books by Shawn
+Running From Miracles·The Lost Art of Value
+One free. One new.See the books
 P
 People
 The relationships that shape your life
+Relationships that drain you
+Feeling unheard at home or work
+No one in your corner
 I
 Influence
 Your ability to impact others
+Your ideas get passed over
+Hard to lead or persuade
+Stuck in the same role
 N
 Numbers
 The unbiased language of value
+Money leaks you can’t see
+Working hard, not getting ahead
+Guessing instead of knowing
 K
 Knowledge
 Wisdom that multiplies success
+Learning you never use
+Too much info, no plan
+Skills falling behind
 All Contained Within
 TIME
 86,400 seconds every day
+Busy all day, nothing done
+No time for what matters
+Always catching up
 The Story
 Value Is the Currency of Life
 For more than 20 years I've built a business on one skill: seeing what something is really worth. Across more than 12,000 clients, the same truth kept showing up, and it reaches far beyond business: value is the currency of life.
@@ -98,6 +143,92 @@ Out of years of study and practice, I built the Time for P.I.N.K. Framework: a s
 Now I teach it through my books, coaching and speaking, so you can see where your time and value are leaking, and fix it.
 "The Lost Art of Value isn't just a book — it's a roadmap for measuring what truly matters and building a life that reflects it."— Shawn Decker, Author
 Explore the Products
+The Experience
+Built on 24 Years of Valuing
+Everything here comes from a career of telling people what things are really worth
+0+
+Clients
+0+
+Hundreds Helped
+0%
+Designed To Bring Value to You
+Real Tools, Real Life
+Explore
+Where would you like to go next?
+Coaching
+One on one with Shawn
+Six Paths to Transformation
+Life coaching and real estate consulting with Shawn. See the rates and book a free call.Open coaching
+Membership
+VictoryPath · Value Builder · VIP
+Join the Value Revolution
+VictoryPath, Value Builder and Victory VIP side by side, plus the member workbooks and free tools.Open membership
+For Your Business
+Websites · AI · Video & Design
+Websites, AI skills, video and social posts
+Website design, practical AI for small business owners, video design help, and ready-made social posts.Open for your business
+Books
+One free. One new.
+Running From Miracles and The Lost Art of Value
+Shawn's two books: the free e-book, the audiobook, and the P.I.N.K. framework in full.Open books
+Value to Victory
+Guiding your journey to success through expert coaching across six life dimensions.
+Stay Inspired
+Company
+About Us
+The Books
+Free Assessment
+Free Newsletter
+Links & Socials
+Services
+Life Coaching
+Coaching Rates
+Websites & AI Skills
+Video & Design
+Membership
+Support
+Contact Us
+FAQ
+Member Log In
+Privacy Policy
+Terms of Service
+Contact
+Roanoke Valley, Virginia
+540-632-6503
+hello@valuetovictory.com
+Pages
+Home
+About
+Books
+Coaching
+Business
+Membership
+The Lost Art of Value
+Links & Socials
+© 2026 Value to Victory. All rights reserved.
+
+## Full text of https://valuetovictory.com/books
+
+Skip to main content
+New here? See where your time and value stand.Take the Free Assessment
+Member Log In
+Value to Victory
+Home
+Books
+Coaching
+Business
+Membership
+Newsletter
+Join Now
+Home
+Books
+Coaching
+Business
+Membership
+Newsletter
+Member Log In
+Get the Free Book
+Join Membership
 Books
 Running From Miracles
 It’s Time to Come Home · Shawn E. Decker
@@ -110,6 +241,126 @@ Amazon Kindle
 Apple Books
 Kobo
 Everand
+The Lost Art of Value
+Time for P.I.N.K. · Shawn E. Decker
+The book behind the P.I.N.K. framework: the four things every valuation actually runs on, and how to measure what truly matters so you can build a life that reflects it.
+Get the eBook — $17.77
+Read more about the book
+Or order it on Amazon
+Kindle $17.77
+Paperback $27.77
+Hardcover $34.77
+Start Here, Free
+Ready to transform your life?
+Free 5-minute assessment
+What’s your Master ValueScore?Take the Free Assessment
+TTime
+PPeople
+IInfluence
+NNumbers
+KKnowledge
+Take the free assessment
+25 questions, about 5 minutes. See your P.I.N.K. score across People, Influence, Numbers, Knowledge and Time, and where your value is leaking.
+No credit card
+Free score and report
+A personal action plan
+Take the Free Assessment
+VALUE TO VICTORY
+The Newsletter
+✦
+Master Your Value
+Free · every day
+Get the free Newsletter
+A short daily email from Shawn: one idea about time, value and people you can use the same day.
+FreeGet the Newsletter→
+Free. Unsubscribe any time.
+Rather talk?
+Call 540-632-6503
+Value to Victory
+Guiding your journey to success through expert coaching across six life dimensions.
+Stay Inspired
+Company
+About Us
+The Books
+Free Assessment
+Free Newsletter
+Links & Socials
+Services
+Life Coaching
+Coaching Rates
+Websites & AI Skills
+Video & Design
+Membership
+Support
+Contact Us
+FAQ
+Member Log In
+Privacy Policy
+Terms of Service
+Contact
+Roanoke Valley, Virginia
+540-632-6503
+hello@valuetovictory.com
+Pages
+Home
+About
+Books
+Coaching
+Business
+Membership
+The Lost Art of Value
+Links & Socials
+© 2026 Value to Victory. All rights reserved.
+
+## Full text of https://valuetovictory.com/coaching
+
+Skip to main content
+New here? See where your time and value stand.Take the Free Assessment
+Member Log In
+Value to Victory
+Home
+Books
+Coaching
+Business
+Membership
+Newsletter
+Join Now
+Home
+Books
+Coaching
+Business
+Membership
+Newsletter
+Member Log In
+Get the Free Book
+Join Membership
+Coaching with Shawn
+One hour can change what you do next.
+Life coaching and real estate consulting, one on one with Shawn E. Decker. Bring the decision you are stuck on and leave with a plan.
+Sessions from $300
+Your first session is 20% off
+Not sure yet? A free 15-minute call
+Book a free 15-minute call
+See the rates
+Shawn E. Decker
+Coach · Author of two books
+Rates
+Work with Shawn one on one
+Your first session is 20% off. Members save more on every session.
+Life Coaching
+60 minutes
+$300
+$240 for your first session
+Real Estate Consulting
+30 minutes
+$300
+$240 for your first session
+Real Estate Consulting
+60 minutes
+$500
+$400 for your first session
+Book a free 15-minute call
+Full coaching details and member discounts
 Coaching
 Six Paths to Transformation
 One-on-one coaching for every part of your life. Pick the path that fits where you are.
@@ -127,6 +378,99 @@ Spiritual Health Coaching
 Discover purpose, inner peace, and a deeper connection to what matters most.
 Not sure where to start? Fifteen minutes, no charge.
 Book a Free 15-Minute Call
+Membership
+Members save on every session
+Compare all plans
+VictoryPath$29/mo
+Daily coaching emails, community, AI Skills Level 110% off coaching
+Value Builder$47/mo
+Two seats for you and your partner, AI Skills Level 215% off coaching
+Victory VIP$497/mo
+A 1:1 coaching session every month, AI Skills Level 320% off coaching
+Start Here, Free
+Ready to transform your life?
+Free 5-minute assessment
+What’s your Master ValueScore?Take the Free Assessment
+TTime
+PPeople
+IInfluence
+NNumbers
+KKnowledge
+Take the free assessment
+25 questions, about 5 minutes. See your P.I.N.K. score across People, Influence, Numbers, Knowledge and Time, and where your value is leaking.
+No credit card
+Free score and report
+A personal action plan
+Take the Free Assessment
+VALUE TO VICTORY
+The Newsletter
+✦
+Master Your Value
+Free · every day
+Get the free Newsletter
+A short daily email from Shawn: one idea about time, value and people you can use the same day.
+FreeGet the Newsletter→
+Free. Unsubscribe any time.
+Rather talk?
+Call 540-632-6503
+Value to Victory
+Guiding your journey to success through expert coaching across six life dimensions.
+Stay Inspired
+Company
+About Us
+The Books
+Free Assessment
+Free Newsletter
+Links & Socials
+Services
+Life Coaching
+Coaching Rates
+Websites & AI Skills
+Video & Design
+Membership
+Support
+Contact Us
+FAQ
+Member Log In
+Privacy Policy
+Terms of Service
+Contact
+Roanoke Valley, Virginia
+540-632-6503
+hello@valuetovictory.com
+Pages
+Home
+About
+Books
+Coaching
+Business
+Membership
+The Lost Art of Value
+Links & Socials
+© 2026 Value to Victory. All rights reserved.
+
+## Full text of https://valuetovictory.com/business
+
+Skip to main content
+New here? See where your time and value stand.Take the Free Assessment
+Member Log In
+Value to Victory
+Home
+Books
+Coaching
+Business
+Membership
+Newsletter
+Join Now
+Home
+Books
+Coaching
+Business
+Membership
+Newsletter
+Member Log In
+Get the Free Book
+Join Membership
 AI Skills
 AI skills for your business
 Put AI on the busywork, keep the judgment yours. Every membership includes it, and each level builds on the one before.
@@ -141,9 +485,27 @@ Victory VIP
 Your own AI assistants · Multi-step workflows and automations · Agents, with a human trust checkVictory VIP
 See which plan includes what
 Browse the Skill Packs
-Video Design
-Video design help for social media
-Need videos for your business but don’t have the time or the tools? We help small businesses plan, edit and design social media video that tells your story and gives people a next step.
+Website Design
+Websites that bring you work
+We design and build websites for small businesses, authors and local services: a site that looks the part, explains what you do, and turns visitors into calls, bookings and sign-ups.
+shawnedecker.com/
+shawnedecker.com
+Author and speaker site
+assessment.valuetovictory.com/
+The Value Engine
+Free assessment, membership and checkout
+Built for phones first
+Most visitors arrive on a phone, so every page is designed there first.
+A clear next step
+Booking, sign-up and request forms that send the lead straight to you.
+Found on Google and AI
+Search basics, share previews and AI-readable pages set up from day one.
+Fast and easy to update
+Quick to load, simple to change, and hosted without a monthly site builder.
+Talk about your website: free 30-minute call
+Video & Design
+Video and design for social media
+Need videos, posts and marketing pieces but don’t have the time or the tools? We plan, edit and design social media video and everyday marketing that tells your story and gives people a next step.
 16:9 · website and YouTube
 Brand and promo videos
 Story-driven videos that explain what you do and why it matters, cut for each platform.
@@ -176,6 +538,154 @@ Profile banner
 LinkedIn · 1584 x 396
 Samples from our own brand. Yours are built from your photos, your colors and your offers.
 Book a free 30-minute call
+Start Here, Free
+Ready to transform your life?
+Free 5-minute assessment
+What’s your Master ValueScore?Take the Free Assessment
+TTime
+PPeople
+IInfluence
+NNumbers
+KKnowledge
+Take the free assessment
+25 questions, about 5 minutes. See your P.I.N.K. score across People, Influence, Numbers, Knowledge and Time, and where your value is leaking.
+No credit card
+Free score and report
+A personal action plan
+Take the Free Assessment
+VALUE TO VICTORY
+The Newsletter
+✦
+Master Your Value
+Free · every day
+Get the free Newsletter
+A short daily email from Shawn: one idea about time, value and people you can use the same day.
+FreeGet the Newsletter→
+Free. Unsubscribe any time.
+Rather talk?
+Call 540-632-6503
+Value to Victory
+Guiding your journey to success through expert coaching across six life dimensions.
+Stay Inspired
+Company
+About Us
+The Books
+Free Assessment
+Free Newsletter
+Links & Socials
+Services
+Life Coaching
+Coaching Rates
+Websites & AI Skills
+Video & Design
+Membership
+Support
+Contact Us
+FAQ
+Member Log In
+Privacy Policy
+Terms of Service
+Contact
+Roanoke Valley, Virginia
+540-632-6503
+hello@valuetovictory.com
+Pages
+Home
+About
+Books
+Coaching
+Business
+Membership
+The Lost Art of Value
+Links & Socials
+© 2026 Value to Victory. All rights reserved.
+
+## Full text of https://valuetovictory.com/memberships
+
+Skip to main content
+New here? See where your time and value stand.Take the Free Assessment
+Member Log In
+Value to Victory
+Home
+Books
+Coaching
+Business
+Membership
+Newsletter
+Join Now
+Home
+Books
+Coaching
+Business
+Membership
+Newsletter
+Member Log In
+Get the Free Book
+Join Membership
+Membership
+Join the Value Revolution
+Start free with your value assessment, then keep growing every month
+Monthly
+YearlySave 17%
+Already a member?
+Log in
+Most Popular
+VictoryPath
+Begin your journey to understanding value
+$29/month
+AI Skills · Level 1
+100 ready-to-use prompts, 12 simple workflows, which AI to use for what, and the safety basics
+The free P.I.N.K. Value Assessment
+Daily coaching sequence
+Running From Miracles devotional
+Community access
+10% member discount on coaching
+Spouse or partner seat
+Priority coaching
+Become a Member
+Value Builder
+For a spouse or partner, building value together
+$47/month
+AI Skills · Level 2
+Everything in Level 1, plus all 10 Top-10 AI Skill Packs and playbooks for 10 professions
+Everything in VictoryPath
+Two seats (you + your spouse or partner)
+Shared progress + reports
+Priority community support
+15% member discount on coaching
+Premium 1-on-1 access
+Build Your Value
+Victory VIP
+The complete transformation experience
+$497/month
+AI Skills · Level 3
+Everything in Level 2, plus your own AI assistants, multi-step automations, and agents with a human trust check
+Everything in Value Builder
+Premium coaching access
+Custom value strategy
+Direct line to the team
+20% member discount on coaching
+Go VIP
+Cancel anytime
+Free assessment — no card needed
+Secure Stripe checkout
+Rates
+Work with Shawn one on one
+Your first session is 20% off. Members save more on every session.
+Life Coaching
+60 minutes
+$300
+$240 for your first session
+Real Estate Consulting
+30 minutes
+$300
+$240 for your first session
+Real Estate Consulting
+60 minutes
+$500
+$400 for your first session
+Book a free 15-minute call
+Full coaching details and member discounts
 Products
 Master the Lost Art of Value
 Member workbooks are included with your membership. The Lost Art of Value is included with annual and Victory VIP plans, and anyone can order it today for $17.77. Three workbooks are ready now; the rest are in development and arrive free when they ship.
@@ -245,16 +755,6 @@ P.I.N.K. Daily Journal
 90-day guided journal to implement P.I.N.K. daily.
 Includedwith membership
 Unlock with membership
-The Experience
-Built on 24 Years of Valuing
-Everything here comes from a career of telling people what things are really worth
-0+
-Clients
-0+
-Hundreds Helped
-0%
-Designed To Bring Value to You
-Real Tools, Real Life
 Free Tools
 Start with the free assessment
 Your P.I.N.K. worksheet is a free, interactive assessment — no download required. Score all five areas and get a personalized action plan in minutes.
@@ -269,75 +769,47 @@ Open the free tool
 Get New Resources First
 Free tools, templates, and insights — delivered to your inbox.
 Get Access
-Membership
-Join the Value Revolution
-Start free with your value assessment, then keep growing every month
-Monthly
-YearlySave 17%
-Already a member?
-Log in
-Most Popular
-VictoryPath
-Begin your journey to understanding value
-$29/month
-AI Skills · Level 1
-100 ready-to-use prompts, 12 simple workflows, which AI to use for what, and the safety basics
-The free P.I.N.K. Value Assessment
-Daily coaching sequence
-Running From Miracles devotional
-Community access
-10% member discount on coaching
-Spouse or partner seat
-Priority coaching
-Become a Member
-Value Builder
-For a spouse or partner, building value together
-$47/month
-AI Skills · Level 2
-Everything in Level 1, plus all 10 Top-10 AI Skill Packs and playbooks for 10 professions
-Everything in VictoryPath
-Two seats (you + your spouse or partner)
-Shared progress + reports
-Priority community support
-15% member discount on coaching
-Premium 1-on-1 access
-Build Your Value
-Victory VIP
-The complete transformation experience
-$497/month
-AI Skills · Level 3
-Everything in Level 2, plus your own AI assistants, multi-step automations, and agents with a human trust check
-Everything in Value Builder
-Premium coaching access
-Custom value strategy
-Direct line to the team
-20% member discount on coaching
-Go VIP
-Cancel anytime
-Free assessment — no card needed
-Secure Stripe checkout
-Get Started
-Ready to Transform Your Life?
-Take the free 5-minute value assessment and see your number. No card required — just clarity on what your time is really worth.
+Start Here, Free
+Ready to transform your life?
+Free 5-minute assessment
+What’s your Master ValueScore?Take the Free Assessment
+TTime
+PPeople
+IInfluence
+NNumbers
+KKnowledge
+Take the free assessment
+25 questions, about 5 minutes. See your P.I.N.K. score across People, Influence, Numbers, Knowledge and Time, and where your value is leaking.
+No credit card
+Free score and report
+A personal action plan
 Take the Free Assessment
+VALUE TO VICTORY
+The Newsletter
+✦
+Master Your Value
+Free · every day
+Get the free Newsletter
+A short daily email from Shawn: one idea about time, value and people you can use the same day.
+FreeGet the Newsletter→
+Free. Unsubscribe any time.
+Rather talk?
 Call 540-632-6503
-No Credit Card Required
-5-Minute Assessment
-100% Confidential
 Value to Victory
 Guiding your journey to success through expert coaching across six life dimensions.
 Stay Inspired
 Company
 About Us
-The Book
+The Books
 Free Assessment
 Free Newsletter
 Links & Socials
 Services
 Life Coaching
-Business Coaching
-Relationship Coaching
-All Services
+Coaching Rates
+Websites & AI Skills
+Video & Design
+Membership
 Support
 Contact Us
 FAQ
@@ -348,14 +820,13 @@ Contact
 Roanoke Valley, Virginia
 540-632-6503
 hello@valuetovictory.com
-On this page
+Pages
+Home
 About
-The Book
-Services
-AI Skills
-Video & Design
-Products
-Resources
+Books
+Coaching
+Business
 Membership
-Contact
+The Lost Art of Value
+Links & Socials
 © 2026 Value to Victory. All rights reserved.

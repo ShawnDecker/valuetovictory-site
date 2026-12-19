@@ -20,6 +20,10 @@ export default defineConfig({
       input: {
         main: path.resolve(__dirname, 'index.html'),
         shawnedecker: path.resolve(__dirname, 'shawnedecker.html'),
+        books: path.resolve(__dirname, 'books/index.html'),
+        coaching: path.resolve(__dirname, 'coaching/index.html'),
+        business: path.resolve(__dirname, 'business/index.html'),
+        memberships: path.resolve(__dirname, 'memberships/index.html'),
       },
     },
   },

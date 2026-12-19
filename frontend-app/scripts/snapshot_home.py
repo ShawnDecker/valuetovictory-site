@@ -1,4 +1,4 @@
-"""Snapshot the rendered homepage so search engines and AI crawlers can read it.
+"""Snapshot every rendered page (home, about, books, coaching, business, memberships) so search engines and AI crawlers can read it.
 
 AI crawlers (GPTBot, ClaudeBot, PerplexityBot) do not run JavaScript, so the
 React homepage looked empty to them (~1,100 characters). This script renders the
@@ -78,17 +78,11 @@ class Text(HTMLParser):
             self.out.append(data)
 
 
-def main():
-    url = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:4317/"
-    inner = root_inner(render(url))
-    inner = re.sub(r' code-path="[^"]*"', "", inner)  # dev inspector attributes
-    if len(inner) < 20000:
-        sys.exit(f"snapshot looks too small ({len(inner)} bytes) - page did not render?")
+PAGES = [("home", ""), ("books", "books/"), ("coaching", "coaching/"),
+         ("business", "business/"), ("memberships", "memberships/")]
 
-    os.makedirs(os.path.join(APP, "prerender"), exist_ok=True)
-    with open(os.path.join(APP, "prerender", "home.html"), "w", encoding="utf8") as f:
-        f.write(inner)
 
+def visible_text(inner):
     t = Text()
     t.feed(inner)
     lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in "".join(t.out).split("\n")]
@@ -97,13 +91,27 @@ def main():
         if ln and ln != prev:
             text.append(ln)
         prev = ln
+    return text
+
+
+def main():
+    base = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:4317/"
+    os.makedirs(os.path.join(APP, "prerender"), exist_ok=True)
     with open(os.path.join(APP, "public", "llms.txt"), encoding="utf8") as f:
-        llms = f.read().rstrip()
-    full = (llms + "\n\n## Full homepage text (https://valuetovictory.com/)\n\n"
-            + "\n".join(text) + "\n")
+        full = f.read().rstrip() + "\n"
+    for page, path in PAGES:
+        inner = root_inner(render(base + path))
+        inner = re.sub(r' code-path="[^"]*"', "", inner)  # dev inspector attributes
+        if len(inner) < 5000:
+            sys.exit(f"{page}: snapshot looks too small ({len(inner)} bytes) - page did not render?")
+        with open(os.path.join(APP, "prerender", f"{page}.html"), "w", encoding="utf8") as f:
+            f.write(inner)
+        url = "https://valuetovictory.com/" + path.rstrip("/")
+        full += f"\n## Full text of {url}\n\n" + "\n".join(visible_text(inner)) + "\n"
+        print(f"prerender/{page}.html {len(inner)} bytes")
     with open(os.path.join(APP, "public", "llms-full.txt"), "w", encoding="utf8") as f:
         f.write(full)
-    print(f"prerender/home.html {len(inner)} bytes; llms-full.txt {len(full)} chars")
+    print(f"llms-full.txt {len(full)} chars")
 
 
 if __name__ == "__main__":

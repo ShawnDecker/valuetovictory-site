@@ -1,8 +1,9 @@
 import { useState, useEffect } from 'react';
 import { Menu, X, ShoppingCart, Sparkles, LogIn, ArrowRight } from 'lucide-react';
 import { VTV, go } from '@/lib/vtv-links';
+import { PAGES, type PageKey } from '@/lib/site-pages';
 
-const Navigation = () => {
+const Navigation = ({ current = 'home' }: { current?: PageKey }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -15,24 +16,14 @@ const Navigation = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-      setIsMobileMenuOpen(false);
-    }
-  };
-
-  // href = a section on this page; url = another page (opens in the same tab)
-  const navLinks: { label: string; href: string; url?: string }[] = [
-    { label: 'Home', href: 'hero' },
-    { label: 'About', href: 'about' },
-    { label: 'Books', href: 'book' },
-    { label: 'Coaching', href: 'services' },
-    { label: 'AI Skills', href: 'ai-skills' },
-    { label: 'Video Design', href: 'video-design' },
-    { label: 'Membership', href: 'subscriptions' },
-    { label: 'Newsletter', href: 'newsletter', url: `${VTV.newsletter}?utm_source=valuetovictory&utm_medium=web&utm_campaign=site-menu&utm_content=nav_newsletter` }
+  // Each menu item is its own page (Shawn 2026-12-19); Newsletter opens the sign-up page.
+  const navLinks: { label: string; url: string; page?: PageKey }[] = [
+    { label: 'Home', url: PAGES.home, page: 'home' },
+    { label: 'Books', url: PAGES.books, page: 'books' },
+    { label: 'Coaching', url: PAGES.coaching, page: 'coaching' },
+    { label: 'Business', url: PAGES.business, page: 'business' },
+    { label: 'Membership', url: PAGES.memberships, page: 'memberships' },
+    { label: 'Newsletter', url: `${VTV.newsletter}?utm_source=valuetovictory&utm_medium=web&utm_campaign=site-menu&utm_content=nav_newsletter` }
   ];
 
   return (
@@ -71,14 +62,7 @@ const Navigation = () => {
         <div className={`section-container transition-all duration-500 ${isScrolled ? 'py-3' : 'py-5'}`}>
           <div className="flex items-center justify-between">
             {/* Logo */}
-            <a
-              href="#hero"
-              onClick={(e) => {
-                e.preventDefault();
-                scrollToSection('hero');
-              }}
-              className="flex items-center gap-2"
-            >
+            <a href={PAGES.home} className="flex items-center gap-2">
               <img src="/brand/vtv-crest-nav.png" alt="Value to Victory crest" width="40" height="46" className="h-11 w-auto" />
               <span className={`text-xl font-bold transition-colors duration-300 ${isScrolled ? 'text-black' : 'text-black'}`}>
                 Value to Victory
@@ -90,15 +74,12 @@ const Navigation = () => {
               {navLinks.map((link, index) => (
                 <a
                   key={index}
-                  href={link.url ?? `#${link.href}`}
-                  onClick={(e) => {
-                    if (link.url) { setIsMobileMenuOpen(false); return; }
-                    e.preventDefault();
-                    scrollToSection(link.href);
-                  }}
+                  href={link.url}
+                  aria-current={link.page === current ? 'page' : undefined}
+                  onClick={() => setIsMobileMenuOpen(false)}
                   className={`relative font-medium transition-colors duration-300 group text-sm ${
                     isScrolled ? 'text-black hover:text-[var(--gold)]' : 'text-black hover:text-[var(--gold)]'
-                  }`}
+                  } ${link.page === current ? 'text-[var(--gold-text)]' : ''}`}
                 >
                   {link.label}
                   <span className="absolute -bottom-1 left-0 w-0 h-[2px] bg-[var(--gold)] transition-all duration-300 group-hover:w-full" />
@@ -163,12 +144,9 @@ const Navigation = () => {
               {navLinks.map((link, index) => (
                 <a
                   key={index}
-                  href={link.url ?? `#${link.href}`}
-                  onClick={(e) => {
-                    if (link.url) { setIsMobileMenuOpen(false); return; }
-                    e.preventDefault();
-                    scrollToSection(link.href);
-                  }}
+                  href={link.url}
+                  aria-current={link.page === current ? 'page' : undefined}
+                  onClick={() => setIsMobileMenuOpen(false)}
                   className="block py-3 text-lg font-medium text-black hover:text-[var(--gold)] transition-colors duration-300 border-b border-[var(--border-light)]"
                 >
                   {link.label}

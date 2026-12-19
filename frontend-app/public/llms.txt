@@ -9,6 +9,13 @@
 - [About the P.I.N.K. framework](https://assessment.valuetovictory.com/about-pink)
 - [FAQ](https://assessment.valuetovictory.com/faq)
 
+## Site pages
+
+- [Coaching](https://valuetovictory.com/coaching): the six paths, coaching rates and a free call.
+- [Membership](https://valuetovictory.com/memberships): VictoryPath, Value Builder and Victory VIP side by side, member workbooks, free tools.
+- [Business](https://valuetovictory.com/business): website design, AI skills, video design help, social posts.
+- [Books](https://valuetovictory.com/books): Running From Miracles and The Lost Art of Value.
+
 ## Membership, coaching and books
 
 - [Pricing](https://assessment.valuetovictory.com/pricing): VictoryPath $29/mo or $290/yr, Value Builder $47/mo or $470/yr, Victory VIP $497/mo.
@@ -17,10 +24,10 @@
 
 ## AI skills, video design and coaching
 
-- [AI Skills](https://valuetovictory.com/#ai-skills): Practical AI for small business owners, included in every membership. Level 1 (every plan): 100 prompts, which AI to use for what, 12 simple workflows, safety basics. Level 2 (Value Builder, Victory VIP): all 10 Top-10 AI Skill Packs with playbooks for 10 professions. Level 3 (Victory VIP): your own AI assistants, multi-step workflows, automations and agents with a human trust check.
+- [AI Skills](https://valuetovictory.com/business#ai-skills): Practical AI for small business owners, included in every membership. Level 1 (every plan): 100 prompts, which AI to use for what, 12 simple workflows, safety basics. Level 2 (Value Builder, Victory VIP): all 10 Top-10 AI Skill Packs with playbooks for 10 professions. Level 3 (Victory VIP): your own AI assistants, multi-step workflows, automations and agents with a human trust check.
 - [AI Skill Packs](https://assessment.valuetovictory.com/professionals): Playbooks applying AI to 10 professions.
-- [Video design help](https://valuetovictory.com/#video-design): Short-form reels, brand and promo videos, captions and editing, and video ads for small business social media. Start with a free 30-minute call.
-- [Coaching](https://valuetovictory.com/#services): Life, business and relationship coaching with Shawn Decker. [Book a free 30-minute call](https://assessment.valuetovictory.com/consult).
+- [Video & Design](https://valuetovictory.com/business#video-design): Short-form reels, brand and promo videos, captions and editing, video ads, plus social posts, carousels, flyers and banners for small business. Start with a free 30-minute call.
+- [Coaching](https://valuetovictory.com/coaching): Life coaching ($300 / 60 min) and real estate consulting ($300 / 30 min, $500 / 60 min) with Shawn Decker; first session 20% off. [Book a free 30-minute call](https://assessment.valuetovictory.com/consult).
 
 ## Local
 

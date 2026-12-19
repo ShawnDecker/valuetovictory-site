@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, Play, BookOpen, Users, Star } from 'lucide-react';
 import { VTV, go } from '@/lib/vtv-links';
+import { goToSection } from '@/lib/site-pages';
 
 const Hero = () => {
   const [isLoaded, setIsLoaded] = useState(false);
@@ -10,18 +11,11 @@ const Hero = () => {
     setIsLoaded(true);
   }, []);
 
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
     <section 
       ref={heroRef}
       id="hero"
-      className="relative min-h-screen w-full overflow-hidden bg-white"
+      className="relative w-full overflow-hidden bg-white"
     >
       {/* Background decorative elements */}
       <div className="absolute inset-0 pointer-events-none">
@@ -36,8 +30,8 @@ const Hero = () => {
       </div>
 
       {/* Main content */}
-      <div className="section-container relative z-10 flex min-h-screen items-center">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center w-full pt-32 pb-20 lg:py-0">
+      <div className="section-container relative z-10 flex items-center">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center w-full pt-32 pb-28 lg:pt-36 lg:pb-32">
           {/* Left content */}
           <div className="order-2 lg:order-1 max-w-2xl">
             {/* Badge */}
@@ -84,7 +78,7 @@ const Hero = () => {
                 <ArrowRight className="ml-2 w-5 h-5 transition-transform duration-300 group-hover:translate-x-2" />
               </button>
               <button
-                onClick={() => scrollToSection('subscriptions')}
+                onClick={() => goToSection('subscriptions')}
                 className="btn-secondary group"
               >
                 <Play className="mr-2 w-5 h-5" />

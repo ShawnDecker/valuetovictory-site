@@ -72,10 +72,6 @@
       "destination": "https://assessment.valuetovictory.com/terms"
     },
     {
-      "source": "/coaching/",
-      "destination": "https://assessment.valuetovictory.com/coaching?utm_source=valuetovictory&utm_medium=short-link&utm_campaign=coaching"
-    },
-    {
       "source": "/terms.html",
       "destination": "https://assessment.valuetovictory.com/terms"
     },
@@ -113,6 +109,14 @@
       "source": "/about/beliefs/:path+",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/#about"
+    },
+    {
+      "source": "/about/",
+      "destination": "/#about"
     }
   ],
   "rewrites": [
@@ -127,6 +131,22 @@
     {
       "source": "/links",
       "destination": "/links.html"
+    },
+    {
+      "source": "/books",
+      "destination": "/books/index.html"
+    },
+    {
+      "source": "/coaching",
+      "destination": "/coaching/index.html"
+    },
+    {
+      "source": "/business",
+      "destination": "/business/index.html"
+    },
+    {
+      "source": "/memberships",
+      "destination": "/memberships/index.html"
     }
   ]
 }

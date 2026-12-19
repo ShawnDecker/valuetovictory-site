@@ -1,0 +1,26 @@
+import type { ReactNode } from 'react';
+import Navigation from '@/sections/Navigation';
+import Footer from '@/sections/Footer';
+import StartBlock from '@/sections/StartBlock';
+import type { PageKey } from '@/lib/site-pages';
+
+// Shared shell for every page: skip link, menu, the page's sections, the closing
+// "start here" block (assessment + Newsletter) on every page but home, then the footer.
+const SiteLayout = ({ page, children }: { page: PageKey; children: ReactNode }) => (
+  <div className="min-h-screen bg-white">
+    <a
+      href="#main"
+      className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[10000] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-black focus:text-white focus:outline focus:outline-2 focus:outline-[var(--gold)]"
+    >
+      Skip to main content
+    </a>
+    <Navigation current={page} />
+    <main id="main" tabIndex={-1} className={`focus:outline-none ${page === 'home' ? '' : 'pt-28 lg:pt-32'}`}>
+      {children}
+      {page !== 'home' && <StartBlock variant="closing" page={page} />}
+    </main>
+    <Footer />
+  </div>
+);
+
+export default SiteLayout;
