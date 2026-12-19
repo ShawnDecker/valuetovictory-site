@@ -1,5 +1,5 @@
-import { ArrowRight, CalendarCheck } from 'lucide-react';
-import { COACHING_LINKS, COACHING_RATES, FIRST_SESSION_DISCOUNT, firstSessionPrice } from '@/lib/coaching';
+import { ArrowRight, CalendarCheck, CreditCard } from 'lucide-react';
+import { COACHING_LINKS, COACHING_RATES, FIRST_SESSION_CODE, FIRST_SESSION_DISCOUNT, firstSessionPrice } from '@/lib/coaching';
 import { go } from '@/lib/vtv-links';
 
 // /coaching: the rate card and the free call, right under the Six Paths.
@@ -29,11 +29,21 @@ const CoachingPrices = () => (
             ) : (
               <img src="/brand/shawn-seated-chair.jpg" alt="" aria-hidden="true" width={1000} height={1000} loading="lazy" className="w-full aspect-[3/2] object-cover object-[50%_35%] bg-black" />
             )}
-            <div className="p-7 border-t-[3px] border-t-[var(--burgundy)] flex-1">
+            <div className="p-7 border-t-[3px] border-t-[var(--burgundy)] flex-1 flex flex-col">
             <h3 className="text-xl font-bold text-black mb-1">{r.name}</h3>
             <p className="text-sm text-[var(--text-body)] mb-5">{r.minutes} minutes</p>
             <div className="text-4xl font-bold text-black mb-1">${r.price}</div>
-            <p className="text-sm text-[var(--gold-text)] font-semibold">${firstSessionPrice(r.price)} for your first session</p>
+            <p className="text-sm text-[var(--gold-text)] font-semibold mb-6">${firstSessionPrice(r.price)} for your first session</p>
+            <a
+              href={r.payUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary mt-auto w-full inline-flex items-center justify-center gap-2"
+              aria-label={`Book and pay: ${r.name}, ${r.minutes} minutes, $${r.price}`}
+            >
+              <CreditCard className="w-5 h-5" /> Book &amp; pay
+            </a>
+            <p className="text-xs text-[var(--text-body)] mt-2 text-center">First session? Use code <strong>{FIRST_SESSION_CODE}</strong> at checkout.</p>
             </div>
           </div>
         ))}
