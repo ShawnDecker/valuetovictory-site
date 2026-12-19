@@ -18,17 +18,22 @@ interface StartBlockProps {
 
 // Card thumbnails: the assessment's copper gauge mark over a P.I.N.K. pillar chart, and the
 // Newsletter's gold envelope over a small inbox preview. Same marks the assessment app uses.
-const PILLARS = [['P', 72], ['I', 48], ['N', 84], ['K', 60], ['T', 36]] as const;
+// Order T, P, I, N, K (Shawn 12-19): Time first, the container for the other four.
+// Same look as the Newsletter thumbnail (Shawn 12-19: "make similar to the top of the newsletter").
+const PILLARS = [['T', 'Time', 36], ['P', 'People', 72], ['I', 'Influence', 48], ['N', 'Numbers', 84], ['K', 'Knowledge', 60]] as const;
 
 const AssessmentThumb = () => (
-  <div className="relative aspect-[16/9] rounded-2xl overflow-hidden bg-[radial-gradient(ellipse_at_30%_20%,#1d2b4a,#0b1220)] border border-[#b87333]/40" aria-hidden="true">
+  <div className="relative aspect-[16/9] rounded-2xl overflow-hidden bg-[linear-gradient(135deg,#1a1c21,#0c0d10)] border border-[var(--gold)]/40" aria-hidden="true">
     <img src="/brand/assessment-gauge.svg" alt="" width={64} height={64} className="absolute left-5 top-5 w-16 h-16 sm:w-20 sm:h-20 drop-shadow-xl" />
-    <div className="absolute left-5 bottom-4 text-[11px] uppercase tracking-[0.16em] text-[#d9a066] font-semibold">Your P.I.N.K. score</div>
-    <div className="absolute right-5 bottom-4 top-6 flex items-end gap-2 sm:gap-3">
-      {PILLARS.map(([l, h]) => (
-        <div key={l} className="flex flex-col items-center gap-1.5 h-full justify-end">
-          <div className="w-5 sm:w-7 rounded-t-md bg-gradient-to-t from-[#6b4423] to-[#d9a066]" style={{ height: `${h}%` }} />
-          <span className="text-[11px] font-bold text-white/80">{l}</span>
+    <div className="absolute left-5 bottom-4 text-[11px] uppercase tracking-[0.16em] text-[var(--gold)] font-semibold">Your P.I.N.K. score</div>
+    <div className="absolute right-4 top-4 bottom-4 w-[52%] flex flex-col justify-between">
+      {PILLARS.map(([l, name, v], i) => (
+        <div key={l} className={`rounded-lg px-3 py-1.5 flex items-center gap-2 ${i === 0 ? 'bg-white' : 'bg-white/10'}`}>
+          <span className={`text-[11px] font-bold w-3 ${i === 0 ? 'text-[var(--burgundy)]' : 'text-[var(--gold)]'}`}>{l}</span>
+          <span className={`text-[10px] w-14 truncate ${i === 0 ? 'text-black' : 'text-white/80'}`}>{name}</span>
+          <span className={`flex-1 h-1.5 rounded-full ${i === 0 ? 'bg-black/10' : 'bg-white/10'}`}>
+            <span className="block h-full rounded-full bg-gradient-to-r from-[#8b5a2b] to-[var(--gold)]" style={{ width: `${v}%` }} />
+          </span>
         </div>
       ))}
     </div>
