@@ -97,7 +97,7 @@ def tiny_icon(size):
     return img.resize((size, size), Image.LANCZOS)
 
 
-def og_card(lines, sub, label, out_dir=None, ladder=None):
+def og_card(lines, sub, label, out_dir=None, ladder=None, brand="shawn"):
     """1200x630 share card: crest + name block, serif headline (list of (text, gold?)), sub line, URL pill, headshot right."""
     W, H = 1200, 630
     S = 2
@@ -115,15 +115,28 @@ def og_card(lines, sub, label, out_dir=None, ladder=None):
     base = img
     img = Image.new("RGBA", base.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    ch = 230
-    c = crest.resize((int(crest.width * ch / crest.height), ch), Image.LANCZOS)
-    img.alpha_composite(c, (110, 90))
     x = 110
-    d.text((x + c.width + 36, 120), "SHAWN E. DECKER", font=ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 36),
-           fill=GOLD_SOFT + (255,))
-    d.text((x + c.width + 36, 162), "Coach · Author · Speaker · AI Integration", font=ImageFont.truetype(str(FONTS / "segoeui.ttf"), 34),
-           fill=(200, 210, 228, 255))
-    d.rectangle([x, 336, x + 120, 342], fill=GOLD + (255,))
+    if brand == "vtv":
+        # assessment cards: bigger crest, VALUE TO VICTORY in the name slot
+        ch = 300
+        c = crest.resize((int(crest.width * ch / crest.height), ch), Image.LANCZOS)
+        img.alpha_composite(c, (110, 60))
+        d.text((x + c.width + 40, 128), "VALUE TO VICTORY", font=ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 64),
+               fill=GOLD_SOFT + (255,))
+        d.text((x + c.width + 42, 210), "by Shawn E. Decker", font=ImageFont.truetype(str(FONTS / "segoeui.ttf"), 40),
+               fill=(200, 210, 228, 255))
+        d.rectangle([x, 392, x + 120, 398], fill=GOLD + (255,))
+        head_y = 420
+    else:
+        ch = 230
+        c = crest.resize((int(crest.width * ch / crest.height), ch), Image.LANCZOS)
+        img.alpha_composite(c, (110, 90))
+        d.text((x + c.width + 36, 120), "SHAWN E. DECKER", font=ImageFont.truetype(str(FONTS / "segoeuib.ttf"), 36),
+               fill=GOLD_SOFT + (255,))
+        d.text((x + c.width + 36, 162), "Coach · Author · Speaker · AI Integration", font=ImageFont.truetype(str(FONTS / "segoeui.ttf"), 34),
+               fill=(200, 210, 228, 255))
+        d.rectangle([x, 336, x + 120, 342], fill=GOLD + (255,))
+        head_y = 360
     # headline: largest size that fits 1180px wide and the vertical band 360..(sub)
     max_w, band = 1180, 330 if len(lines) <= 2 else 330
     size = 136 if len(lines) <= 2 else 104
@@ -132,7 +145,7 @@ def og_card(lines, sub, label, out_dir=None, ladder=None):
         if max(d.textlength(t, font=f) for t, _ in lines) <= max_w:
             break
         size -= 4
-    y = 360
+    y = head_y
     lh = int(size * 1.03)
     for t, gold in lines:
         d.text((x, y), t, font=f, fill=(GOLD if gold else (255, 255, 255)) + (255,))
@@ -193,8 +206,13 @@ def main():
             ladder=LADDER).save(ROOT / "og-home-v5.jpg", quality=88, optimize=True, progressive=True)
     # assessment.valuetovictory.com card (copied into the vtv-assessment repo)
     og_card([("You're Not Broke or Stuck.", False), ("You're Losing Value", False), ("and Just Can't See It.", True)],
-            "Free 5-minute assessment · find your top 3", "Show me my top 3  →").save(
-        ROOT / "og-assessment-v3.jpg", quality=88, optimize=True, progressive=True)
+            "Free 5-minute assessment · find your top 3", "Show me my top 3  →", brand="vtv").save(
+        ROOT / "og-assessment-v4.jpg", quality=88, optimize=True, progressive=True)
+    # assessment pricing + coaching cards (copied into vtv-assessment repo)
+    og_card([("Choose Your", False), ("Path.", True)], "Free assessment · Membership · 1-on-1 coaching",
+            "See the plans  →", brand="vtv").save(ROOT / "og-assess-pricing-v2.jpg", quality=88, optimize=True, progressive=True)
+    og_card([("Request a", False), ("Coaching Call.", True)], "Life coaching or real estate consulting · first session 20% off",
+            "Request a call  →", brand="vtv").save(ROOT / "og-assess-coaching-v2.jpg", quality=88, optimize=True, progressive=True)
     (ROOT / "site.webmanifest").write_text("""{
   "name": "Value to Victory",
   "short_name": "VTV",
