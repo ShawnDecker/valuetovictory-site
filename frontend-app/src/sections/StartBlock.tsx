@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowRight, Check, Mail, Sparkles } from 'lucide-react';
+import { ArrowRight, Check, Mail, Phone, Sparkles } from 'lucide-react';
 import { VTV, go } from '@/lib/vtv-links';
 
 // The two first steps, side by side: the free assessment and the free Newsletter.
@@ -172,6 +172,15 @@ const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => 
             )}
           </div>
         </div>
+
+        {dark && (
+          <p className="text-center mt-8 text-white/70">
+            Rather talk?{' '}
+            <a href={VTV.phoneHref} className="inline-flex items-center gap-1.5 font-semibold text-white hover:text-[var(--gold)] underline-offset-4 hover:underline">
+              <Phone className="w-4 h-4" /> Call {VTV.phoneDisplay}
+            </a>
+          </p>
+        )}
       </div>
     </section>
   );
