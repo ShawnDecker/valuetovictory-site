@@ -24,10 +24,10 @@ const CoachingPrices = () => (
         {COACHING_RATES.map((r) => (
           <div key={`${r.name}-${r.minutes}`} className="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col">
             {r.name.startsWith('Real Estate') ? (
-              // The Value Engine house (from the Inspection Cheat Sheet), markers removed.
-              <img src="/brand/value-engine-house.svg" alt="" aria-hidden="true" width={640} height={470} className="w-full aspect-[16/9] object-cover object-center bg-[#eef4f9]" />
+              // Needs Work vs Market-Ready house (Shawn 12-19).
+              <img src="/brand/real-estate-needs-work-market-ready.jpg" alt="" aria-hidden="true" width={1200} height={805} loading="lazy" className="w-full aspect-[3/2] object-cover object-center bg-[#1b1d22]" />
             ) : (
-              <img src="/brand/shawn-coaching-studio.jpg" alt="" aria-hidden="true" width={900} height={885} className="w-full aspect-[16/9] object-cover object-[60%_25%] bg-black" />
+              <img src="/brand/shawn-coaching-studio.jpg" alt="" aria-hidden="true" width={900} height={885} className="w-full aspect-[3/2] object-cover object-[60%_25%] bg-black" />
             )}
             <div className="p-7 border-t-[3px] border-t-[var(--burgundy)] flex-1">
             <h3 className="text-xl font-bold text-black mb-1">{r.name}</h3>
