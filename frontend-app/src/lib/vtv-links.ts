@@ -26,7 +26,7 @@ export const VTV = {
   loav: 'https://valuetovictory.com/loav',  // The Lost Art of Value ebook ($17.77)
 
   // contact (real)
-  email: 'valuetovictory@gmail.com',
+  email: 'hello@valuetovictory.com',
   phoneDisplay: '540-632-6503',
   phoneHref: 'tel:+15406326503',
 
