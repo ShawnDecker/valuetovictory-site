@@ -41,17 +41,16 @@ const AssessmentThumb = () => (
 );
 
 const NewsletterThumb = () => (
-  <div className="relative aspect-[16/9] rounded-2xl overflow-hidden bg-[linear-gradient(135deg,#1a1c21,#0c0d10)] border border-[var(--gold)]/40" aria-hidden="true">
-    <img src="/brand/newsletter-letter-gold.png" alt="" width={96} height={96} className="absolute left-5 top-5 w-16 h-16 sm:w-20 sm:h-20 drop-shadow-xl" />
-    <div className="absolute left-5 bottom-4 text-[11px] uppercase tracking-[0.16em] text-[var(--gold)] font-semibold">Free · every day</div>
-    <div className="absolute right-4 top-5 bottom-5 w-[52%] space-y-2">
-      {[['Value to Victory', 'One idea for today'], ['Value to Victory', 'What is your hour worth?'], ['Value to Victory', 'People are the first pillar']].map(([from, subj], i) => (
-        <div key={i} className={`rounded-lg px-3 py-2 ${i === 0 ? 'bg-white' : 'bg-white/10'}`} style={{ opacity: 1 - i * 0.25 }}>
-          <div className={`text-[10px] font-bold ${i === 0 ? 'text-[var(--burgundy)]' : 'text-[var(--gold)]'}`}>{from}</div>
-          <div className={`text-[11px] truncate ${i === 0 ? 'text-black' : 'text-white/80'}`}>{subj}</div>
-        </div>
-      ))}
+  // Mini version of the /daily header (Shawn 12-19: "make this section more like the newsletter").
+  <div className="relative aspect-[16/9] rounded-2xl overflow-hidden bg-[radial-gradient(ellipse_at_50%_0%,#1d2b4a,#0b1220_75%)] border border-[var(--gold)]/40 flex flex-col items-center justify-center text-center px-4" aria-hidden="true">
+    <img src="/brand/vtv-crest-gold.png" alt="" width={64} height={64} className="w-11 h-11 sm:w-14 sm:h-14 object-contain drop-shadow-xl mb-1.5" />
+    <div className="text-[9px] sm:text-[10px] font-semibold tracking-[0.3em] text-[#d9a640]">VALUE TO VICTORY</div>
+    <div className="font-serif text-2xl sm:text-3xl text-white leading-tight mt-0.5">The Newsletter</div>
+    <div className="flex items-center gap-2 my-1.5 w-2/3">
+      <span className="flex-1 h-px bg-gradient-to-r from-transparent to-[#d9a640]" /><span className="text-[#d9a640] text-[10px]">✦</span><span className="flex-1 h-px bg-gradient-to-l from-transparent to-[#d9a640]" />
     </div>
+    <div className="font-serif italic text-sm sm:text-base text-[#f1dfb6]">Master Your Value</div>
+    <div className="absolute left-4 bottom-3 text-[10px] uppercase tracking-[0.16em] text-[var(--gold)] font-semibold">Free · every day</div>
   </div>
 );
 
@@ -197,9 +196,20 @@ const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => 
                 <button
                   type="submit"
                   disabled={status === 'sending'}
-                  className={`w-full inline-flex items-center justify-center px-7 py-4 font-semibold rounded-xl transition-colors disabled:opacity-60 ${dark ? 'bg-white text-black hover:bg-[var(--gold)]' : 'bg-black text-white hover:bg-[var(--gold)] hover:text-black'}`}
+                  className="w-full inline-flex items-center justify-center gap-4 px-6 py-3 rounded-xl border border-[#b8862f] bg-gradient-to-b from-[#f2cf72] to-[#c9952e] text-[#14161a] shadow-[0_8px_24px_-10px_rgba(201,149,46,.8)] hover:brightness-105 transition disabled:opacity-60"
                 >
-                  {status === 'sending' ? 'Signing you up…' : 'Sign Up Free'}
+                  {status === 'sending' ? (
+                    <span className="font-semibold py-1.5">Signing you up…</span>
+                  ) : (
+                    <>
+                      <img src="/brand/newsletter-letter-navy.png" alt="" width={36} height={36} className="w-9 h-9" />
+                      <span className="flex flex-col items-start leading-tight">
+                        <small className="text-[10px] tracking-[0.18em] uppercase opacity-80">Free</small>
+                        <b className="font-serif font-normal text-lg">Get the Newsletter</b>
+                      </span>
+                      <span className="text-xl ml-auto sm:ml-2">→</span>
+                    </>
+                  )}
                 </button>
                 {status === 'error' && <p role="alert" className={`text-sm ${dark ? 'text-red-300' : 'text-red-700'}`}>{message}</p>}
                 <p className={`text-xs ${dark ? 'text-white/50' : 'text-black/50'}`}>Free. Unsubscribe any time.</p>
