@@ -187,7 +187,7 @@ LADDER = [("Free Assessment", "see where you're losing value"), ("Membership", "
 
 def og_links():
     return og_card([("Value to", False), ("Victory", True)], "", "valuetovictory.com/links",
-                   ladder=LADDER)
+                   ladder=LADDER, brand="vtv")
 
 
 def main():
@@ -201,9 +201,9 @@ def main():
     app_icon(512).save(ROOT / "icon-512.png", optimize=True)
     # maskable: keep the crest inside the 80% safe circle
     app_icon(512, crest_h=0.62, ring=False).save(ROOT / "icon-maskable-512.png", optimize=True)
-    og_links().save(ROOT / "og-links-v5.jpg", quality=88, optimize=True, progressive=True)
+    og_links().save(ROOT / "og-links-v6.jpg", quality=88, optimize=True, progressive=True)
     og_card([("Value to", False), ("Victory", True)], "", "valuetovictory.com",
-            ladder=LADDER).save(ROOT / "og-home-v5.jpg", quality=88, optimize=True, progressive=True)
+            ladder=LADDER, brand="vtv").save(ROOT / "og-home-v6.jpg", quality=88, optimize=True, progressive=True)
     # assessment.valuetovictory.com card (copied into the vtv-assessment repo)
     og_card([("You're Not Broke or Stuck.", False), ("You're Losing Value", False), ("and Just Can't See It.", True)],
             "Free 5-minute assessment · find your top 3", "Show me my top 3  →", brand="vtv").save(
@@ -213,6 +213,10 @@ def main():
             "See the plans  →", brand="vtv").save(ROOT / "og-assess-pricing-v2.jpg", quality=88, optimize=True, progressive=True)
     og_card([("Request a", False), ("Coaching Call.", True)], "Life coaching or real estate consulting · first session 20% off",
             "Request a call  →", brand="vtv").save(ROOT / "og-assess-coaching-v2.jpg", quality=88, optimize=True, progressive=True)
+    og_card([("Value to", False), ("Victory", True)], "Roanoke Valley, Virginia", "valuetovictory.com/roanoke",
+            ladder=[("Coaching", "for those who want to excel"), ("AI Integration", "for your business"),
+                    ("Value Consulting", "real estate, from Vinton")], brand="vtv").save(
+        ROOT / "og-roanoke-v2.jpg", quality=88, optimize=True, progressive=True)
     (ROOT / "site.webmanifest").write_text("""{
   "name": "Value to Victory",
   "short_name": "VTV",
