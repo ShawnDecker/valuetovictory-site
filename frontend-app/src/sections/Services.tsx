@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Heart, Briefcase, Users, Brain, Dumbbell, Sparkles, ArrowRight } from 'lucide-react';
+import PathArt from './PathArt';
+import { COACHING_LINKS } from '@/lib/coaching';
 
 interface ServiceCardProps {
   icon: React.ReactNode;
@@ -7,20 +9,19 @@ interface ServiceCardProps {
   description: string;
   delay: number;
   isVisible: boolean;
+  index: number;
 }
 
-const ServiceCard = ({ icon, title, description, delay, isVisible }: ServiceCardProps) => {
-  // Condensed 2026-11-27: icon + title + one line. Feature bullets and per-card links removed.
+const ServiceCard = ({ icon, title, description, delay, isVisible, index }: ServiceCardProps) => {
+  // 2026-12-19: each path gets its own illustration (PathArt) above the title and one line.
   return (
     <a
       href="#coaching-prices"
-      className={`group flex items-start gap-4 bg-white border border-[var(--border-light)] border-t-[3px] border-t-[var(--burgundy)] p-5 hover:shadow-[0_18px_40px_-24px_rgba(20,22,26,.35)] transition-all duration-500 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
+      className={`group flex flex-col bg-white border border-[var(--border-light)] rounded-2xl overflow-hidden hover:shadow-[0_18px_40px_-24px_rgba(20,22,26,.45)] hover:-translate-y-1 transition-all duration-500 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
       style={{ transitionDelay: `${delay}ms` }}
     >
-      <div className="w-10 h-10 rounded-sm bg-[#14161a] text-[var(--gold-text)] flex items-center justify-center flex-shrink-0 [&>svg]:w-5 [&>svg]:h-5">
-        {icon}
-      </div>
-      <div>
+      <PathArt index={index} icon={icon} label={title} />
+      <div className="p-5 border-t-[3px] border-t-[var(--burgundy)]">
         <h3 className="text-lg text-black leading-tight mb-1 group-hover:text-[var(--burgundy)] transition-colors">{title}</h3>
         <p className="text-sm text-[var(--text-body)] leading-snug">{description}</p>
       </div>
@@ -131,7 +132,7 @@ const Services = () => {
         </div>
 
         {/* Services grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
           {services.map((service, index) => (
             <ServiceCard
               key={index}
@@ -140,6 +141,7 @@ const Services = () => {
               description={service.description}
               delay={200 + index * 60}
               isVisible={isVisible}
+              index={index}
             />
           ))}
         </div>
@@ -151,7 +153,7 @@ const Services = () => {
         >
           <p className="text-[var(--text-body)] mb-4">Not sure where to start? Fifteen minutes, no charge.</p>
           <a 
-            href="https://calendly.com/valuetovictory/15min?utm_source=valuetovictory.com&utm_campaign=services_cta"
+            href={COACHING_LINKS.freeCall}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary inline-flex"

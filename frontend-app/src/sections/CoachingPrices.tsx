@@ -22,17 +22,25 @@ const CoachingPrices = () => (
 
       <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto mb-10">
         {COACHING_RATES.map((r) => (
-          <div key={`${r.name}-${r.minutes}`} className="bg-white rounded-2xl p-7 shadow-lg border-t-[3px] border-t-[var(--burgundy)] flex flex-col">
+          <div key={`${r.name}-${r.minutes}`} className="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col">
+            {r.name.startsWith('Real Estate') ? (
+              // The Value Engine house (from the Inspection Cheat Sheet), markers removed.
+              <img src="/brand/value-engine-house.svg" alt="" aria-hidden="true" width={640} height={470} className="w-full aspect-[16/9] object-cover object-center bg-[#eef4f9]" />
+            ) : (
+              <img src="/brand/shawn-coaching-studio.jpg" alt="" aria-hidden="true" width={900} height={885} className="w-full aspect-[16/9] object-cover object-[60%_25%] bg-black" />
+            )}
+            <div className="p-7 border-t-[3px] border-t-[var(--burgundy)] flex-1">
             <h3 className="text-xl font-bold text-black mb-1">{r.name}</h3>
             <p className="text-sm text-[var(--text-body)] mb-5">{r.minutes} minutes</p>
             <div className="text-4xl font-bold text-black mb-1">${r.price}</div>
             <p className="text-sm text-[var(--gold-text)] font-semibold">${firstSessionPrice(r.price)} for your first session</p>
+            </div>
           </div>
         ))}
       </div>
 
       <div className="flex flex-col sm:flex-row gap-3 justify-center">
-        <button onClick={() => go(COACHING_LINKS.freeCall)} className="btn-primary inline-flex items-center justify-center gap-2">
+        <button onClick={() => window.open(COACHING_LINKS.freeCall, '_blank', 'noopener')} className="btn-primary inline-flex items-center justify-center gap-2">
           <CalendarCheck className="w-5 h-5" />
           Book a free {COACHING_LINKS.freeCallMinutes}-minute call
         </button>

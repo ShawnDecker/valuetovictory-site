@@ -4,6 +4,8 @@ import About from './sections/About';
 import Book from './sections/Book';
 import Services from './sections/Services';
 import CoachingPrices from './sections/CoachingPrices';
+import CoachingHero from './sections/CoachingHero';
+import MembershipCompact from './sections/MembershipCompact';
 import AISkills from './sections/AISkills';
 import VideoDesign from './sections/VideoDesign';
 import DesignSamples from './sections/DesignSamples';
@@ -43,10 +45,13 @@ const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
     </>
   ),
   books: () => <Book />,
+  // Coaching first, membership smaller underneath (the reverse of /memberships). Shawn 12-19.
   coaching: () => (
     <>
-      <Services />
+      <CoachingHero />
       <CoachingPrices />
+      <Services />
+      <MembershipCompact />
     </>
   ),
   business: () => (
@@ -59,6 +64,8 @@ const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
   memberships: () => (
     <>
       <Subscriptions />
+      {/* Coaching rates right under the plans (Shawn 12-19: "membership, and below that coaching rates"). */}
+      <CoachingPrices />
       <Products />
       {/* Free tools sit under the products (Shawn 12-19). */}
       <Resources />

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Value assessment score gauge">
+<defs><radialGradient id="g" cx="50%" cy="35%" r="75%"><stop offset="0" stop-color="#1d2b4a"/><stop offset="1" stop-color="#0b1220"/></radialGradient></defs>
+<rect x="1" y="1" width="62" height="62" rx="10" fill="url(#g)" stroke="#b87333" stroke-opacity=".7"/>
+<path d="M13.02 38.17 A19 19 0 0 1 17.99 26.16" stroke="#6b4423" stroke-width="6.5" stroke-linecap="butt" fill="none"/><path d="M19.16 24.99 A19 19 0 0 1 31.17 20.02" stroke="#8b5a2b" stroke-width="6.5" stroke-linecap="butt" fill="none"/><path d="M32.83 20.02 A19 19 0 0 1 44.84 24.99" stroke="#b87333" stroke-width="6.5" stroke-linecap="butt" fill="none"/><path d="M46.01 26.16 A19 19 0 0 1 50.98 38.17" stroke="#e0a15e" stroke-width="6.5" stroke-linecap="butt" fill="none"/>
+<line x1="32" y1="39" x2="43.82" y2="29.77" stroke="#f3e2c7" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="32" cy="39" r="3.6" fill="#f3e2c7"/><circle cx="32" cy="39" r="1.4" fill="#0b1220"/>
+<rect x="18" y="47" width="28" height="7" rx="1.5" fill="#b87333"/>
+<rect x="21" y="49.6" width="22" height="1.8" rx=".9" fill="#0b1220" opacity=".55"/>
+</svg>

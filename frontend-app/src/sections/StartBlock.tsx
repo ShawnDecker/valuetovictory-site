@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowRight, Check, Mail, Phone, Sparkles } from 'lucide-react';
+import { ArrowRight, Check, Phone } from 'lucide-react';
 import { VTV, go } from '@/lib/vtv-links';
 
 // The two first steps, side by side: the free assessment and the free Newsletter.
@@ -15,6 +15,40 @@ interface StartBlockProps {
   variant?: 'top' | 'closing';
   page?: string; // which page it sits on, for utm_content
 }
+
+// Card thumbnails: the assessment's copper gauge mark over a P.I.N.K. pillar chart, and the
+// Newsletter's gold envelope over a small inbox preview. Same marks the assessment app uses.
+const PILLARS = [['P', 72], ['I', 48], ['N', 84], ['K', 60], ['T', 36]] as const;
+
+const AssessmentThumb = () => (
+  <div className="relative aspect-[16/9] rounded-2xl overflow-hidden bg-[radial-gradient(ellipse_at_30%_20%,#1d2b4a,#0b1220)] border border-[#b87333]/40" aria-hidden="true">
+    <img src="/brand/assessment-gauge.svg" alt="" width={64} height={64} className="absolute left-5 top-5 w-16 h-16 sm:w-20 sm:h-20 drop-shadow-xl" />
+    <div className="absolute left-5 bottom-4 text-[11px] uppercase tracking-[0.16em] text-[#d9a066] font-semibold">Your P.I.N.K. score</div>
+    <div className="absolute right-5 bottom-4 top-6 flex items-end gap-2 sm:gap-3">
+      {PILLARS.map(([l, h]) => (
+        <div key={l} className="flex flex-col items-center gap-1.5 h-full justify-end">
+          <div className="w-5 sm:w-7 rounded-t-md bg-gradient-to-t from-[#6b4423] to-[#d9a066]" style={{ height: `${h}%` }} />
+          <span className="text-[11px] font-bold text-white/80">{l}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+);
+
+const NewsletterThumb = () => (
+  <div className="relative aspect-[16/9] rounded-2xl overflow-hidden bg-[linear-gradient(135deg,#1a1c21,#0c0d10)] border border-[var(--gold)]/40" aria-hidden="true">
+    <img src="/brand/newsletter-letter-gold.png" alt="" width={96} height={96} className="absolute left-5 top-5 w-16 h-16 sm:w-20 sm:h-20 drop-shadow-xl" />
+    <div className="absolute left-5 bottom-4 text-[11px] uppercase tracking-[0.16em] text-[var(--gold)] font-semibold">Free · every day</div>
+    <div className="absolute right-4 top-5 bottom-5 w-[52%] space-y-2">
+      {[['Value to Victory', 'One idea for today'], ['Value to Victory', 'What is your hour worth?'], ['Value to Victory', 'People are the first pillar']].map(([from, subj], i) => (
+        <div key={i} className={`rounded-lg px-3 py-2 ${i === 0 ? 'bg-white' : 'bg-white/10'}`} style={{ opacity: 1 - i * 0.25 }}>
+          <div className={`text-[10px] font-bold ${i === 0 ? 'text-[var(--burgundy)]' : 'text-[var(--gold)]'}`}>{from}</div>
+          <div className={`text-[11px] truncate ${i === 0 ? 'text-black' : 'text-white/80'}`}>{subj}</div>
+        </div>
+      ))}
+    </div>
+  </div>
+);
 
 const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => {
   const [name, setName] = useState('');
@@ -90,10 +124,8 @@ const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => 
 
         <div className="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
           {/* Free assessment */}
-          <div className={`rounded-3xl p-7 lg:p-9 flex flex-col ${dark ? 'bg-white/5 border border-white/15' : 'bg-white shadow-lg'}`}>
-            <div className="w-12 h-12 rounded-xl bg-[var(--gold)] text-black flex items-center justify-center mb-5">
-              <Sparkles className="w-6 h-6" />
-            </div>
+          <div className={`rounded-3xl p-5 lg:p-7 flex flex-col ${dark ? 'bg-white/5 border border-white/15' : 'bg-white shadow-lg'}`}>
+            <div className="mb-6"><AssessmentThumb /></div>
             <h3 className={`text-2xl font-bold mb-3 ${dark ? 'text-white' : 'text-black'}`}>Take the free assessment</h3>
             <p className={`mb-5 ${dark ? 'text-white/75' : 'text-[var(--text-body)]'}`}>
               25 questions, about 5 minutes. See your P.I.N.K. score across People, Influence, Numbers, Knowledge and Time, and where your value is leaking.
@@ -113,10 +145,8 @@ const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => 
           </div>
 
           {/* Free Newsletter */}
-          <div id={variant === 'top' ? 'newsletter' : undefined} className={`rounded-3xl p-7 lg:p-9 flex flex-col ${dark ? 'bg-white/5 border border-white/15' : 'bg-white shadow-lg'}`}>
-            <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-5 ${dark ? 'bg-white text-black' : 'bg-black text-[var(--gold)]'}`}>
-              <Mail className="w-6 h-6" />
-            </div>
+          <div id={variant === 'top' ? 'newsletter' : undefined} className={`rounded-3xl p-5 lg:p-7 flex flex-col ${dark ? 'bg-white/5 border border-white/15' : 'bg-white shadow-lg'}`}>
+            <div className="mb-6"><NewsletterThumb /></div>
             <h3 className={`text-2xl font-bold mb-3 ${dark ? 'text-white' : 'text-black'}`}>Get the free Newsletter</h3>
             <p className={`mb-6 ${dark ? 'text-white/75' : 'text-[var(--text-body)]'}`}>
               A short daily email from Shawn: one idea about time, value and people you can use the same day.
