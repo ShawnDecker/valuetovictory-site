@@ -16,7 +16,7 @@ export const VTV = {
   // Annual plans (Shawn 2026-09-14; checkout lands with vtv-assessment PR #56). Book included, early access Nov 1.
   joinIndividualAnnual: `${FUNNEL}/api/checkout?tier=victorypath-annual`, // $290/yr VictoryPath
   joinBuilderAnnual:    `${FUNNEL}/api/checkout?tier=builder-annual`,     // $470/yr Value Builder
-  freeBook: `${FUNNEL}/free-book.html`,     // free Running From Miracles e-book signup
+  freeBook: `${FUNNEL}/free-book`,     // free Running From Miracles e-book signup
   audiobook: `${FUNNEL}/audiobook.html`,    // Running From Miracles audiobook ($9.97)
   pricing: `${FUNNEL}/pricing.html`,        // full pricing
   member: `${FUNNEL}/member.html`,          // member portal / login
