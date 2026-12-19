@@ -315,10 +315,15 @@
     var FS = 'https://formsubmit.co/ajax/valuetovictory@gmail.com';
     var form = box.querySelector('form'), btn = form.querySelector('button'), err = box.querySelector('.err');
     var q; try { q = new URLSearchParams(location.search); } catch (e) { q = { get: function () { return null; } }; }
-    try { if (localStorage.getItem(KEY)) box.classList.add('is-in'); } catch (e) {}
+    // Cookie on .valuetovictory.com so assessment.valuetovictory.com/daily also knows they signed up.
+    function hasCookie() { return /(?:^|;\s*)vtv_newsletter=1/.test(document.cookie); }
+    function setCookie() { try { document.cookie = 'vtv_newsletter=1; domain=.valuetovictory.com; path=/; max-age=31536000; secure; samesite=lax'; } catch (e) {} }
+    try { if (localStorage.getItem(KEY)) { setCookie(); box.classList.add('is-in'); } } catch (e) {}
+    if (hasCookie()) box.classList.add('is-in');
     function show(m) { err.textContent = m; err.style.display = 'block'; btn.disabled = false; btn.textContent = 'Sign up'; }
     function done() {
       try { localStorage.setItem(KEY, new Date().toISOString()); } catch (e) {}
+      setCookie();
       try { if (window.vtvTrack) window.vtvTrack('giveaway_signup', { source: 'newsletter' }); } catch (e) {}
       box.classList.add('is-in');
     }
