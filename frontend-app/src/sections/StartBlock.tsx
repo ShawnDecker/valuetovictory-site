@@ -32,11 +32,15 @@ const AssessmentThumb = () => (
       </div>
       <span className="mt-2.5 self-start rounded-md bg-[#c9952e] text-[#14161a] text-[9px] sm:text-[10px] font-semibold px-2.5 py-1">Take the Free Assessment</span>
     </div>
-    <div className="bg-[radial-gradient(ellipse_at_50%_20%,#1d2b4a,#0b1220_80%)] flex flex-col items-center justify-center gap-3 border-l-2 border-[#c9952e]">
-      <img src="/brand/assessment-gauge.svg" alt="" width={64} height={64} className="w-14 h-14 sm:w-16 sm:h-16 drop-shadow-xl" />
-      <div className="flex gap-1 sm:gap-1.5">
-        {PILLARS.map((l) => (
-          <span key={l} className="w-4 h-4 sm:w-6 sm:h-6 rounded-full border border-[#c9952e]/70 text-[#e7c27a] text-[7px] sm:text-[10px] font-bold flex items-center justify-center">{l}</span>
+    {/* Gauge moved up, T P I N K as score bars (Shawn 12-19). */}
+    <div className="bg-[radial-gradient(ellipse_at_50%_20%,#1d2b4a,#0b1220_80%)] flex flex-col items-center justify-start pt-3 sm:pt-4 pb-3 gap-2 sm:gap-3 border-l-2 border-[#c9952e]">
+      <img src="/brand/assessment-gauge.svg" alt="" width={64} height={64} className="w-11 h-11 sm:w-14 sm:h-14 drop-shadow-xl" />
+      <div className="flex-1 flex items-end gap-1.5 sm:gap-2 w-full justify-center px-3">
+        {PILLARS.map((l, i) => (
+          <div key={l} className="flex flex-col items-center gap-1 h-full justify-end">
+            <div className="w-3 sm:w-5 rounded-t-sm bg-gradient-to-t from-[#8a5a1a] to-[#e7c27a]" style={{ height: `${[78, 55, 66, 40, 88][i]}%` }} />
+            <span className="text-[7px] sm:text-[10px] font-bold text-[#e7c27a] leading-none">{l}</span>
+          </div>
         ))}
       </div>
     </div>

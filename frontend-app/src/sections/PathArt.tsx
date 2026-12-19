@@ -3,12 +3,12 @@ import type { ReactNode } from 'react';
 // Six Paths card headers: a real photo per path (Shawn 12-19: "better backgrounds, relatable"),
 // navy wash at the bottom, gold frame line, and the path's icon on a small gold medallion.
 const PHOTOS = [
-  { src: '/brand/path-life.jpg', pos: 'object-[50%_40%]' },
-  { src: '/brand/path-business.jpg', pos: 'object-[50%_30%]' },
+  { src: '/brand/path-life.jpg', pos: 'object-[50%_8%]' },
+  { src: '/brand/path-business.jpg', pos: 'object-[50%_15%]' },
   { src: '/transformation-bg.jpg', pos: 'object-center' },
-  { src: '/brand/path-mental.jpg', pos: 'object-[50%_35%]' },
-  { src: '/brand/path-physical.jpg', pos: 'object-[50%_45%]' },
-  { src: '/brand/path-spiritual.jpg', pos: 'object-[50%_45%]' },
+  { src: '/brand/path-mental.jpg', pos: 'object-[50%_25%]' },
+  { src: '/brand/path-physical.jpg', pos: 'object-[50%_5%]' },
+  { src: '/brand/path-spiritual.jpg', pos: 'object-[50%_12%]' },
 ];
 
 const PathArt = ({ index, icon, label }: { index: number; icon: ReactNode; label: string }) => {
