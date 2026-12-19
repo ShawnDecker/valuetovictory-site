@@ -19,7 +19,6 @@ const Navigation = ({ current = 'home' }: { current?: PageKey }) => {
   // Each menu item is its own page (Shawn 2026-12-19); Newsletter opens the sign-up page.
   const navLinks: { label: string; url: string; page?: PageKey }[] = [
     { label: 'Home', url: PAGES.home, page: 'home' },
-    { label: 'About', url: `${PAGES.home}#about` },
     { label: 'Books', url: PAGES.books, page: 'books' },
     { label: 'Coaching', url: PAGES.coaching, page: 'coaching' },
     { label: 'Business', url: PAGES.business, page: 'business' },
