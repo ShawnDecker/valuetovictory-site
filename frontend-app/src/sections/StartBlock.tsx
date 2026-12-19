@@ -117,7 +117,7 @@ const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => 
     <section
       id="start"
       aria-labelledby={`start-title-${variant}`}
-      className={`relative w-full overflow-hidden ${dark ? 'bg-black py-20 lg:py-28' : 'bg-[var(--bg-light)] py-14 lg:py-20'}`}
+      className={`relative w-full overflow-hidden ${dark ? 'bg-black py-20 lg:py-28' : 'bg-[var(--bg-light)] pt-6 lg:pt-8 pb-10 lg:pb-12'}`}
     >
       {dark && (
         <div className="absolute inset-0 pointer-events-none">

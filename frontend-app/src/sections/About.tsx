@@ -35,7 +35,7 @@ const About = () => {
     <section 
       ref={sectionRef}
       id="about"
-      className="relative w-full py-20 lg:py-32 bg-[var(--bg-light)]"
+      className="relative w-full pt-12 lg:pt-16 pb-20 lg:pb-32 bg-[var(--bg-light)]"
     >
       {/* Decorative elements */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">

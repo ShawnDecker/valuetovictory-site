@@ -15,6 +15,7 @@ import Resources from './sections/Resources';
 import Products from './sections/Products';
 import StartBlock from './sections/StartBlock';
 import Doorways from './sections/Doorways';
+import BooksBar from './sections/BooksBar';
 import WelcomePopup from './sections/WelcomePopup';
 import type { ReactElement } from 'react';
 import type { PageKey } from './lib/site-pages';
@@ -35,6 +36,8 @@ const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
     <>
       <Hero />
       <StartBlock variant="top" page="home" />
+      {/* Small books bar between the free-start cards and The Story (Shawn 12-19). */}
+      <BooksBar />
       {/* About lives on the home page (Shawn 12-19: "put home and about together"). */}
       <About />
       <Transformation />
