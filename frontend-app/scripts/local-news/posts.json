@@ -1,0 +1,1303 @@
+{
+ "areas": {
+  "roanoke": {
+   "name": "Roanoke Valley",
+   "blurb": "Roanoke, Roanoke County, Salem and Vinton.",
+   "places": [
+    "Roanoke",
+    "Roanoke County",
+    "Salem",
+    "Vinton"
+   ]
+  },
+  "franklin-county": {
+   "name": "Franklin County and Smith Mountain Lake",
+   "blurb": "Rocky Mount, Boones Mill, Ferrum and the lake.",
+   "places": [
+    "Franklin County",
+    "Rocky Mount",
+    "Boones Mill",
+    "Smith Mountain Lake"
+   ]
+  },
+  "bedford": {
+   "name": "Bedford",
+   "blurb": "Bedford County, the town of Bedford and Moneta.",
+   "places": [
+    "Bedford County",
+    "Bedford",
+    "Moneta"
+   ]
+  },
+  "botetourt": {
+   "name": "Botetourt County",
+   "blurb": "Daleville, Fincastle, Buchanan and Troutville.",
+   "places": [
+    "Botetourt County",
+    "Daleville",
+    "Fincastle",
+    "Buchanan",
+    "Troutville"
+   ]
+  }
+ },
+ "posts": [
+  {
+   "area": "roanoke",
+   "week_start": "2026-10-12",
+   "week_end": "2026-10-18",
+   "published": "2026-10-19",
+   "intro": "Big business news set the tone in the Roanoke Valley this week, with a well-known tech name tied to a Roanoke County site. Closer to the ground, a garden project and a Salem rink idea showed how community efforts keep shaping the valley.",
+   "stories": [
+    {
+     "headline": "Google confirmed as company behind proposed Roanoke County data center",
+     "url": "https://www.msn.com/en-us/technology/tech-companies/google-confirmed-as-company-behind-proposed-roanoke-county-data-center/ar-AA2eoVU5",
+     "outlet": "WDBJ7",
+     "date": "2026-10-16",
+     "note": "A well-known company is now tied to a proposed project in Roanoke County."
+    },
+    {
+     "headline": "Back alley garden becomes Monarch Waystation in Roanoke",
+     "url": "https://www.msn.com/en-us/news/other/back-alley-garden-becomes-monarch-waystation-in-roanoke/ar-AA2ef9EE",
+     "outlet": "WDBJ7",
+     "date": "2026-10-13",
+     "note": "A small, neighborly project that turns unused space into something useful."
+    },
+    {
+     "headline": "Nonprofit eyes Salem for new hockey rink to keep sport growing locally",
+     "url": "https://www.msn.com/en-us/sports/hockey/nonprofit-eyes-salem-for-new-hockey-rink-to-keep-sport-growing-locally/ar-AA2efLKw",
+     "outlet": "WDBJ7",
+     "date": "2026-10-14",
+     "note": "Worth watching for families and youth sports in Salem."
+    }
+   ],
+   "takeaway": "When a big name looks at the valley, attention follows, and so do new people searching for local services. Small businesses that are easy to find online are in a better spot to meet them. If you're sorting out where your time goes, the free assessment is a good place to start."
+  },
+  {
+   "area": "roanoke",
+   "week_start": "2026-10-19",
+   "week_end": "2026-10-25",
+   "published": "2026-10-26",
+   "intro": "Building projects and education led the week in the Roanoke Valley. The airport, the county schools and Roanoke College all had new spaces in the news.",
+   "stories": [
+    {
+     "headline": "Roanoke-Blacksburg Regional Airport set to begin terminal expansion",
+     "url": "https://www.wsls.com/news/local/2026/10/21/roanoke-blacksburg-regional-airport-set-to-begin-terminal-expansion/",
+     "outlet": "WSLS",
+     "date": "2026-10-21",
+     "note": "Travel access matters for local businesses and visitors alike."
+    },
+    {
+     "headline": "Roanoke County Schools opens new career and technology center",
+     "url": "https://www.wsls.com/news/local/2026/10/22/roanoke-county-schools-opens-new-career-and-technology-center/",
+     "outlet": "WSLS",
+     "date": "2026-10-22",
+     "note": "Hands-on training that connects students with local career paths."
+    },
+    {
+     "headline": "Roanoke College opens new Shaun McConnon Discovery Center",
+     "url": "https://www.msn.com/en-us/news/other/roanoke-college-opens-new-shaun-mcconnon-discovery-center/ar-AA2fRX3J",
+     "outlet": "WFXRtv",
+     "date": "2026-10-22",
+     "note": ""
+    }
+   ],
+   "takeaway": "New facilities tend to bring new traffic, new staff and new conversations. For local businesses, that is a reminder to keep your website and listings current so people can find you when they look."
+  },
+  {
+   "area": "roanoke",
+   "week_start": "2026-10-26",
+   "week_end": "2026-11-01",
+   "published": "2026-11-02",
+   "intro": "Roanoke's restaurant scene and a beloved downtown landmark drew attention this week. A new spot is on the way to Tanglewood, while a look at closures showed that growth does not make things easy for everyone. The valley also got ready to honor veterans.",
+   "stories": [
+    {
+     "headline": "Roanoke’s historic H&C Coffee sign set to shine again with the launch of a $430,000 restoration campaign",
+     "url": "https://www.wsls.com/news/local/2026/10/30/roanokes-historic-hc-coffee-sign-set-to-shine-again-with-the-launch-of-a-430000-restoration-campaign/",
+     "outlet": "WSLS",
+     "date": "2026-10-30",
+     "note": "A familiar piece of the skyline that many locals feel connected to."
+    },
+    {
+     "headline": "The Perk and Pit restaurant coming to Tanglewood",
+     "url": "https://www.wsls.com/news/local/2026/10/28/perk-and-ptt-coming-to-tanglewood/",
+     "outlet": "WSLS",
+     "date": "2026-10-28",
+     "note": "Another new option in a busy part of the valley."
+    },
+    {
+     "headline": "Roanoke restaurant closures highlight challenges despite economic growth",
+     "url": "https://www.wsls.com/video/news/2026/10/29/roanoke-restaurant-closures-highlight-challenges-despite-economic-growth/",
+     "outlet": "WSLS",
+     "date": "2026-10-29",
+     "note": "An honest look at how hard it can be to keep a small business going."
+    },
+    {
+     "headline": "Virginia’s Veterans Parade set for Saturday, Nov. 7",
+     "url": "https://www.wsls.com/news/local/2026/10/26/virginias-veterans-parade-returns-nov-7/",
+     "outlet": "WSLS",
+     "date": "2026-10-26",
+     "note": ""
+    }
+   ],
+   "takeaway": "Openings and closures in the same week show how thin the margins can be. Owners who know where their hours actually go are better able to adjust when things get tight. If you're sorting out where your time goes, the free assessment is a good place to start."
+  },
+  {
+   "area": "roanoke",
+   "week_start": "2026-11-02",
+   "week_end": "2026-11-08",
+   "published": "2026-11-09",
+   "intro": "AI planning, downtown parking and campus life were on the list in Roanoke this week. The community also turned out to honor veterans downtown.",
+   "stories": [
+    {
+     "headline": "Roanoke coalition names Texas firm to study AI center plan",
+     "url": "https://virginiabusiness.com/roanoke-coalition-ai-center-study/",
+     "outlet": "Virginia Business",
+     "date": "2026-11-03",
+     "note": "An early step that shows the region is taking AI seriously."
+    },
+    {
+     "headline": "Roanoke considers downtown parking changes as condemned garage heads toward repairs",
+     "url": "https://www.wsls.com/news/local/2026/11/02/roanoke-parking-update/",
+     "outlet": "WSLS",
+     "date": "2026-11-02",
+     "note": "Parking shapes how easy it is to visit downtown shops and offices."
+    },
+    {
+     "headline": "Roanoke College fraternities to move into their own main campus residence halls next fall",
+     "url": "https://roanoke.com/news/local/education/higher-education/article_3c9c0f29-0aed-48d0-83e7-c8be80d5579f.html",
+     "outlet": "Roanoke Times",
+     "date": "2026-11-08",
+     "note": ""
+    },
+    {
+     "headline": "Roanoke community gathers for Virginia’s Veterans Parade 2026",
+     "url": "https://www.wsls.com/news/local/2026/11/07/roanoke-community-gathers-for-virginias-veterans-parade-2026/",
+     "outlet": "WSLS",
+     "date": "2026-11-07",
+     "note": "An event that brings people downtown together."
+    }
+   ],
+   "takeaway": "Talk of an AI center is a good prompt for local owners to think about how these tools fit their own work. You do not need a big budget to start; even simple AI help with posts or customer replies can save time each week."
+  },
+  {
+   "area": "roanoke",
+   "week_start": "2026-11-09",
+   "week_end": "2026-11-15",
+   "published": "2026-11-16",
+   "intro": "The Roanoke Valley saw outdoor funding, a holiday market and a new storefront this week. Transit changes are coming, and in Salem, residents spoke up for a historic home.",
+   "stories": [
+    {
+     "headline": "Roanoke outdoor group gets $2 million from Google that's tied to Botetourt County data center project",
+     "url": "https://cardinalnews.org/2026/11/12/roanoke-outdoor-group-gets-2-million-from-google-thats-tied-to-botetourt-county-data-center-project/",
+     "outlet": "Cardinal News",
+     "date": "2026-11-12",
+     "note": "Support for the trails and outdoor life the valley is known for."
+    },
+    {
+     "headline": "Stocked Market returns to Roanoke for 38th year",
+     "url": "https://www.wdbj7.com/2026/11/12/stocked-market-returns-roanoke-38th-year/",
+     "outlet": "WDBJ7",
+     "date": "2026-11-12",
+     "note": "A long-running holiday event and a chance to shop local."
+    },
+    {
+     "headline": "George’s Flowers opens new Roanoke location",
+     "url": "https://www.wsls.com/news/local/2026/11/06/georges-flowers/?ref=%2Fentertainment%2F2024%2F02%2F14%2Fmichael-kors-inspired-by-grandmothers-wedding-gown-for-fall-winter-collection-at-ny-fashion-week%2F",
+     "outlet": "WSLS",
+     "date": "2026-11-10",
+     "note": ""
+    },
+    {
+     "headline": "Valley Metro announces updated fares, policies beginning in January",
+     "url": "https://www.wsls.com/news/local/2026/11/09/valley-metro-announces-updated-fares-policies-beginning-in-january/",
+     "outlet": "WSLS",
+     "date": "2026-11-09",
+     "note": "Worth noting for riders and for businesses whose staff take the bus."
+    },
+    {
+     "headline": "Roanoke College plans to demolish historic Salem home as residents push to save it",
+     "url": "https://www.wsls.com/video/news/2026/11/16/roanoke-college-plans-to-demolish-historic-salem-home-as-residents-push-to-save-it/",
+     "outlet": "WSLS",
+     "date": "2026-11-12",
+     "note": "A reminder of how much Salem residents care about local history."
+    }
+   ],
+   "takeaway": "Holiday markets and new storefronts are a chance to be seen in person. It helps when people who meet you there can look you up later and find a clear, current website. If you're sorting out where your time goes, the free assessment is a good place to start."
+  },
+  {
+   "area": "roanoke",
+   "week_start": "2026-11-16",
+   "week_end": "2026-11-22",
+   "published": "2026-11-23",
+   "intro": "A new international headquarters was the biggest business story in Roanoke this week. Downtown parking got simpler, runners filled the streets, and Salem rallied around a very old tree.",
+   "stories": [
+    {
+     "headline": "435 jobs, $85 million, and a ribbon cutting: Here’s what RINGANA’s arrival means for Roanoke",
+     "url": "https://www.wsls.com/news/local/2026/11/17/ribbon-cutting-held-for-ringana-facility-in-roanoke/",
+     "outlet": "WSLS",
+     "date": "2026-11-17",
+     "note": "New jobs bring new households and new demand for local services."
+    },
+    {
+     "headline": "Roanoke eliminates downtown parking meters, cuts employee permit costs",
+     "url": "https://www.wsls.com/news/local/2026/11/17/city-of-roanoke-removes-parking-meters-downtown-updates-park-roanoke-rates/",
+     "outlet": "WSLS",
+     "date": "2026-11-16",
+     "note": "A change that could make quick downtown stops easier."
+    },
+    {
+     "headline": "39th annual Star City Half Marathon & 10K held in Roanoke",
+     "url": "https://www.wsls.com/news/local/2026/11/21/39th-annual-star-city-half-marathon-10k-held-in-roanoke/",
+     "outlet": "WSLS",
+     "date": "2026-11-21",
+     "note": ""
+    },
+    {
+     "headline": "Salem foundation seeks funds to care for 200-year-old Osage orange tree",
+     "url": "https://www.wdbj7.com/2026/11/20/salem-foundation-seeks-funds-care-200-year-old-osage-orange-tree/",
+     "outlet": "WDBJ7",
+     "date": "2026-11-20",
+     "note": "A local landmark with deep roots in the community."
+    }
+   ],
+   "takeaway": "When a large employer arrives, new residents start searching for everything from coaches to contractors. Businesses with a clear website and up-to-date listings are the ones those newcomers will find first."
+  },
+  {
+   "area": "roanoke",
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "published": "2026-11-30",
+   "intro": "Housing dollars, holiday shopping and a rescued hawk made Roanoke Valley news this week. In Salem, local leaders met ahead of the next state legislative session.",
+   "stories": [
+    {
+     "headline": "Virginia Just Spent a Record $231 Million on Housing; Here's What Roanoke Gets",
+     "url": "https://www.roanokerambler.com/virginia-just-spent-a-record-231-million-on-housing-heres-what-roanoke-gets/",
+     "outlet": "The Roanoke Rambler",
+     "date": "2026-11-25",
+     "note": "Housing affects where workers can live and how the city grows."
+    },
+    {
+     "headline": "Roanoke residents pack the stores for Black Friday 2026",
+     "url": "https://www.wsls.com/news/local/2026/11/27/black-friday-in-roanoke/",
+     "outlet": "WSLS",
+     "date": "2026-11-27",
+     "note": "A good start to the season for local retailers."
+    },
+    {
+     "headline": "Once ‘too fat to fly,’ rescued Red-shouldered hawk set for release in Roanoke County",
+     "url": "https://www.wsls.com/news/local/2026/11/25/once-too-fat-to-fly-rescued-red-shouldered-hawk-set-for-release-in-roanoke-county/",
+     "outlet": "WSLS",
+     "date": "2026-11-25",
+     "note": ""
+    },
+    {
+     "headline": "Pre-legislative lunch held in Salem prior to Virginia’s 2027 Regular Session",
+     "url": "https://www.wsls.com/news/local/2026/11/23/2026-roanoke-chamber-lunch/",
+     "outlet": "WSLS",
+     "date": "2026-11-23",
+     "note": "A chance for local priorities to reach state lawmakers."
+    }
+   ],
+   "takeaway": "Busy shopping weeks reward businesses that are easy to find and easy to contact. A few simple, regular social posts during the season can help people remember you. If keeping up with posts is the hard part, AI tools can take some of that weight off."
+  },
+  {
+   "area": "roanoke",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "published": "2026-12-07",
+   "intro": "A long-awaited bridge reopened in Roanoke this week, and new growth along the Route 419 corridor got attention. The holiday season showed up at Hotel Roanoke and at Salem's gingerbread festival.",
+   "stories": [
+    {
+     "headline": "Roanoke’s Wasena Bridge reopens after years of construction",
+     "url": "https://www.wsls.com/news/local/2026/11/30/wasena-bridge-reopening/",
+     "outlet": "WSLS",
+     "date": "2026-11-30",
+     "note": "Easier travel for neighbors and the businesses near the bridge."
+    },
+    {
+     "headline": "Tanglewood Crossing brings new businesses, apartments to Roanoke County’s Route 419 corridor",
+     "url": "https://www.wsls.com/news/local/2026/12/02/roanoke-county-economic-development/",
+     "outlet": "WSLS",
+     "date": "2026-12-03",
+     "note": "More homes and storefronts in one of the valley's busiest areas."
+    },
+    {
+     "headline": "Hotel Roanoke ranked as one of the nation’s top Christmas Hotels",
+     "url": "https://www.wsls.com/news/local/2026/12/03/hotel-roanoke-top-10-christmas-hotels/",
+     "outlet": "WSLS",
+     "date": "2026-12-03",
+     "note": "National attention that can draw holiday visitors to the area."
+    },
+    {
+     "headline": "2026 Gingerbread Festival held in Salem",
+     "url": "https://www.wsls.com/news/local/2026/12/05/salem-gingerbread-festival-2026/",
+     "outlet": "WSLS",
+     "date": "2026-12-05",
+     "note": ""
+    }
+   ],
+   "takeaway": "New apartments and new storefronts mean more neighbors and more competition at the same time. Being clear about what you offer, both in person and online, helps people choose you. If you're sorting out where your time goes, the free assessment is a good place to start."
+  },
+  {
+   "area": "roanoke",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-14",
+   "intro": "Planning for the future took center stage in Roanoke this week. Residents weighed in on Evans Spring, the city took on new project funding, and the airport moved toward more land. Downtown kept the holiday spirit going.",
+   "stories": [
+    {
+     "headline": "Roanoke residents help shape future vision for Evans Spring",
+     "url": "https://www.wsls.com/news/local/2026/12/12/evans-spring-community-meeting-dec-12/",
+     "outlet": "WSLS",
+     "date": "2026-12-12",
+     "note": "Public input now shapes what this part of the city becomes."
+    },
+    {
+     "headline": "Roanoke accepts $37.6 million for city projects, including $8 million for Ole Monterey property",
+     "url": "https://www.wsls.com/news/local/2026/12/08/roanoke-city-economic-development/",
+     "outlet": "WSLS",
+     "date": "2026-12-08",
+     "note": ""
+    },
+    {
+     "headline": "Plan set for Roanoke-Blacksburg Airport to buy former Countryside golf course land from city for $2.4 million",
+     "url": "https://cardinalnews.org/2026/12/11/plan-set-for-roanoke-blacksburg-airport-to-buy-former-countryside-golf-course-land-from-city-for-2-4-million/",
+     "outlet": "Cardinal News",
+     "date": "2026-12-11",
+     "note": "A land deal tied to the airport's future."
+    },
+    {
+     "headline": "Dickens of a Christmas continues in downtown Roanoke with parade",
+     "url": "https://www.wdbj7.com/2026/12/08/dickens-christmas-continues-downtown-roanoke-next-two-fridays/",
+     "outlet": "WDBJ7",
+     "date": "2026-12-08",
+     "note": "Holiday events like this bring foot traffic to local shops."
+    }
+   ],
+   "takeaway": "Long-range plans take time, but they shape where people will live, work and shop. Owners who pay attention early can plan ahead instead of reacting later."
+  },
+  {
+   "area": "roanoke",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "Development stayed in focus across the Roanoke Valley this week, from a reaffirmed land sale in Roanoke County to support for a boutique hotel. Santa also arrived at Explore Park.",
+   "stories": [
+    {
+     "headline": "Regional authority reaffirms Roanoke County site sale deal with Google",
+     "url": "https://virginiabusiness.com/authority-reaffirms-google-agreement-roanoke-county/",
+     "outlet": "Virginia Business",
+     "date": "2026-12-18",
+     "note": "Keeps the Google project in Roanoke County moving."
+    },
+    {
+     "headline": "Roanoke awarded $1 million grant to boutique hotel development",
+     "url": "https://www.wsls.com/news/local/2026/12/18/dollar1m-grant-awarded-to-boutique-hotel-development-in-roanoke/",
+     "outlet": "WSLS",
+     "date": "2026-12-18",
+     "note": "More places to stay can mean more visitors downtown."
+    },
+    {
+     "headline": "Santa makes his holiday debut at Explore Park",
+     "url": "https://www.wsls.com/news/local/2026/12/16/illuminights-santa-visit/",
+     "outlet": "WSLS",
+     "date": "2026-12-16",
+     "note": ""
+    }
+   ],
+   "takeaway": "New hotels bring visitors who look up places to eat, shop and get help while they are in town. A simple, mobile-friendly website makes it easier for those visitors to find you. If you have been meaning to update yours, the slower days after the holidays are a good time."
+  },
+  {
+   "area": "franklin-county",
+   "week_start": "2026-10-12",
+   "week_end": "2026-10-18",
+   "published": "2026-10-19",
+   "intro": "New places to gather led the week around Smith Mountain Lake, from a new lounge to plans for a community center. Weekend rain also gave the lake a lift.",
+   "stories": [
+    {
+     "headline": "New Red Jak's Lounge brings food, drinks and a speakeasy vibe to Smith Mountain Lake",
+     "url": "https://www.smithmountaineagle.com/news/new-red-jaks-lounge-brings-food-drinks-and-a-speakeasy-vibe-to-smith-mountain-lake/article_753b509b-bdfb-4a5f-896c-cfd02b09eb1c.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-10-13",
+     "note": "A new spot for residents and visitors to eat and gather at the lake."
+    },
+    {
+     "headline": "Smith Mountain Lake center plans for community center at Westlake Cinema",
+     "url": "https://www.msn.com/en-us/entertainment/movies/smith-mountain-lake-center-plans-for-community-center-at-westlake-cinema/ar-AA2ea87A",
+     "outlet": "WSET",
+     "date": "2026-10-13",
+     "note": "A community center could give the lake area a new hub for events."
+    },
+    {
+     "headline": "Weekend rain boosts Smith Mountain Lake water levels",
+     "url": "https://wset.com/news/local/weekend-rain-boosts-smith-mountain-lake-water-levels-october-2026",
+     "outlet": "WSET",
+     "date": "2026-10-13",
+     "note": "Lake levels matter to boaters, marinas and waterfront businesses."
+    }
+   ],
+   "takeaway": "New openings and travel coverage both bring fresh eyes to the area, and those people search online before they visit. A clear, current website and listing help them find you. If you want help getting yours in shape, AI tools and a simple website refresh are a practical place to start."
+  },
+  {
+   "area": "franklin-county",
+   "week_start": "2026-10-19",
+   "week_end": "2026-10-25",
+   "published": "2026-10-26",
+   "intro": "Folk culture and the arts filled the week in Franklin County, with a long-running festival back at Ferrum College and a strong art show at the lake. Data center questions and a medical practice move rounded out the news.",
+   "stories": [
+    {
+     "headline": "Blue Ridge Folklife Festival returns to Ferrum College",
+     "url": "https://www.wdbj7.com/2026/10/19/blue-ridge-folklife-festival-returns-ferrum-college/",
+     "outlet": "WDBJ7",
+     "date": "2026-10-19",
+     "note": "One of the area's signature events brings crowds to Ferrum each fall."
+    },
+    {
+     "headline": "Smith Mountain Arts Council Art Show honors top artists, draws 150 entries",
+     "url": "https://www.smithmountaineagle.com/news/smith-mountain-arts-council-art-show-honors-top-artists-draws-150-entries/article_3aac1e5e-66b3-4753-a466-d366b0bef6d1.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-10-23",
+     "note": "A sign of an active arts community around the lake."
+    },
+    {
+     "headline": "LewisGale Physicians closes Westlake practice, plans to re-open in February at larger location",
+     "url": "https://www.smithmountaineagle.com/news/lewisgale-physicians-closes-westlake-practice-plans-to-re-open-in-february-at-larger-location/article_2cc07a54-0c09-4be0-9c3b-c98eb09e07fb.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-10-23",
+     "note": "Westlake residents will want to note the change in where to find care."
+    },
+    {
+     "headline": "Franklin County leaders answered questions about the impacts of data center development",
+     "url": "https://www.msn.com/en-us/money/technology/franklin-county-leaders-answered-questions-about-the-impacts-of-data-center-development/ar-AA2fOCgO",
+     "outlet": "WSET",
+     "date": "2026-10-22",
+     "note": "Residents and business owners are watching how growth decisions take shape."
+    },
+    {
+     "headline": "Franklin County band Lost & Found inducted into Bluegrass Hall of Fame at awards ceremony",
+     "url": "https://cardinalnews.org/2026/10/24/franklin-county-band-lost-found-inducted-into-bluegrass-hall-of-fame-at-awards-ceremony/",
+     "outlet": "Cardinal News",
+     "date": "2026-10-24",
+     "note": "A point of pride for the county's music community."
+    }
+   ],
+   "takeaway": "Festivals and art shows are a chance for local businesses to show up where people already are. When a practice moves to a larger space, it is a reminder that keeping your location and hours current online saves customers confusion. Growth talk tends to bring new residents, and they find services by searching."
+  },
+  {
+   "area": "franklin-county",
+   "week_start": "2026-10-26",
+   "week_end": "2026-11-01",
+   "published": "2026-11-02",
+   "intro": "Business news cut both ways in Franklin County this week. A longtime farm announced it is closing while an office expanded in Moneta and a wedding venue got the green light near the lake. New charity events added some fun to the season.",
+   "stories": [
+    {
+     "headline": "Franklin County farm to close after decades due to rising costs",
+     "url": "https://www.wdbj7.com/2026/10/28/franklin-county-farm-close-after-decades-due-rising-costs/",
+     "outlet": "WDBJ7",
+     "date": "2026-10-28",
+     "note": "Rising costs are a pressure point for many family businesses in the county."
+    },
+    {
+     "headline": "H&R Block opens expanded office in Moneta",
+     "url": "https://www.smithmountaineagle.com/news/h-r-block-opens-expanded-office-in-moneta/article_599e93c9-6d03-4ff8-90c1-e08b7be25605.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-10-28",
+     "note": "An expansion at the lake points to steady demand for local services."
+    },
+    {
+     "headline": "Wedding venue cleared to operate in Smith Mountain Lake area",
+     "url": "https://newsadvance.com/news/local/government-politics/article_3902d9a1-151b-40f8-b8e1-692a7c53df44.html",
+     "outlet": "Lynchburg News and Advance",
+     "date": "2026-11-01",
+     "note": "Event venues bring visitors who also need lodging, food and other services."
+    },
+    {
+     "headline": "Inaugural Frostbite Challenge combines 5K trail race, polar plunge at Smith Mountain Lake State Park",
+     "url": "https://www.smithmountaineagle.com/news/inaugural-frostbite-challenge-combines-5k-trail-race-polar-plunge-at-smith-mountain-lake-state-park/article_4fa11b06-d0b6-40d5-8c81-dfa7c2bb4d9c.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-10-26",
+     "note": "A new outdoor event at the state park."
+    },
+    {
+     "headline": "Franklin County holds first-ever Coffin Race for charity",
+     "url": "https://www.wdbj7.com/2026/10/31/franklin-county-holds-first-ever-coffin-race-charity/",
+     "outlet": "WDBJ7",
+     "date": "2026-10-31",
+     "note": "New community events give neighbors and businesses a reason to gather."
+    }
+   ],
+   "takeaway": "Rising costs squeeze small businesses, and time is often the first thing to run short. Knowing where your hours actually go can help you decide what to keep, cut or hand off. If you're sorting out where your time goes, the free assessment is a good place to start."
+  },
+  {
+   "area": "franklin-county",
+   "week_start": "2026-11-02",
+   "week_end": "2026-11-08",
+   "published": "2026-11-09",
+   "intro": "Around Smith Mountain Lake, a new health facility opened its doors for a look inside, the chili festival returned and a dog park got an opening date.",
+   "stories": [
+    {
+     "headline": "Smith Mountain Lake Health & Rehab Center holds open house for new facility",
+     "url": "https://www.smithmountaineagle.com/news/smith-mountain-lake-health-rehab-center-holds-open-house-for-new-facility/article_a80e6397-1713-486d-be76-5cb7d4679d38.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-11-06",
+     "note": "A new health care facility serving the lake community."
+    },
+    {
+     "headline": "Chili, crafts and live music on tap at Smith Mountain Lake Chili and Craft Festival Saturday",
+     "url": "https://www.smithmountaineagle.com/news/chili-crafts-and-live-music-on-tap-at-smith-mountain-lake-chili-and-craft-festival/article_9a027da3-4579-46a8-8abe-00d557c111a9.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-11-05",
+     "note": "A popular festival that draws crowds and local vendors."
+    },
+    {
+     "headline": "Lakewatch Dog Park in Moneta to open Nov. 20",
+     "url": "https://www.smithmountaineagle.com/news/lakewatch-dog-park-in-moneta-to-open-nov-20/article_9044232a-8383-40ae-aac4-ffb1b7ebe422.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-11-04",
+     "note": "A new gathering place for lake residents and their pets."
+    }
+   ],
+   "takeaway": "Festivals and new community spaces create everyday traffic and chances to meet neighbors. Showing up where people gather is still one of the simplest ways to build local trust."
+  },
+  {
+   "area": "franklin-county",
+   "week_start": "2026-11-09",
+   "week_end": "2026-11-15",
+   "published": "2026-11-16",
+   "intro": "Rocky Mount paused to honor veterans this week, and Smith Mountain Lake State Park announced a holiday fundraiser. The lake's new rehab center moved closer to finished, and anglers got a fresh fishing report.",
+   "stories": [
+    {
+     "headline": "Rocky Mount Veterans Day ceremony honors those who served",
+     "url": "https://roanoke.com/news/local/article_ef50dcee-5bf9-43db-a068-4aef50adb510.html",
+     "outlet": "The Franklin News Post",
+     "date": "2026-11-12",
+     "note": "A community moment to thank local veterans."
+    },
+    {
+     "headline": "Smith Mountain Lake State Park to host Thanksgiving Turkey Trot fundraiser",
+     "url": "https://www.smithmountaineagle.com/news/smith-mountain-lake-state-park-to-host-thanksgiving-turkey-trot-fundraiser/article_bb1346a0-2301-47da-90c4-18a5ffa5d24f.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-11-11",
+     "note": "A holiday race that supports the park."
+    },
+    {
+     "headline": "Rehab center nears completion at Smith Mountain Lake",
+     "url": "https://roanoke.com/news/local/business/health-care/article_3433c45f-8726-4f09-aaf3-49fb0c6e6778.html",
+     "outlet": "Roanoke Times",
+     "date": "2026-11-09",
+     "note": ""
+    },
+    {
+     "headline": "November Smith Mountain Lake Fishing Report by Captain Chad Green",
+     "url": "https://thebasscast.com/2025/11/10/november-smith-mountain-lake-fishing-report-by-captain-chad-green-4/",
+     "outlet": "The Bass Cast",
+     "date": "2026-11-11",
+     "note": "Fishing keeps the lake busy well past summer."
+    }
+   ],
+   "takeaway": "Outdoor events and fishing keep visitors coming to the lake in the off season. Businesses that keep their hours and offers current online make it easier for those visitors to stop in. Community ceremonies and fundraisers are also a good chance to support neighbors in person."
+  },
+  {
+   "area": "franklin-county",
+   "week_start": "2026-11-16",
+   "week_end": "2026-11-22",
+   "published": "2026-11-23",
+   "intro": "Franklin County's volleyball team wrapped up a season people will remember. At Smith Mountain Lake, boutiques teamed up for the holidays, plans for the Westlake Cinema moved ahead and concern over an invasive weed kept growing.",
+   "stories": [
+    {
+     "headline": "Franklin County's historic volleyball season ends in state semifinals",
+     "url": "https://www.smithmountaineagle.com/sports/franklin-county-s-historic-volleyball-season-ends-in-state-semifinals/article_e5c64a3c-edab-4fd2-9b70-8d65e6819ada.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-11-18",
+     "note": "A strong season gave the whole community something to rally around."
+    },
+    {
+     "headline": "Five Miles of Pretty: Nine Smith Mountain Lake boutiques team up for Pink Friday",
+     "url": "https://www.msn.com/en-us/lifestyle/other/five-miles-of-pretty-nine-smith-mountain-lake-boutiques-team-up-for-pink-friday/ar-AA2hSNIy",
+     "outlet": "WSET",
+     "date": "2026-11-20",
+     "note": "Local shops working together to draw holiday shoppers."
+    },
+    {
+     "headline": "Westlake Cinema set to become The Smith Mountain Lake Center",
+     "url": "https://www.wsls.com/news/local/2026/11/20/sml-theater-converted-to-community-center/",
+     "outlet": "WSLS",
+     "date": "2026-11-20",
+     "note": "The building is headed for a new community use."
+    },
+    {
+     "headline": "Invasive hydrilla plant spreads at Smith Mountain Lake, raising concerns",
+     "url": "https://www.msn.com/en-us/news/other/invasive-hydrilla-plant-spreads-at-smith-mountain-lake-raising-concerns/ar-AA2hKedB",
+     "outlet": "WSET",
+     "date": "2026-11-18",
+     "note": "The health of the lake matters to everyone who lives, works or plays on it."
+    },
+    {
+     "headline": "Charity poker tournament raises over $4,700 for Franklin County recreation projects",
+     "url": "https://www.smithmountaineagle.com/news/charity-poker-tournament-raises-over-4-700-for-franklin-county-recreation-projects/article_146ec3c9-38cf-443e-be35-81490edb6bc1.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-11-18",
+     "note": "Community fundraising supports parks and programs residents use."
+    }
+   ],
+   "takeaway": "When local shops team up, they reach more people than any one of them could alone. Partnering with nearby businesses on an event or a shared post is a low-cost way to be seen. If you're unsure where to put your limited time, the free assessment can help you sort out your priorities."
+  },
+  {
+   "area": "franklin-county",
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "published": "2026-11-30",
+   "intro": "Small Business Saturday brought shoppers to Rocky Mount this week. The Smith Mountain Lake Center closed on the Westlake Cinema, families got a guide to fresh Christmas trees, and the high school football program will have a new head coach.",
+   "stories": [
+    {
+     "headline": "Rocky Mount shops take part in Small Business Saturday",
+     "url": "https://www.msn.com/en-us/money/small-business/rocky-mount-shops-take-part-in-small-business-saturday/ar-AA2irHB6",
+     "outlet": "WDBJ7",
+     "date": "2026-11-28",
+     "note": "Local shops leaned into the busiest shopping stretch of the year."
+    },
+    {
+     "headline": "Smith Mountain Lake Center finalizes purchase of Westlake Cinema",
+     "url": "https://roanoke.com/news/local/business/article_76b7b213-ee84-49bc-9255-cfc8b53d4c36.html",
+     "outlet": "Roanoke Times",
+     "date": "2026-11-24",
+     "note": "The lake area's community center plans take a concrete step."
+    },
+    {
+     "headline": "Where to find fresh Christmas trees in Bedford and Franklin counties",
+     "url": "https://www.smithmountaineagle.com/news/where-to-find-fresh-christmas-trees-in-bedford-and-franklin-counties/article_edd3f375-d75f-4f81-b904-987920a8fb00.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-11-28",
+     "note": "Seasonal growers and sellers are part of the holiday economy."
+    },
+    {
+     "headline": "J.R. Edwards resigning as Franklin County head football coach after 12 seasons",
+     "url": "https://roanoke.com/sports/high-school/football/article_215e2931-ff80-4d80-b161-33acdd0e2876.html",
+     "outlet": "Roanoke Times",
+     "date": "2026-11-24",
+     "note": ""
+    }
+   ],
+   "takeaway": "Holiday shoppers often look online first, even when they plan to buy local. A clear website and up-to-date listings help them find your shop before they head out. A better website or a few AI-written posts can make a real difference in being found this time of year."
+  },
+  {
+   "area": "franklin-county",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "published": "2026-12-07",
+   "intro": "A lake group shared festival proceeds with neighbors in need. Local history also took center stage, with new work on the county's historic schools and its Black Civil War soldiers.",
+   "stories": [
+    {
+     "headline": "Hook, Lines & Singers donates $5,000 in wine festival proceeds to SML Good Neighbors",
+     "url": "https://www.smithmountaineagle.com/news/hook-lines-singers-donates-5-000-in-wine-festival-proceeds-to-sml-good-neighbors/article_f8864b7a-d9ba-4bde-bda6-6df0f8e6a1f5.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-12-04",
+     "note": "Festival dollars going back into the lake community."
+    },
+    {
+     "headline": "Father-son team publishes book on Franklin County's historic schools",
+     "url": "https://www.wdbj7.com/2026/11/30/father-son-team-publishes-book-franklin-countys-historic-schools/",
+     "outlet": "WDBJ7",
+     "date": "2026-11-30",
+     "note": "New local history work helps preserve the county's story."
+    },
+    {
+     "headline": "Target 7: Raising the Shade brings stories of Franklin County's Black Civil War soldiers to light",
+     "url": "https://www.wdbj7.com/2026/11/30/target-7-raising-shade-brings-stories-franklin-countys-black-civil-war-soldiers-light/",
+     "outlet": "WDBJ7",
+     "date": "2026-11-30",
+     "note": "Brings overlooked chapters of county history to a wider audience."
+    }
+   ],
+   "takeaway": "Holiday events downtown are a natural chance to show up, meet people and remind them you are there. History projects also show how much people value the story of their community. Businesses have stories too, and sharing yours honestly helps people feel connected before they ever walk in."
+  },
+  {
+   "area": "franklin-county",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-14",
+   "intro": "Ferrum College made news on two fronts this week, with a new nursing program and a holiday show back on stage. Rain brought welcome relief to Smith Mountain Lake, Rocky Mount named a street after a community leader, and the school board asked for input on its next superintendent.",
+   "stories": [
+    {
+     "headline": "Ferrum College to offer accelerated Master's program in Nursing",
+     "url": "https://www.msn.com/en-us/news/other/ferrum-college-to-offer-accelerated-masters-program-in-nursing/ar-AA2jjME4",
+     "outlet": "Yahoo",
+     "date": "2026-12-10",
+     "note": "A new path for local students and working adults into health care."
+    },
+    {
+     "headline": "Emmet Otter's Jug-Band Christmas returns to Ferrum College's Blue Ridge Dinner Theatre",
+     "url": "https://www.wdbj7.com/2026/12/11/emmet-otters-jug-band-christmas-returns-ferrum-colleges-blue-ridge-dinner-theatre/",
+     "outlet": "WDBJ7",
+     "date": "2026-12-11",
+     "note": "A holiday tradition that brings audiences to Ferrum."
+    },
+    {
+     "headline": "Recent rainfall brings relief to Smith Mountain Lake after months of drought",
+     "url": "https://www.wsls.com/news/local/2026/12/10/sml-water-levels/",
+     "outlet": "WSLS",
+     "date": "2026-12-10",
+     "note": "Better lake levels are good news for waterfront businesses."
+    },
+    {
+     "headline": "Rocky Mount names street after community leader",
+     "url": "https://www.msn.com/en-us/news/other/rocky-mount-names-street-after-community-leader/ar-AA2jtPcY",
+     "outlet": "WDBJ7",
+     "date": "2026-12-13",
+     "note": ""
+    },
+    {
+     "headline": "Franklin County School Board seeks community input on superintendent search",
+     "url": "https://www.yahoo.com/news/articles/franklin-county-school-board-seeking-130704315.html",
+     "outlet": "WSLS",
+     "date": "2026-12-07",
+     "note": "Residents have a direct chance to shape school leadership."
+    }
+   ],
+   "takeaway": "New college programs and strong schools shape where families choose to live, and that affects the local customer base for years. Community input sessions are also a reminder that local leaders want to hear from residents and business owners. If you're working out how to make more room for things like this, the free assessment is a good place to start."
+  },
+  {
+   "area": "franklin-county",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "Smith Mountain Lake neared full pond for the first time in more than a year, closing out a long dry stretch. Franklin County moved ahead on Smith Farm Community Park, a Rocky Mount charity race set records and the town took up term limits again.",
+   "stories": [
+    {
+     "headline": "Smith Mountain Lake approaches full pond for first time in 15 months",
+     "url": "https://www.smithmountaineagle.com/news/smith-mountain-lake-approaches-full-pond-for-first-time-in-15-months/article_17ecde70-39e2-4549-891f-c8ab53b1654b.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-12-16",
+     "note": "A full lake heading into the new year is good news for lake businesses."
+    },
+    {
+     "headline": "Franklin County approves lease of 79.3 acres at Smith Farm Community Park",
+     "url": "https://www.smithmountaineagle.com/news/franklin-county-approves-lease-of-79-3-acres-at-smith-farm-community-park/article_33518a47-ba2a-4f9c-9afc-70f1bcfca991.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-12-16",
+     "note": "Park investment adds to the county's outdoor and recreation offerings."
+    },
+    {
+     "headline": "21st Annual Johnny CASA Race sets records in Rocky Mount",
+     "url": "https://www.wdbj7.com/2026/12/19/21st-annual-johnny-casa-race-sets-records-rocky-mount/",
+     "outlet": "WDBJ7",
+     "date": "2026-12-19",
+     "note": "A long-running community race with strong local support."
+    },
+    {
+     "headline": "Rocky Mount pursues term limits for a fourth time",
+     "url": "https://roanoke.com/news/local/article_71b951ca-6094-4546-9560-f5305644129e.html",
+     "outlet": "The Franklin News Post",
+     "date": "2026-12-17",
+     "note": ""
+    }
+   ],
+   "takeaway": "A full lake and new park plans tend to draw people outdoors and into nearby shops. Businesses close to those spaces benefit from being easy to find online. Keeping your details current helps new visitors find you."
+  },
+  {
+   "area": "bedford",
+   "week_start": "2026-10-12",
+   "week_end": "2026-10-18",
+   "published": "2026-10-19",
+   "intro": "Schools, skills and service shaped the week in Bedford County. The county settled its elementary school plan, a training institute set its sights on the historic Montvale School, and local Vietnam veterans made a trip to the nation's capital.",
+   "stories": [
+    {
+     "headline": "After weeks of debate, Bedford County votes to close only Stewartsville Elementary and redraw attendance zones",
+     "url": "https://cardinalnews.org/2026/10/15/after-weeks-of-debate-bedford-county-votes-to-close-only-stewartsville-elementary-and-redraw-attendance-zones/",
+     "outlet": "Cardinal News",
+     "date": "2026-10-15",
+     "note": "Families will want to see how the new attendance zones affect their address."
+    },
+    {
+     "headline": "Build Smart Institute plans expansion to historic Montvale School",
+     "url": "https://www.yahoo.com/news/us/articles/build-smart-institute-plans-expansion-185648563.html",
+     "outlet": "WFXRtv",
+     "date": "2026-10-14",
+     "note": "New life for a historic school building could bring training opportunities close to home."
+    },
+    {
+     "headline": "Nineteen Bedford Vietnam veterans take first Honor Flight to Washington, D.C.",
+     "url": "https://www.msn.com/en-us/news/other/nineteen-bedford-vietnam-veterans-take-first-honor-flight-to-washington-dc/ar-AA2ep86a",
+     "outlet": "WJLA",
+     "date": "2026-10-16",
+     "note": "A meaningful trip for local veterans and the families who support them."
+    }
+   ],
+   "takeaway": "School changes and new training options both shape the local workforce over time. Businesses that hire locally may find new talent as trade programs grow. It is a good week to make sure your business is easy to find when people go looking for local work or services."
+  },
+  {
+   "area": "bedford",
+   "week_start": "2026-10-26",
+   "week_end": "2026-11-01",
+   "published": "2026-11-02",
+   "intro": "Small business and downtown life led the week in Bedford. A local group is working to fill empty storefronts, a tax office expanded in Moneta, new internet service reached Forest, and the National D-Day Memorial prepared a Veterans Day dedication for the Bedford Boys.",
+   "stories": [
+    {
+     "headline": "Bedford group works to fill empty storefronts, revive downtown",
+     "url": "https://www.wdbj7.com/2026/10/26/bedford-group-works-fill-empty-storefronts-revive-downtown/",
+     "outlet": "WDBJ7",
+     "date": "2026-10-26",
+     "note": "Filled storefronts bring more foot traffic to everyone downtown."
+    },
+    {
+     "headline": "H&R Block opens expanded office in Moneta",
+     "url": "https://www.smithmountaineagle.com/news/h-r-block-opens-expanded-office-in-moneta/article_599e93c9-6d03-4ff8-90c1-e08b7be25605.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-10-28",
+     "note": "Another sign of steady business activity on the lake side of the county."
+    },
+    {
+     "headline": "Xfinity High-Speed Internet Now Available in Forest, Virginia",
+     "url": "https://www.businesswire.com/news/home/20261028034443/en/Xfinity-High-Speed-Internet-Now-Available-in-Forest-Virginia",
+     "outlet": "Comcast Corporation",
+     "date": "2026-10-28",
+     "note": "More internet choices matter for people who work from home and for small businesses in Forest."
+    },
+    {
+     "headline": "National D-Day Memorial to honor Bedford Boys with bench dedication on Veterans Day",
+     "url": "https://www.smithmountaineagle.com/news/national-d-day-memorial-to-honor-bedford-boys-with-bench-dedication-on-veterans-day/article_865ae9d5-3ccd-4c0e-9356-836a9df0a58e.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-10-29",
+     "note": "The memorial remains one of the area's best-known places to visit."
+    }
+   ],
+   "takeaway": "A push to revive downtown is good news for every small business nearby. When storefronts fill, people come to browse, and many of them check online first. A clear, simple website helps you get found when that search happens."
+  },
+  {
+   "area": "bedford",
+   "week_start": "2026-11-02",
+   "week_end": "2026-11-08",
+   "published": "2026-11-09",
+   "intro": "Families in Bedford County got their first look at new school boundary options this week. Moneta got news of a new dog park and the National D-Day Memorial set its Veterans Day plans.",
+   "stories": [
+    {
+     "headline": "Could your child’s school change? Bedford County shares four new boundary maps",
+     "url": "https://www.msn.com/en-us/news/other/could-your-child-s-school-change-bedford-county-shares-four-new-boundary-maps/ar-AA2gQOGj",
+     "outlet": "WSET",
+     "date": "2026-11-05",
+     "note": "Parents can compare the maps and see which schools their children might attend."
+    },
+    {
+     "headline": "Lakewatch Dog Park in Moneta to open Nov. 20",
+     "url": "https://www.smithmountaineagle.com/news/lakewatch-dog-park-in-moneta-to-open-nov-20/article_9044232a-8383-40ae-aac4-ffb1b7ebe422.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-11-04",
+     "note": "A new gathering place for residents on the Smith Mountain Lake side of the county."
+    },
+    {
+     "headline": "Veterans Day at National D-Day Memorial set for November 11",
+     "url": "https://www.altavistajournal.com/news/article_f637de25-22ea-4284-b0da-2032b14a8414.html",
+     "outlet": "Altavista Journal",
+     "date": "2026-11-03",
+     "note": "A chance for the community to come together and honor veterans."
+    }
+   ],
+   "takeaway": "Community spaces and community events bring neighbors together and keep people moving around the county. Those are chances for local businesses to show up and say hello. If you are short on time, AI tools can help draft a quick post about what you are doing nearby."
+  },
+  {
+   "area": "bedford",
+   "week_start": "2026-11-09",
+   "week_end": "2026-11-15",
+   "published": "2026-11-16",
+   "intro": "Rail, family business and remembrance filled the week in Bedford. The town is working to bring back passenger rail, two sisters turned a childhood dream into an award-winning business, and hundreds gathered for Veterans Day at the National D-Day Memorial, while parents kept weighing school maps.",
+   "stories": [
+    {
+     "headline": "Bedford could see Amtrak service return for the first time in more than 50 years",
+     "url": "https://www.msn.com/en-us/news/other/bedford-could-see-amtrak-service-return-for-the-first-time-in-more-than-50-years/ar-AA2hba3i",
+     "outlet": "WSET",
+     "date": "2026-11-10",
+     "note": "Rail service would give residents and visitors another way to reach the town of Bedford."
+    },
+    {
+     "headline": "Bedford sisters turn childhood dream into award-winning family business",
+     "url": "https://www.wdbj7.com/2026/11/13/bedford-sisters-turn-childhood-dream-into-award-winning-family-business/",
+     "outlet": "WDBJ7",
+     "date": "2026-11-13",
+     "note": "A local family business earning recognition is worth celebrating."
+    },
+    {
+     "headline": "Hundreds attend National D-Day Memorial's Veterans Day ceremony in Bedford",
+     "url": "https://wset.com/news/local/hundreds-attend-national-d-day-memorials-veterans-day-ceremony-in-bedford",
+     "outlet": "WSET",
+     "date": "2026-11-11",
+     "note": "A big turnout for one of the county's most important days."
+    },
+    {
+     "headline": "'This is going to change their world': Bedford County parents weigh 4 redistricting maps",
+     "url": "https://www.msn.com/en-us/money/general/this-is-going-to-change-their-world-bedford-county-parents-weigh-4-redistricting-maps/ar-AA2hmAaV",
+     "outlet": "WSET",
+     "date": "2026-11-13",
+     "note": "The redistricting process continues to draw strong interest from families."
+    }
+   ],
+   "takeaway": "Better transportation links and a strong visitor draw like the memorial can bring new faces to town, and those people tend to look things up online first. Stories like the sisters' business show what a clear dream and steady work can build. It costs little to make sure your hours and location are current everywhere people search."
+  },
+  {
+   "area": "bedford",
+   "week_start": "2026-11-16",
+   "week_end": "2026-11-22",
+   "published": "2026-11-23",
+   "intro": "Growth and community services shaped the week in Bedford County. A large housing plan won approval, work started on a new social services building, and a new space opened to support foster kids.",
+   "stories": [
+    {
+     "headline": "Bedford County approves 168-home Runk & Pratt development off Hooper Road",
+     "url": "https://www.wsls.com/news/local/2026/11/19/bedco-approves-apartment-complex/",
+     "outlet": "WSLS",
+     "date": "2026-11-19",
+     "note": "New homes mean new neighbors who will be looking for local services."
+    },
+    {
+     "headline": "Construction begins on new Bedford County Department of Social Services building",
+     "url": "https://www.wsls.com/news/local/2026/11/16/construction-begins-on-new-bedford-county-department-of-social-services-building/",
+     "outlet": "WSLS",
+     "date": "2026-11-16",
+     "note": "A new building for a county department that serves many local families."
+    },
+    {
+     "headline": "New Bedford space aims to support foster kids with after-school programming",
+     "url": "https://www.msn.com/en-us/news/other/new-bedford-space-aims-to-support-foster-kids-with-after-school-programming/ar-AA2hzRu3",
+     "outlet": "WSET",
+     "date": "2026-11-16",
+     "note": "After-school programs give foster kids another source of support."
+    }
+   ],
+   "takeaway": "New housing brings new residents, and new residents search online for everything from coaches to contractors. Being easy to find and easy to contact matters most when people are still forming habits. A better website or a few AI tools for follow-up can help you stay in front of them."
+  },
+  {
+   "area": "bedford",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "published": "2026-12-07",
+   "intro": "Development and remembrance led the week in Bedford. A new apartment plan was proposed for Harmony Town Center, a route was chosen for a power transmission project, and thousands of luminaries lit up the memorial, while the school board moved closer to a redistricting decision.",
+   "stories": [
+    {
+     "headline": "Bedford development proposal would add 162 apartments to Harmony Town Center",
+     "url": "https://www.msn.com/en-us/news/other/bedford-development-proposal-would-add-162-apartments-to-harmony-town-center/ar-AA2iP43W",
+     "outlet": "WSET",
+     "date": "2026-12-03",
+     "note": "More apartments would bring more residents close to town businesses."
+    },
+    {
+     "headline": "Proposed route chosen for transmission project in Bedford and Campbell counties: AEP",
+     "url": "https://wset.com/news/local/proposed-route-chosen-for-transmission-project-in-bedford-and-campbell-counties-appalachian-power-virginia-december-2026",
+     "outlet": "WSET",
+     "date": "2026-12-04",
+     "note": "Power line work affects landowners and future growth along the route."
+    },
+    {
+     "headline": "4,436 luminaries glow at Bedford Memorial Flames of Memory to honor lives lost on D-Day",
+     "url": "https://www.msn.com/en-us/news/other/4436-luminaries-glow-at-bedford-memorial-flames-of-memory-to-honor-lives-lost-on-d-day/ar-AA2iXWRA",
+     "outlet": "WSET",
+     "date": "2026-12-06",
+     "note": "Flames of Memory is a moving event that draws people to Bedford each year."
+    },
+    {
+     "headline": "Bedford County school board narrows redistricting plans, revised map expected Monday",
+     "url": "https://www.msn.com/en-us/news/other/bedford-county-school-board-narrows-redistricting-plans-revised-map-expected-monday/ar-AA2iQJVY",
+     "outlet": "WSET",
+     "date": "2026-12-04",
+     "note": "Families are watching for the revised map."
+    }
+   ],
+   "takeaway": "Projects like new apartments and power upgrades point to a county that is still growing. Growth means more customers, and also more businesses competing for their attention. Showing up consistently online is one of the simplest ways to stand out."
+  },
+  {
+   "area": "bedford",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-14",
+   "intro": "Business and community news filled the week in Bedford County. A new hotel is set to open near the National D-Day Memorial, new renderings showed plans for Montvale School, supervisors approved shelter staff and a Forest recreation expansion, a local farm earned a clean water award, and Shop with a Cop helped families for the holidays.",
+   "stories": [
+    {
+     "headline": "Hampton Inn & Suites in Bedford to open soon near National D-Day Memorial",
+     "url": "https://www.msn.com/en-us/money/general/hampton-inn-suites-in-bedford-to-open-soon-near-national-d-day-memorial/ar-AA2jibbw",
+     "outlet": "WSET",
+     "date": "2026-12-11",
+     "note": "A new hotel means more overnight visitors near the memorial."
+    },
+    {
+     "headline": "New renderings show plans for Montvale School’s transformation into trade school and community center",
+     "url": "https://www.msn.com/en-us/money/general/new-renderings-show-plans-for-montvale-school-s-transformation-into-trade-school-and-community-center/ar-AA2j329i",
+     "outlet": "WDBJ7",
+     "date": "2026-12-07",
+     "note": "The plans point to a trade school and community center for the Montvale area."
+    },
+    {
+     "headline": "Bedford County supervisors approve additional animal shelter staff, Forest recreation expansion",
+     "url": "https://www.smithmountaineagle.com/news/bedford-county-supervisors-approve-additional-animal-shelter-staff-forest-recreation-expansion/article_1f55a5af-f422-4b83-97c0-e307d6e270ad.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-12-09",
+     "note": "More recreation space in Forest is good news for families."
+    },
+    {
+     "headline": "Bedford County farm among recipients of 2026 Clean Water Farm Awards",
+     "url": "https://www.smithmountaineagle.com/news/bedford-county-farm-among-recipients-of-2026-clean-water-farm-awards/article_25d52230-3f99-4100-905b-381d7fbafe6f.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-12-08",
+     "note": "Recognition for local farmers who care for the land and water."
+    },
+    {
+     "headline": "Bedford's Shop with a Cop brings holiday relief to families, looks towards expansion",
+     "url": "https://www.msn.com/en-us/news/other/bedford-s-shop-with-a-cop-brings-holiday-relief-to-families-looks-towards-expansion/ar-AA2jqLwW",
+     "outlet": "WSET",
+     "date": "2026-12-13",
+     "note": "A holiday program for local families that hopes to grow."
+    }
+   ],
+   "takeaway": "A new hotel and more recreation space suggest more visitors and more families spending time around Bedford. Local businesses near those spots have a chance to be the first stop people find. If you want help telling your own story with video or social posts, AI tools can make it easier."
+  },
+  {
+   "area": "bedford",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "Leadership and local support stood out in Bedford County this week. The county administrator announced plans to leave, the county offered incentives for businesses and child care providers, Toys for Kids brought gifts to hundreds of children, and the D-Day Memorial's leader earned statewide recognition.",
+   "stories": [
+    {
+     "headline": "Bedford County administrator announces resignation to accept similar position with another local VA government",
+     "url": "https://www.wsls.com/news/local/2026/12/16/bedco-administrator-resigns/",
+     "outlet": "WSLS",
+     "date": "2026-12-16",
+     "note": "A leadership change at the county level will be worth watching in the new year."
+    },
+    {
+     "headline": "Bedford County offers $50,000 in incentives for businesses, child care providers",
+     "url": "https://www.smithmountaineagle.com/news/bedford-county-offers-50-000-in-incentives-for-businesses-child-care-providers/article_33e44659-e122-48c5-8376-a1b2b2077280.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-12-16",
+     "note": "Incentives like these can help small businesses and child care providers get started or grow."
+    },
+    {
+     "headline": "Bedford's Toys for Kids provides Christmas gifts for over 600 children",
+     "url": "https://www.msn.com/en-us/news/news/bedford-s-toys-for-kids-provides-christmas-gifts-for-over-600-children/ar-AA2jDv37",
+     "outlet": "WSET",
+     "date": "2026-12-16",
+     "note": "A local holiday effort that reached a lot of children this year."
+    },
+    {
+     "headline": "National D-Day Memorial Foundation president named among Virginia’s ‘Women to KNOW’",
+     "url": "https://www.smithmountaineagle.com/news/national-d-day-memorial-foundation-president-named-among-virginia-s-women-to-know/article_4b1a946f-6717-447a-9a04-4c4bf105570e.html",
+     "outlet": "Smith Mountain Eagle",
+     "date": "2026-12-18",
+     "note": "Recognition for the leader of one of Bedford's best-known institutions."
+    },
+    {
+     "headline": "Bedford Water suspends voluntary conservation measures after conditions recover after drought",
+     "url": "https://www.wsls.com/news/local/2026/12/16/bedford-water-suspends-voluntary-conservation-measures-after-conditions-recover-after-drought/",
+     "outlet": "WSLS",
+     "date": "2026-12-16",
+     "note": "Good news for Bedford Water customers after a dry stretch."
+    }
+   ],
+   "takeaway": "Incentives like these suggest the county wants more local businesses to start and grow. If you are thinking about applying, it helps to have a clear plan and a simple online presence ready. If you're sorting out where your time goes, the free assessment is a good place to start."
+  },
+  {
+   "area": "botetourt",
+   "week_start": "2026-10-19",
+   "week_end": "2026-10-25",
+   "published": "2026-10-26",
+   "intro": "Daleville was the center of growth news in Botetourt County this week. Carilion broke ground on a new medical facility, a brewery got set to open, and plans for a large data center kept moving.",
+   "stories": [
+    {
+     "headline": "Carilion breaks ground on free-standing emergency department and specialty-care facility in Daleville",
+     "url": "https://cardinalnews.org/2026/10/21/carilion-breaks-ground-on-free-standing-emergency-department-and-specialty-care-facility-in-daleville/",
+     "outlet": "Cardinal News",
+     "date": "2026-10-21",
+     "note": "Emergency and specialty care closer to home is a big change for Daleville and nearby communities."
+    },
+    {
+     "headline": "New Belgium Brewing set to open in Daleville",
+     "url": "https://roanoke.com/news/local/business/article_1e5de059-4712-4b5a-b829-e62d21bc8954.html",
+     "outlet": "Roanoke Times",
+     "date": "2026-10-19",
+     "note": "A new destination that could draw visitors to Daleville."
+    },
+    {
+     "headline": "Residents rally as plans for Google data center move forward in Botetourt County",
+     "url": "https://wset.com/news/local/residents-rally-as-plans-for-google-data-center-move-forward-in-botetourt-county-october-2026",
+     "outlet": "WSET",
+     "date": "2026-10-21",
+     "note": "The data center plan continues to draw strong community interest."
+    }
+   ],
+   "takeaway": "New medical facilities and new destinations bring jobs and steady traffic to the area around them. Nearby businesses may see new customers who are unfamiliar with what is close by. If you're sorting out where your time goes, the free assessment is a good place to start."
+  },
+  {
+   "area": "botetourt",
+   "week_start": "2026-10-26",
+   "week_end": "2026-11-01",
+   "published": "2026-11-02",
+   "intro": "Botetourt County had a busy week of growth news. Supervisors approved a change to a housing plan in Cloverdale, Wawa got ready to open in Daleville, and Lord Botetourt volleyball earned a district title.",
+   "stories": [
+    {
+     "headline": "Botetourt supervisors approve request to turn planned Cloverdale apartments into townhomes",
+     "url": "https://roanoke.com/news/local/business/development/article_13975505-48db-4b4f-a34c-fec5c10e9023.html",
+     "outlet": "Roanoke Times",
+     "date": "2026-10-29",
+     "note": "Townhomes in Cloverdale would mean new neighbors in that part of the county."
+    },
+    {
+     "headline": "Wawa to host grand opening celebration for new Daleville location",
+     "url": "https://www.msn.com/en-us/lifestyle/other/wawa-to-host-grand-opening-celebration-for-new-daleville-location/ar-AA2gnbMd",
+     "outlet": "WFXRtv",
+     "date": "2026-10-29",
+     "note": "A new stop for travelers and locals along the Daleville corridor."
+    },
+    {
+     "headline": "Volleyball roundup: Lord Botetourt, East Mont, Giles earn district tournament titles",
+     "url": "https://www.wsls.com/sports/2026/10/30/volleyball-roundup-lord-botetourt-east-mont-giles-earn-district-tournament-titles/",
+     "outlet": "WSLS",
+     "date": "2026-10-30",
+     "note": "A proud moment for Lord Botetourt athletes and families."
+    },
+    {
+     "headline": "Traffic Alert: Extended lane closures scheduled this weekend on Interstate 81 for exit 156 bridge work in Botetourt County",
+     "url": "https://www.vdot.virginia.gov/news-events/news/salem-district/traffic-alert-extended-lane-closures-scheduled-this-weekend-on-interstate-81-for-exit-156-bridge-work-in-botetourt-county-.php",
+     "outlet": "Virginia Department of Transportation (.gov)",
+     "date": "2026-10-30",
+     "note": "Drivers on Interstate 81 should plan ahead for bridge work."
+    }
+   ],
+   "takeaway": "New homes and new stores bring more people through Daleville and Cloverdale. More traffic also means more businesses competing for attention. A clear website and up-to-date listings help people find you when they are new to the area."
+  },
+  {
+   "area": "botetourt",
+   "week_start": "2026-11-02",
+   "week_end": "2026-11-08",
+   "published": "2026-11-09",
+   "intro": "It was a week of change in Daleville. A longtime family orchard store announced it is closing, a brewery celebrated its upcoming arrival, and Wawa opened its doors to travelers.",
+   "stories": [
+    {
+     "headline": "Ikenberry Orchards closing Daleville store after more than 40 years, ending 120-year family farming legacy",
+     "url": "https://www.wsls.com/news/local/2026/11/05/ikenberry-orchards-selling/",
+     "outlet": "WSLS",
+     "date": "2026-11-05",
+     "note": "The end of a long chapter for a family business many locals grew up with."
+    },
+    {
+     "headline": "WATCH: New Belgium Brewery celebrates upcoming debut in Daleville",
+     "url": "https://www.wsls.com/news/local/2026/11/05/new-belgium-daleville/",
+     "outlet": "WSLS",
+     "date": "2026-11-05",
+     "note": "A new destination that could draw visitors to Daleville."
+    },
+    {
+     "headline": "Wawa offers new pit stop location for travelers in Daleville",
+     "url": "https://wfirnews.com/news/wawa-offers-new-pit-stop-location-for-travelers-in-daleville",
+     "outlet": "WFIR News",
+     "date": "2026-11-04",
+     "note": "Another stop for people passing through the Daleville area."
+    }
+   ],
+   "takeaway": "When a familiar business closes and new ones open, local shopping habits shift. That is an opening for other small businesses to introduce themselves. If you need help getting the word out, AI tools can help you make video and social posts without a big budget."
+  },
+  {
+   "area": "botetourt",
+   "week_start": "2026-11-09",
+   "week_end": "2026-11-15",
+   "published": "2026-11-16",
+   "intro": "Botetourt County saw outdoor recreation funding tied to the data center project, a playoff rematch for Lord Botetourt, and more news about a longtime orchard store's final weeks.",
+   "stories": [
+    {
+     "headline": "Roanoke outdoor group gets $2 million from Google that's tied to Botetourt County data center project",
+     "url": "https://cardinalnews.org/2026/11/12/roanoke-outdoor-group-gets-2-million-from-google-thats-tied-to-botetourt-county-data-center-project/",
+     "outlet": "Cardinal News",
+     "date": "2026-11-12",
+     "note": "Funding for outdoor recreation can benefit trails and parks used by people across the region."
+    },
+    {
+     "headline": "Cave Spring defeats Lord Botetourt 33-14 in Region 3D playoff rematch",
+     "url": "https://www.wsls.com/sports/2026/11/14/cave-spring-defeats-lord-botetourt-33-14-in-region-3d-playoff-rematch/",
+     "outlet": "WSLS",
+     "date": "2026-11-14",
+     "note": "Lord Botetourt's season ended in the regional playoffs."
+    },
+    {
+     "headline": "Ikenberry Orchard and Country Store to close at years end",
+     "url": "https://www.msn.com/en-us/news/other/ikenberry-orchard-and-country-store-to-close-at-years-end/ar-AA2hk8EL",
+     "outlet": "WSET",
+     "date": "2026-11-12",
+     "note": "Locals have a little more time to visit before the store closes."
+    }
+   ],
+   "takeaway": "Outdoor recreation is a big part of why people visit and move to this part of Virginia. Businesses that serve hikers, paddlers and weekend visitors can benefit when those places improve. It helps to make sure visitors can find your hours and location quickly on their phones."
+  },
+  {
+   "area": "botetourt",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-14",
+   "intro": "Planning and roads shaped the week in Botetourt County. The planning commission weighed new zoning rules for data centers, the Interstate 81 widening project moved ahead, and the county kept working toward improvements at a Route 460 intersection.",
+   "stories": [
+    {
+     "headline": "Botetourt commission considers zoning change to create barriers for data center development",
+     "url": "https://roanoke.com/news/local/business/development/article_2df98442-e957-4156-a44b-d8ff0d410e5c.html",
+     "outlet": "Roanoke Times",
+     "date": "2026-12-08",
+     "note": "Zoning rules decide what can be built where, and this change could shape future development."
+    },
+    {
+     "headline": "Interstate 81 widening, Exit 143 to Exit 150 - Roanoke County and Botetourt County",
+     "url": "https://www.vdot.virginia.gov/projects/salem-district/interstate-81-widening-exit-143-to-exit-150-roanoke-county-and-botetourt-county/",
+     "outlet": "Virginia Department of Transportation (.gov)",
+     "date": "2026-12-11",
+     "note": "Widening I-81 affects daily commutes and travel through the county."
+    },
+    {
+     "headline": "Botetourt County seeks improvements to Rt 460-Laymantown Rd Intersection",
+     "url": "https://www.msn.com/en-us/news/other/botetourt-county-seeks-improvements-to-rt-460-laymantown-rd-intersection/ar-AA2jjeJe",
+     "outlet": "WDBJ7",
+     "date": "2026-12-10",
+     "note": "The county is following up on a busy intersection residents use every day."
+    },
+    {
+     "headline": "Environmental group asks Virginia regulators to reject Appalachian Power project in Botetourt County",
+     "url": "https://www.wsls.com/news/local/2026/12/10/environmental-group-calling-for-hearing-against-aep/",
+     "outlet": "WSLS",
+     "date": "2026-12-10",
+     "note": "A utility project in the county is under review by state regulators."
+    }
+   ],
+   "takeaway": "Zoning and road decisions shape where growth happens and how people get around. Business owners benefit from following these decisions early. Keeping your location details accurate online matters more when traffic patterns change."
+  },
+  {
+   "area": "botetourt",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "Daleville got big retail news this week, with Publix announcing a new store at Daleville Town Center. County leaders also released a new data center agreement, set a public hearing date, and formed a committee to look at options for Orchard Lake dam.",
+   "stories": [
+    {
+     "headline": "Publix announces new store in Daleville Town Center, second in Roanoke Valley",
+     "url": "https://roanoke.com/news/local/business/development/article_d6198d9d-f031-4245-9295-b1f403bdf4a4.html",
+     "outlet": "Roanoke Times",
+     "date": "2026-12-18",
+     "note": "A major grocery store would bring more shoppers to Daleville Town Center."
+    },
+    {
+     "headline": "Botetourt County and Google release new data center agreement",
+     "url": "https://www.wsls.com/news/local/2026/12/16/botetourt-county-and-google-release-new-data-center-agreement/",
+     "outlet": "WSLS",
+     "date": "2026-12-16",
+     "note": "Residents can now read the new agreement before the hearing."
+    },
+    {
+     "headline": "Date set for new Botetourt County hearing on Google data center performance agreement",
+     "url": "https://www.msn.com/en-us/technology/general/date-set-for-new-botetourt-county-hearing-on-google-data-center-performance-agreement/ar-AA2jCuGY",
+     "outlet": "WDBJ7",
+     "date": "2026-12-15",
+     "note": "The hearing gives the public a chance to speak."
+    },
+    {
+     "headline": "Botetourt County forms committee to review Orchard Lake dam options",
+     "url": "https://www.wsls.com/news/local/2026/12/17/botetourt-county-forms-committee-to-review-orchard-lake-dam-options/",
+     "outlet": "WSLS",
+     "date": "2026-12-17",
+     "note": "Decisions about the dam matter to people who live near and use Orchard Lake."
+    }
+   ],
+   "takeaway": "A big new grocery store can change where people shop and how often they pass through Daleville. Nearby small businesses may see new traffic, along with new competition for attention. If you're sorting out where your time goes, the free assessment is a good place to start."
+  }
+ ]
+}
