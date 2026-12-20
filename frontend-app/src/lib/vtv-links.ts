@@ -8,14 +8,16 @@ export const VTV = {
   // commerce funnel (real checkouts)
   assessment: FUNNEL,                       // free P.I.N.K. assessment ("The Value Engine")
   join: `${FUNNEL}/join`,                   // free assessment + $29/mo membership conversion page
-  // Per-tier membership checkout — the proven /api/checkout?tier=X flow the live $29 member used.
-  // Tier prices verified live in Stripe 2026-07-10 (cs_live sessions returned for all three).
-  joinIndividual: `${FUNNEL}/api/checkout?tier=victorypath`, // $29/mo VictoryPath
-  joinBuilder:    `${FUNNEL}/api/checkout?tier=builder`,     // $47/mo Value Builder
-  joinVip:        `${FUNNEL}/api/checkout?tier=vip`,         // $497/mo Victory VIP
+  // Per-tier membership checkout. Since Batch B (2026-12-19) every button goes through
+  // /membership-checkout on the assessment site, where the member's login lives: a signed-in member is
+  // sent to their portal (already on that plan) or upgraded in place, never billed twice. Everyone else
+  // is forwarded straight to the same /api/checkout?tier=X Stripe flow as before.
+  joinIndividual: `${FUNNEL}/membership-checkout?tier=victorypath`, // $29/mo VictoryPath
+  joinBuilder:    `${FUNNEL}/membership-checkout?tier=builder`,     // $47/mo Value Builder
+  joinVip:        `${FUNNEL}/membership-checkout?tier=vip`,         // $497/mo Victory VIP
   // Annual plans (Shawn 2026-09-14; checkout lands with vtv-assessment PR #56). Book included, early access Nov 1.
-  joinIndividualAnnual: `${FUNNEL}/api/checkout?tier=victorypath-annual`, // $290/yr VictoryPath
-  joinBuilderAnnual:    `${FUNNEL}/api/checkout?tier=builder-annual`,     // $470/yr Value Builder
+  joinIndividualAnnual: `${FUNNEL}/membership-checkout?tier=victorypath-annual`, // $290/yr VictoryPath
+  joinBuilderAnnual:    `${FUNNEL}/membership-checkout?tier=builder-annual`,     // $470/yr Value Builder
   freeBook: `${FUNNEL}/free-book`,     // free Running From Miracles e-book signup
   audiobook: `${FUNNEL}/audiobook.html`,    // Running From Miracles audiobook ($9.97)
   pricing: `${FUNNEL}/pricing.html`,        // full pricing
