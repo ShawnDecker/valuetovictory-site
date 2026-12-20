@@ -149,7 +149,7 @@ const DesignSamples = ({ embedded = false }: { embedded?: boolean }) => {
         <div {...fade(250, 'flex flex-col items-center gap-3 mt-12 text-center')}>
           <p className="text-sm text-[var(--text-body)]">Samples from our own brand. Yours are built from your photos, your colors and your offers.</p>
           <a href={CONSULT} className="btn-primary flex items-center justify-center gap-2">
-            Book a free 30-minute call <ArrowRight className="w-5 h-5" />
+            Book a free 15-minute call <ArrowRight className="w-5 h-5" />
           </a>
         </div>
       </div>

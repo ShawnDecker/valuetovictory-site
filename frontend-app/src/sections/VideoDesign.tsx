@@ -95,7 +95,7 @@ const VideoDesign = () => {
 
         <div {...fade(450, "flex justify-center mt-10")}>
           <a href={CONSULT} className="btn-primary flex items-center justify-center gap-2">
-            Book a free 30-minute call <ArrowRight className="w-5 h-5" />
+            Book a free 15-minute call <ArrowRight className="w-5 h-5" />
           </a>
         </div>
       </div>

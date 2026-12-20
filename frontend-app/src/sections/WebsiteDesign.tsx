@@ -64,7 +64,7 @@ const WebsiteDesign = () => (
 
       <div className="flex justify-center mt-12">
         <a href={CONSULT} className="btn-primary flex items-center justify-center gap-2">
-          Talk about your website: free 30-minute call <ArrowRight className="w-5 h-5" />
+          Talk about your website: free 15-minute call <ArrowRight className="w-5 h-5" />
         </a>
       </div>
     </div>
