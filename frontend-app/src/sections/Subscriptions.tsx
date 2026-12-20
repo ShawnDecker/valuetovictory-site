@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import AddToCartButton from '@/components/cart/AddToCartButton';
 import { Check, X, Sparkles, Crown, Star, ArrowRight, Zap } from 'lucide-react';
 import { VTV, go } from '@/lib/vtv-links';
 
@@ -241,6 +242,11 @@ const Subscriptions = () => {
                   {plan.cta}
                   <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </button>
+                {/* Or put the plan in the cart with books or coaching, and pay once (Shawn 12-20). */}
+                <AddToCartButton
+                  slug={plan.id === 'elite' ? 'victory-vip' : `${plan.id === 'growth' ? 'value-builder' : 'victorypath'}${isYearly && plan.yearlyPrice > 0 ? '-annual' : ''}`}
+                  className="mt-2 w-full py-3 rounded-sm font-semibold border border-[#14161a] text-[#14161a] hover:bg-[#14161a] hover:text-white transition-colors"
+                />
               </div>
             </div>
           ))}
