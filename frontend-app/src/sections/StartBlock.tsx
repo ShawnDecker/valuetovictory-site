@@ -65,13 +65,13 @@ const NewsletterThumb = () => (
   </div>
 );
 
-const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => {
+// Shared Newsletter sign-up state and submit, used by the cards and the thin top banners.
+const useNewsletterSignup = (page: string, variant: string) => {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [honey, setHoney] = useState('');
   const [status, setStatus] = useState<Status>('idle');
   const [message, setMessage] = useState('');
-  const dark = variant === 'closing';
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -108,6 +108,13 @@ const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => 
       setMessage('Could not reach the sign-up. Please try again in a moment.');
     }
   };
+
+  return { name, setName, email, setEmail, honey, setHoney, status, message, submit };
+};
+
+const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => {
+  const { name, setName, email, setEmail, honey, setHoney, status, message, submit } = useNewsletterSignup(page, variant);
+  const dark = variant === 'closing';
 
   const field = dark
     ? 'w-full min-w-0 px-4 py-3.5 bg-white/10 border border-white/20 rounded-xl text-white placeholder:text-white/50 focus:outline-none focus:ring-2 focus:ring-[var(--gold)]'
@@ -237,6 +244,56 @@ const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => 
             </a>
           </p>
         )}
+      </div>
+    </section>
+  );
+};
+
+// Thin horizontal sign-up strips shown at the top of every page but home (Shawn 12-21:
+// "horizontal at the top, newsletter first then assessment, keep kinda thin").
+export const StartBanners = ({ page = 'page' }: { page?: string }) => {
+  const { name, setName, email, setEmail, honey, setHoney, status, message, submit } = useNewsletterSignup(page, 'banner');
+  const field = 'min-w-0 w-full sm:w-40 lg:w-48 px-3 py-2 bg-white/10 border border-white/20 rounded-lg text-sm text-white placeholder:text-white/50 focus:outline-none focus:ring-2 focus:ring-[var(--gold)]';
+  return (
+    <section aria-label="Start here, free" className="section-container pt-3 pb-2">
+      <div className="max-w-6xl mx-auto space-y-2">
+        {/* Newsletter first */}
+        <div id="newsletter" className="rounded-2xl bg-[radial-gradient(ellipse_at_20%_0%,#1d2b4a,#0b1220_75%)] border border-[var(--gold)]/40 px-3 sm:px-4 py-2.5 lg:px-5 flex flex-col lg:flex-row lg:items-center gap-2.5 lg:gap-5">
+          <div className="flex items-center gap-3 min-w-0 lg:flex-1">
+            <img src="/brand/vtv-crest-gold.png" alt="" width={36} height={36} className="w-8 h-8 object-contain flex-shrink-0" />
+            <div className="min-w-0">
+              <div className="text-[10px] font-semibold tracking-[0.2em] uppercase text-[#d9a640]">Free · every day</div>
+              <div className="text-white text-sm sm:text-base leading-snug"><span className="font-serif text-lg">The Newsletter</span><span className="hidden sm:inline text-white/70"> · one idea about time, value and people you can use the same day</span></div>
+            </div>
+          </div>
+          {status === 'done' ? (
+            <div role="status" className="flex items-center gap-2 text-sm text-white"><Check className="w-4 h-4 text-[var(--gold)]" />{message}</div>
+          ) : (
+            <form onSubmit={submit} className="grid grid-cols-2 sm:flex sm:flex-row gap-2 sm:items-center">
+              <input type="text" value={name} onChange={(e) => setName(e.target.value)} placeholder="First name" aria-label="First name" autoComplete="given-name" required className={field} />
+              <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email address" aria-label="Email address" autoComplete="email" required className={field} />
+              <input type="text" value={honey} onChange={(e) => setHoney(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute -left-[9999px] w-px h-px opacity-0" name="_honey" />
+              <button type="submit" disabled={status === 'sending'} className="col-span-2 inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg border border-[#b8862f] bg-gradient-to-b from-[#f2cf72] to-[#c9952e] text-[#14161a] text-sm font-semibold whitespace-nowrap hover:brightness-105 transition disabled:opacity-60">
+                {status === 'sending' ? 'Signing you up…' : <>Get the free Newsletter <ArrowRight className="w-4 h-4" /></>}
+              </button>
+              {status === 'error' && <p role="alert" className="col-span-2 text-xs text-red-300 sm:max-w-[10rem]">{message}</p>}
+            </form>
+          )}
+        </div>
+
+        {/* Then the assessment */}
+        <div className="rounded-2xl bg-[#faf7f1] border border-[var(--gold)]/40 px-3 sm:px-4 py-2 sm:py-2.5 lg:px-5 flex flex-row items-center gap-3 sm:gap-5">
+          <div className="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
+            <span className="hidden sm:flex w-9 h-9 rounded-lg bg-[#0b1220] items-center justify-center flex-shrink-0"><img src="/brand/assessment-gauge.svg" alt="" width={28} height={28} className="w-7 h-7" /></span>
+            <div className="min-w-0">
+              <div className="text-[10px] font-semibold tracking-[0.2em] uppercase text-[#9a6b1f]">Free 5-minute assessment</div>
+              <div className="text-[#14213d] text-sm sm:text-base leading-snug"><span className="font-bold">What&rsquo;s your <span className="font-serif italic font-normal text-[#a07a2c]">Master Value</span> Score?</span><span className="hidden sm:inline text-black/60"> · 25 questions, no credit card</span></div>
+            </div>
+          </div>
+          <button onClick={() => go(VTV.join)} className="flex-shrink-0 inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-lg bg-[var(--burgundy)] text-white text-xs sm:text-sm font-semibold whitespace-nowrap hover:opacity-90 transition">
+            <span className="sm:hidden">Start free</span><span className="hidden sm:inline">Take the Free Assessment</span> <ArrowRight className="w-4 h-4" />
+          </button>
+        </div>
       </div>
     </section>
   );
