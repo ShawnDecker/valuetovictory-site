@@ -1,13 +1,13 @@
 // The valuetovictory.com cart (Shawn 2026-12-20: "a checkout sheet that has 1, 2, 3, whatever they clicked").
 // Items live in localStorage so the cart follows the visitor from /books to /coaching to /memberships.
-// Checkout posts the slugs to the assessment site's /api/cart-checkout, which holds the real Stripe
+// Checkout hands the slugs to the assessment site's /cart-checkout page, whose API holds the real Stripe
 // Prices and opens ONE Stripe checkout for everything. Prices shown here are display copies of the
 // same numbers on each page; Stripe always charges its own Price.
 import { useSyncExternalStore } from 'react';
 import { COACHING_RATES } from './coaching';
 
 const FUNNEL = 'https://assessment.valuetovictory.com';
-const CART_API = (import.meta.env.VITE_CART_API as string | undefined) || `${FUNNEL}/api/cart-checkout`;
+const CART_PAGE = `${FUNNEL}/cart-checkout`;
 const STORAGE_KEY = 'vtv_cart_v1';
 
 export type CartKind = 'membership' | 'digital' | 'session';
@@ -116,20 +116,15 @@ export const cartTotal = (lines: CartLine[]) =>
   Math.round(lines.reduce((sum, l) => sum + (CATALOG[l.slug]?.price || 0) * l.quantity, 0) * 100) / 100;
 export const money = (n: number) => `$${Number.isInteger(n) ? n.toLocaleString('en-US') : n.toFixed(2)}`;
 
-// Hand the cart to Stripe. Resolves with an error message, or navigates away.
+// Hand the cart to checkout. It goes through the assessment site's /cart-checkout page, because the
+// member login lives there (Shawn 2026-12-21: "fix these"): a member never buys a plan they already
+// have, a lower plan upgrades in place, and coaching gets the member discount. Guests go straight on
+// to the one Stripe checkout. Resolves with an error message, or navigates away.
+export const cartCheckoutUrl = (lines: CartLine[], returnUrl: string) =>
+  `${CART_PAGE}?items=${encodeURIComponent(lines.map((l) => `${l.slug}:${l.quantity}`).join(','))}&return=${encodeURIComponent(returnUrl)}`;
+
 export async function checkout(lines: CartLine[]): Promise<string | null> {
   if (!lines.length) return 'Your cart is empty.';
-  try {
-    const res = await fetch(CART_API, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ items: lines.map((l) => ({ slug: l.slug, quantity: l.quantity })), returnUrl: window.location.href }),
-    });
-    const data = await res.json().catch(() => ({}));
-    if (!res.ok || !data.url) return data.error || 'Checkout could not start. Please try again.';
-    window.location.href = data.url;
-    return null;
-  } catch {
-    return 'Checkout could not start. Check your connection and try again.';
-  }
+  window.location.href = cartCheckoutUrl(lines, window.location.href);
+  return null;
 }
