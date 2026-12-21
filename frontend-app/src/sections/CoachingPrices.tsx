@@ -1,4 +1,6 @@
-import { ArrowRight, CalendarCheck, CreditCard } from 'lucide-react';
+import { ArrowRight, CalendarCheck } from 'lucide-react';
+import AddToCartButton from '@/components/cart/AddToCartButton';
+import { COACHING_SLUGS } from '@/lib/cart';
 import { COACHING_LINKS, COACHING_RATES, FIRST_SESSION_CODE, FIRST_SESSION_DISCOUNT, firstSessionPrice } from '@/lib/coaching';
 import { go } from '@/lib/vtv-links';
 
@@ -21,7 +23,7 @@ const CoachingPrices = () => (
       </div>
 
       <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto mb-10">
-        {COACHING_RATES.map((r) => (
+        {COACHING_RATES.map((r, i) => (
           <div key={`${r.name}-${r.minutes}`} className="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col">
             {r.name.startsWith('Real Estate') ? (
               // Needs Work vs Market-Ready house (Shawn 12-19).
@@ -34,15 +36,8 @@ const CoachingPrices = () => (
             <p className="text-sm text-[var(--text-body)] mb-5">{r.minutes} minutes</p>
             <div className="text-4xl font-bold text-black mb-1">${r.price}</div>
             <p className="text-sm text-[var(--gold-text)] font-semibold mb-6">${firstSessionPrice(r.price)} for your first session</p>
-            <a
-              href={r.payUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary mt-auto w-full inline-flex items-center justify-center gap-2"
-              aria-label={`Book and pay: ${r.name}, ${r.minutes} minutes, $${r.price}`}
-            >
-              <CreditCard className="w-5 h-5" /> Book &amp; pay
-            </a>
+            {/* Adds to the cart; the cart's one checkout pays for everything picked (Shawn 12-20). */}
+            <AddToCartButton slug={COACHING_SLUGS[i]} className="btn-primary mt-auto w-full" />
             <p className="text-xs text-[var(--text-body)] mt-2 text-center">First session? Use code <strong>{FIRST_SESSION_CODE}</strong> at checkout.</p>
             </div>
           </div>

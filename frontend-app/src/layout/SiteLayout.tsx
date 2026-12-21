@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import Navigation from '@/sections/Navigation';
 import Footer from '@/sections/Footer';
 import StartBlock from '@/sections/StartBlock';
+import CartSheet from '@/components/cart/CartSheet';
 import type { PageKey } from '@/lib/site-pages';
 
 // Shared shell for every page: skip link, menu, the page's sections, the closing
@@ -20,6 +21,8 @@ const SiteLayout = ({ page, children }: { page: PageKey; children: ReactNode }) 
       {page !== 'home' && <StartBlock variant="closing" page={page} />}
     </main>
     <Footer />
+    {/* The cart's checkout sheet, opened by the header cart icon and every Add to cart button. */}
+    <CartSheet />
   </div>
 );
 

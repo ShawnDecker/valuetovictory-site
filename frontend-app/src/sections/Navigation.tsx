@@ -2,10 +2,26 @@ import { useState, useEffect } from 'react';
 import { Menu, X, ShoppingCart, Sparkles, LogIn, ArrowRight } from 'lucide-react';
 import { VTV, go } from '@/lib/vtv-links';
 import { PAGES, type PageKey } from '@/lib/site-pages';
+import { cartCount, openCart, useCart } from '@/lib/cart';
 
 const Navigation = ({ current = 'home' }: { current?: PageKey }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const { lines } = useCart();
+  const count = cartCount(lines);
+  // The header cart icon opens the cart (it used to open the audiobook page). Shown on every screen size.
+  const cartButton = (
+    <button
+      onClick={() => { setIsMobileMenuOpen(false); openCart(); }}
+      className="relative p-2 hover:bg-[var(--bg-light)] rounded-lg transition-colors"
+      aria-label={count ? `Open cart, ${count} ${count === 1 ? 'item' : 'items'}` : 'Open cart'}
+    >
+      <ShoppingCart className="w-5 h-5 text-black" />
+      {count > 0 && (
+        <span className="absolute -top-0.5 -right-0.5 min-w-[1.15rem] h-[1.15rem] px-1 rounded-full bg-[var(--burgundy)] text-white text-[11px] font-bold leading-[1.15rem] text-center">{count}</span>
+      )}
+    </button>
+  );
 
   useEffect(() => {
     const handleScroll = () => {
@@ -89,13 +105,7 @@ const Navigation = ({ current = 'home' }: { current?: PageKey }) => {
 
             {/* CTA Buttons */}
             <div className="hidden lg:flex items-center gap-4">
-              <button
-                onClick={() => go(VTV.audiobook)}
-                className="p-2 hover:bg-[var(--bg-light)] rounded-lg transition-colors"
-                aria-label="Shop"
-              >
-                <ShoppingCart className="w-5 h-5" />
-              </button>
+              {cartButton}
               <button
                 onClick={() => go(VTV.join)}
                 className="px-6 py-3 bg-[var(--gold)] text-black font-semibold rounded-lg hover:bg-[var(--gold-dark)] transition-all duration-300 hover:scale-105"
@@ -104,7 +114,8 @@ const Navigation = ({ current = 'home' }: { current?: PageKey }) => {
               </button>
             </div>
 
-            {/* Mobile Menu Button */}
+            {/* Below lg: the cart icon sits next to the menu button */}
+            <div className="flex lg:hidden items-center ml-auto mr-1">{cartButton}</div>
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}

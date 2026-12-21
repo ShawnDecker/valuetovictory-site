@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, Headphones, ExternalLink } from 'lucide-react';
 import { VTV, go } from '@/lib/vtv-links';
+import AddToCartButton from '@/components/cart/AddToCartButton';
 
 // Running From Miracles — where to get it.
 // Store links verified live 2026-11-17; Amazon Kindle (ASIN B0HCX8KMK1, live on KDP) added 2026-12-11.
@@ -90,13 +91,18 @@ const Book = () => {
                 >
                   <BookOpen className="w-5 h-5" /> Free ebook &mdash; only here
                 </button>
-                <button
-                  onClick={() => go(VTV.audiobook)}
-                  className="flex items-center justify-center gap-2 px-6 py-4 rounded-lg font-semibold border-2 border-black text-black hover:bg-black hover:text-white transition-colors"
+                <AddToCartButton
+                  slug="rfm-audiobook"
+                  className="px-6 py-4 rounded-lg font-semibold border-2 border-black text-black hover:bg-black hover:text-white transition-colors"
                 >
-                  <Headphones className="w-5 h-5" /> Audiobook &mdash; $9.97
-                </button>
+                  Audiobook &mdash; $9.97
+                </AddToCartButton>
               </div>
+              <p className="text-sm text-[var(--text-body)] -mt-3 mb-6">
+                <button onClick={() => go(VTV.audiobook)} className="inline-flex items-center gap-1 underline underline-offset-4 hover:text-[var(--gold-text)]">
+                  <Headphones className="w-4 h-4" /> More about the audiobook
+                </button>
+              </p>
 
               <p className="text-sm font-semibold uppercase tracking-wider text-[var(--text-body)] mb-3">Or read it on</p>
               <div className="flex flex-wrap gap-3">
@@ -144,9 +150,9 @@ const Book = () => {
             </div>
             <div {...fade(300)}>
               <div className="grid sm:grid-cols-2 gap-3 mb-6">
-                <a href={LOAV.page} className="btn-primary flex items-center justify-center gap-2 px-6 py-4 rounded-lg font-semibold">
-                  <BookOpen className="w-5 h-5" /> Get the eBook &mdash; {LOAV.ebookPrice}
-                </a>
+                <AddToCartButton slug="loav-presale" className="btn-primary px-6 py-4 rounded-lg font-semibold">
+                  eBook &mdash; {LOAV.ebookPrice}
+                </AddToCartButton>
                 <a
                   href={LOAV.page}
                   className="flex items-center justify-center gap-2 px-6 py-4 rounded-lg font-semibold border-2 border-black text-black hover:bg-black hover:text-white transition-colors"
