@@ -190,6 +190,19 @@ def og_links():
                    ladder=LADDER, brand="vtv")
 
 
+CITY_CARDS = [("richmond", "Richmond, Virginia"), ("charlotte", "Charlotte, North Carolina"),
+               ("raleigh", "Raleigh, North Carolina")]
+
+
+def city_og_cards():
+    """Share cards for the online city pages (/richmond/ /charlotte/ /raleigh/), 12-21."""
+    for slug, place in CITY_CARDS:
+        og_card([("Value to", False), ("Victory", True)], place, f"valuetovictory.com/{slug}",
+                ladder=[("Coaching", "online, by video"), ("AI Integration", "for your business"),
+                        ("Social Media", "reels and posting")], brand="vtv").save(
+            ROOT / f"og-{slug}-v1.jpg", quality=88, optimize=True, progressive=True)
+
+
 def main():
     tiny = {n: tiny_icon(n) for n in (16, 32, 48)}
     for n, im in tiny.items():
@@ -217,6 +230,7 @@ def main():
             ladder=[("Coaching", "for those who want to excel"), ("AI Integration", "for your business"),
                     ("Value Consulting", "real estate, from Vinton")], brand="vtv").save(
         ROOT / "og-roanoke-v2.jpg", quality=88, optimize=True, progressive=True)
+    city_og_cards()
     (ROOT / "site.webmanifest").write_text("""{
   "name": "Value to Victory",
   "short_name": "VTV",
