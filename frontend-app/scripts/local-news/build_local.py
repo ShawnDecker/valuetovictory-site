@@ -1,7 +1,9 @@
-"""Build the weekly local news recap pages for valuetovictory.com/local/.
+"""Build the weekly news recap pages for valuetovictory.com.
 
-Source of truth: frontend-app/scripts/local-news/posts.json (areas + posts).
-Writes static pages into frontend-app/public/local/ and refreshes the
+Two groups, both from frontend-app/scripts/local-news/posts.json (areas + posts):
+  - Virginia areas (area has no "group" or group "va") -> /local/
+  - Big US cities (area "group": "city") -> /city-news/, real estate coaching only
+Writes static pages into frontend-app/public/local/ and public/city-news/ and refreshes the
 <!-- local:start --> ... <!-- local:end --> block in public/sitemap.xml.
 
 Run from anywhere:  python frontend-app/scripts/local-news/build_local.py
@@ -16,16 +18,18 @@ import shutil
 HERE = pathlib.Path(__file__).resolve().parent
 APP = HERE.parent.parent  # frontend-app
 PUBLIC = APP / "public"
-OUT = PUBLIC / "local"
 SITE = "https://valuetovictory.com"
 ASSESS = "https://assessment.valuetovictory.com"
 
 e = lambda s: html.escape(str(s), quote=True)
 
 
-def utm(url, area, content):
+def utm(url, area, content, campaign="local-news"):
     sep = "&" if "?" in url else "?"
-    return f"{url}{sep}utm_source=valuetovictory&utm_medium=web&utm_campaign=local-news&utm_content={area}_{content}"
+    return f"{url}{sep}utm_source=valuetovictory&utm_medium=web&utm_campaign={campaign}&utm_content={area}_{content}"
+
+
+CALENDLY = "https://calendly.com/valuetovictory/15min"
 
 
 def nice(d):
@@ -62,6 +66,10 @@ h3{font:700 17px/1.35 'Montserrat',sans-serif;margin:0 0 4px}
 .list a span{color:var(--muted);font-size:14px;display:block}
 .cta{background:var(--navy);color:#fff;border-radius:16px;padding:24px;margin:36px 0 10px;text-align:center}
 .cta h2{color:#fff;margin:0 0 6px}.cta p{color:#c9d1de;margin:0 0 14px}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0 4px;text-align:left}
+.offers a{display:block;background:var(--navy-2);border:1px solid rgba(248,226,173,.25);border-radius:12px;padding:12px 14px;color:#fff;text-decoration:none}
+.offers a strong{display:block;color:var(--gold-soft);font:700 15px/1.3 'Montserrat',sans-serif}
+.offers a span{display:block;color:#c9d1de;font-size:14px;line-height:1.4;margin-top:3px}
 .btn{display:inline-block;background:var(--gold);color:var(--navy);font:700 15px/1 'Montserrat',sans-serif;padding:14px 20px;border-radius:10px;text-decoration:none;margin:6px 6px 0}
 .btn.ghost{background:transparent;color:#fff;border:2px solid var(--gold-soft)}
 .pager{display:flex;justify-content:space-between;gap:12px;margin:24px 0;font-size:15px}
@@ -70,7 +78,8 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:26px 20px 40p
 """
 
 
-def page(title, desc, canon, body_hero, body_main, ld):
+def page(title, desc, canon, body_hero, body_main, ld, g=None):
+    g = g or GROUPS["va"]
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -81,8 +90,7 @@ def page(title, desc, canon, body_hero, body_main, ld):
 <link rel="canonical" href="{e(canon)}" />
 <meta name="description" content="{e(desc)}" />
 <meta name="robots" content="index, follow" />
-<meta name="geo.region" content="US-VA" />
-<link rel="icon" href="/favicon.ico" sizes="48x48" />
+{g["geo"]}<link rel="icon" href="/favicon.ico" sizes="48x48" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <meta property="og:type" content="article" />
@@ -107,38 +115,93 @@ def page(title, desc, canon, body_hero, body_main, ld):
 <main>
 {body_main}
 </main>
-<footer>Value to Victory · Vinton, Virginia · <a href="/">valuetovictory.com</a> · <a href="/local/">Local news recaps</a> · <a href="/roanoke/">Roanoke Valley</a></footer>
+<footer>{g["footer"]}</footer>
 </body>
 </html>
 """
 
 
-def cta(area):
+OFFERS = [
+    ("/coaching", "coaching", "Life coaching", "One on one with Shawn E. Decker, by video. Bring the decision you are stuck on."),
+    ("/business#ai-skills", "ai", "AI for your business", "Practical AI tools and skills set up for the way you work."),
+    ("/business#video-design", "reels", "Social media reels", "Short vertical video for Instagram, Facebook, TikTok and YouTube Shorts."),
+    ("/books", "books", "Books by Shawn E. Decker", "Running From Miracles and more, on time, value and the choices that shape a life."),
+]
+RE_OFFER = ("/coaching#coaching-prices", "real-estate", "Real estate coaching", "Buying, selling or investing? Talk the deal through one on one.")
+
+
+def offers(area, campaign, extra=()):
+    return '<div class="offers">' + "".join(
+        f'<a href="{e(utm(href, area, key, campaign))}"><strong>{e(label)}</strong><span>{e(text)}</span></a>'
+        for href, key, label, text in list(extra) + OFFERS
+    ) + "</div>"
+
+
+def cta_city(area):
     return f"""<section class="cta">
-<h2>Run a business around here?</h2>
-<p>Shawn E. Decker helps local owners with coaching, AI tools and websites that bring in work. Start free.</p>
-<a class="btn" href="{e(utm(ASSESS + '/', area, 'assessment'))}">Take the free assessment</a>
-<a class="btn ghost" href="{e(utm(ASSESS + '/daily', area, 'newsletter'))}">Get the free Daily Newsletter</a>
-<p class="note" style="margin-top:14px"><a style="color:#f8e2ad" href="/coaching">Coaching</a> · <a style="color:#f8e2ad" href="/business">AI, video and websites for business</a></p>
+<h2>Start free</h2>
+<p>Get the free Daily Newsletter, then take the free assessment to see where your time and energy go. Value to Victory works with people anywhere by video.</p>
+<a class="btn" href="{e(utm(ASSESS + '/daily', area, 'newsletter', 'city-news'))}">Get the free Daily Newsletter</a>
+<a class="btn ghost" href="{e(utm(ASSESS + '/', area, 'assessment', 'city-news'))}">Take the free assessment</a>
+{offers(area, 'city-news', [RE_OFFER])}
+<p class="note" style="margin-top:12px"><a style="color:#f8e2ad" href="{e(utm(CALENDLY, area, 'free-call', 'city-news'))}" rel="noopener" target="_blank">Or book a free 15-minute call</a></p>
 </section>"""
 
 
-def main():
-    data = json.loads((HERE / "posts.json").read_text(encoding="utf-8"))
-    areas = data["areas"]
-    posts = sorted(data["posts"], key=lambda p: p["week_start"])
-    if OUT.exists():
-        shutil.rmtree(OUT)
-    OUT.mkdir(parents=True)
-    urls = []
+def cta(area):
+    return f"""<section class="cta">
+<h2>Start free</h2>
+<p>Get the free Daily Newsletter, then take the free assessment. Shawn E. Decker works with local people on life coaching, AI, social media reels and books.</p>
+<a class="btn" href="{e(utm(ASSESS + '/daily', area, 'newsletter'))}">Get the free Daily Newsletter</a>
+<a class="btn ghost" href="{e(utm(ASSESS + '/', area, 'assessment'))}">Take the free assessment</a>
+{offers(area, 'local-news')}
+</section>"""
 
+
+GROUPS = {
+    "va": {
+        "base": "local", "crumb": "Local news", "kicker": "Weekly local recap", "take": "What it means for local business",
+        "cta": cta, "geo": '<meta name="geo.region" content="US-VA" />\n',
+        "footer": 'Value to Victory · Vinton, Virginia · <a href="/">valuetovictory.com</a> · <a href="/local/">Local news recaps</a> · <a href="/roanoke/">Roanoke Valley</a> · <a href="/city-news/">Big-city recaps</a>',
+        "archive_intro": "Each recap links to the original stories, plus a short note on what it means for people running a business here.",
+        "hub_title": "Weekly local news recaps for the Roanoke Valley | Value to Victory",
+        "hub_desc": "Weekly recaps of local news for Roanoke, Franklin County, Smith Mountain Lake, Bedford, Botetourt, Lynchburg, Forest and the New River Valley, Virginia, with links to every original story.",
+        "hub_hero": """<p class="kicker">Roanoke Valley and beyond</p><h1>Local news, recapped every week</h1><p class="sub">The week's stories from around Roanoke, Franklin County, Bedford, Botetourt, Lynchburg and the New River Valley, in one place.</p>""",
+        "hub_intro": "<p>Value to Victory is a Vinton, Virginia company. Every week we read what local outlets reported in the areas we serve and put the best of it in one short recap, with a link to every original story. Pick your area:</p>",
+        "hub_who": """<h2>Who we are</h2>
+<p>Shawn E. Decker runs Value to Victory from Vinton: one-on-one <a href="/coaching">life coaching</a>, <a href="/business#ai-skills">AI tools</a> and <a href="/business#video-design">social media reels</a> for small businesses, and <a href="/books">books</a> on time, value and the choices that shape a life. See <a href="/roanoke/">what we do for the Roanoke Valley</a>, or read our <a href="/city-news/">weekly recaps for the ten largest US cities</a>.</p>""",
+        "hub_name": "Local news recaps",
+    },
+    "city": {
+        "base": "city-news", "crumb": "City recaps", "kicker": "Weekly city recap", "take": "What it means for you",
+        "cta": cta_city, "geo": "",
+        "footer": 'Value to Victory · <a href="/">valuetovictory.com</a> · <a href="/city-news/">Big-city weekly recaps</a> · <a href="/coaching">Life coaching</a> · <a href="/books">Books</a>',
+        "archive_intro": "Each recap links to the original stories: AI and tech, small business and social media, books and authors, personal growth, and real estate.",
+        "hub_title": "Weekly news recaps for the 10 largest US cities | Value to Victory",
+        "hub_desc": "Weekly recaps for New York, Los Angeles, Chicago, Houston, Phoenix, Philadelphia, San Antonio, San Diego, Dallas and Jacksonville: AI, small business, social media, books, personal growth and real estate.",
+        "hub_hero": """<p class="kicker">America's ten largest cities</p><h1>The week in AI, business, books and growth</h1><p class="sub">One short recap per city, every week, with a link to every original story.</p>""",
+        "hub_intro": "<p>Every week we read what outlets reported in the ten largest US cities about AI and tech, small business and social media, books and authors, personal growth, and real estate, and put the best of it in one short recap. Pick your city:</p>",
+        "hub_who": """<h2>Who we are</h2>
+<p>Value to Victory is Shawn E. Decker's company. He works with people anywhere by video: one-on-one <a href="/coaching">life coaching</a>, <a href="/business#ai-skills">AI for your business</a>, <a href="/business#video-design">social media reels</a>, <a href="/coaching#coaching-prices">real estate coaching</a>, and his <a href="/books">books</a>.</p>""",
+        "hub_name": "Big-city weekly recaps",
+    },
+}
+
+
+def build_group(gk, g, areas, posts, urls):
+    base = g["base"]
+    out = PUBLIC / base
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    cta_fn = g["cta"]
     by_area = {a: [p for p in posts if p["area"] == a] for a in areas}
-
+    group_urls = []
     for slug, a in areas.items():
         plist = by_area[slug]
         for i, p in enumerate(plist):
             ws, we = p["week_start"], p["week_end"]
-            canon = f"{SITE}/local/{slug}/{ws}/"
+            canon = f"{SITE}/{base}/{slug}/{ws}/"
             title = f"{a['name']} news recap: week of {nice(ws)} | Value to Victory"
             desc = p["intro"][:155].rsplit(" ", 1)[0] + "…" if len(p["intro"]) > 158 else p["intro"]
             stories = "\n".join(
@@ -149,19 +212,19 @@ def main():
             prev = plist[i - 1] if i > 0 else None
             nxt = plist[i + 1] if i + 1 < len(plist) else None
             pager = '<div class="pager">' + (
-                f'<a href="/local/{slug}/{prev["week_start"]}/">← Week of {nice(prev["week_start"])}</a>' if prev else "<span></span>"
-            ) + (f'<a href="/local/{slug}/{nxt["week_start"]}/">Week of {nice(nxt["week_start"])} →</a>' if nxt else "<span></span>") + "</div>"
-            hero = f"""<p class="kicker">Weekly local recap</p>
+                f'<a href="/{base}/{slug}/{prev["week_start"]}/">← Week of {nice(prev["week_start"])}</a>' if prev else "<span></span>"
+            ) + (f'<a href="/{base}/{slug}/{nxt["week_start"]}/">Week of {nice(nxt["week_start"])} →</a>' if nxt else "<span></span>") + "</div>"
+            hero = f"""<p class="kicker">{g['kicker']}</p>
 <h1>{e(a['name'])}: week of {nice(ws)}</h1>
 <p class="sub">{nice(ws)} to {nice(we)}</p>"""
-            mainb = f"""<nav class="crumbs"><a href="/local/">Local news</a> › <a href="/local/{slug}/">{e(a['name'])}</a> › Week of {nice(ws)}</nav>
+            mainb = f"""<nav class="crumbs"><a href="/{base}/">{g['crumb']}</a> › <a href="/{base}/{slug}/">{e(a['name'])}</a> › Week of {nice(ws)}</nav>
 <p>{e(p['intro'])}</p>
 <h2>The stories</h2>
 {stories}
-<div class="take"><h3>What it means for local business</h3><p style="margin:6px 0 0">{e(p['takeaway'])}</p></div>
+<div class="take"><h3>{g['take']}</h3><p style="margin:6px 0 0">{e(p['takeaway'])}</p></div>
 <p class="note">Each story links to the outlet that reported it. Headlines are theirs; the summaries and notes here are ours.</p>
 {pager}
-{cta(slug)}"""
+{cta_fn(slug)}"""
             ld = {
                 "@context": "https://schema.org",
                 "@graph": [
@@ -179,59 +242,68 @@ def main():
                     {
                         "@type": "BreadcrumbList",
                         "itemListElement": [
-                            {"@type": "ListItem", "position": 1, "name": "Local news", "item": SITE + "/local/"},
-                            {"@type": "ListItem", "position": 2, "name": a["name"], "item": f"{SITE}/local/{slug}/"},
+                            {"@type": "ListItem", "position": 1, "name": g["crumb"], "item": f"{SITE}/{base}/"},
+                            {"@type": "ListItem", "position": 2, "name": a["name"], "item": f"{SITE}/{base}/{slug}/"},
                             {"@type": "ListItem", "position": 3, "name": f"Week of {nice(ws)}", "item": canon},
                         ],
                     },
                 ],
             }
-            d = OUT / slug / ws
+            d = out / slug / ws
             d.mkdir(parents=True)
-            (d / "index.html").write_text(page(title, desc, canon, hero, mainb, ld), encoding="utf-8")
-            urls.append((canon, p.get("published", we), "yearly", "0.5"))
+            (d / "index.html").write_text(page(title, desc, canon, hero, mainb, ld, g), encoding="utf-8")
+            group_urls.append((canon, p.get("published", we), "yearly", "0.5"))
 
-        # area archive
-        canon = f"{SITE}/local/{slug}/"
+        canon = f"{SITE}/{base}/{slug}/"
         items = "\n".join(
-            f'<a href="/local/{slug}/{p["week_start"]}/"><strong>Week of {nice(p["week_start"])}</strong><span>{e(p["stories"][0]["headline"])}{" and more" if len(p["stories"]) > 1 else ""}</span></a>'
+            f'<a href="/{base}/{slug}/{p["week_start"]}/"><strong>Week of {nice(p["week_start"])}</strong><span>{e(p["stories"][0]["headline"])}{" and more" if len(p["stories"]) > 1 else ""}</span></a>'
             for p in reversed(plist)
         )
-        hero = f"""<p class="kicker">Weekly local recap</p><h1>{e(a['name'])} news, week by week</h1><p class="sub">{e(a['blurb'])}</p>"""
-        mainb = f"""<nav class="crumbs"><a href="/local/">Local news</a> › {e(a['name'])}</nav>
-<p>Every week we round up what local outlets reported about {e(a['name'])}: {e(', '.join(a['places']))}. Each recap links to the original stories, plus a short note on what it means for people running a business here.</p>
+        hero = f"""<p class="kicker">{g['kicker']}</p><h1>{e(a['name'])} news, week by week</h1><p class="sub">{e(a['blurb'])}</p>"""
+        mainb = f"""<nav class="crumbs"><a href="/{base}/">{g['crumb']}</a> › {e(a['name'])}</nav>
+<p>Every week we round up what outlets reported about {e(a['name'])}: {e(', '.join(a['places']))}. {g['archive_intro']}</p>
 <div class="list">{items}</div>
-{cta(slug)}"""
+{cta_fn(slug)}"""
         ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{a['name']} weekly news recap", "url": canon,
               "about": [{"@type": "Place", "name": n} for n in a["places"]],
               "publisher": {"@type": "Organization", "name": "Value to Victory", "url": SITE + "/"}}
-        (OUT / slug).mkdir(exist_ok=True)
-        (OUT / slug / "index.html").write_text(
-            page(f"{a['name']} weekly news recap | Value to Victory", f"Weekly roundup of local news for {a['name']} ({', '.join(a['places'][:4])}), with links to every original story.", canon, hero, mainb, ld),
+        (out / slug).mkdir(exist_ok=True)
+        (out / slug / "index.html").write_text(
+            page(f"{a['name']} weekly news recap | Value to Victory", f"Weekly roundup of news for {a['name']} ({', '.join(a['places'][:4])}), with links to every original story.", canon, hero, mainb, ld, g),
             encoding="utf-8")
         latest = plist[-1]["published"] if plist and plist[-1].get("published") else (plist[-1]["week_end"] if plist else "")
-        urls.append((canon, latest, "weekly", "0.6"))
+        group_urls.append((canon, latest, "weekly", "0.6"))
 
-    # hub
     cards = "\n".join(
-        f'<a class="card" href="/local/{slug}/"><h3>{e(a["name"])}</h3><p>{e(a["blurb"])}</p><p><strong>Latest:</strong> week of {nice(by_area[slug][-1]["week_start"])}</p></a>'
+        f'<a class="card" href="/{base}/{slug}/"><h3>{e(a["name"])}</h3><p>{e(a["blurb"])}</p><p><strong>Latest:</strong> week of {nice(by_area[slug][-1]["week_start"])}</p></a>'
         for slug, a in areas.items() if by_area[slug]
     )
-    hero = """<p class="kicker">Roanoke Valley and beyond</p><h1>Local news, recapped every week</h1><p class="sub">The week's stories from around Roanoke, Franklin County, Bedford, Botetourt, Salem and Vinton, in one place.</p>"""
-    mainb = f"""<p>Value to Victory is a Vinton, Virginia company. Every week we read what local outlets reported in the areas we serve and put the best of it in one short recap, with a link to every original story. Pick your area:</p>
+    mainb = f"""{g['hub_intro']}
 <div class="grid">{cards}</div>
-<h2>Who we are</h2>
-<p>Shawn E. Decker runs Value to Victory from Vinton: one-on-one <a href="/coaching">coaching</a>, plus <a href="/business">AI tools, video and websites</a> for small businesses across the Roanoke Valley, Franklin County and Smith Mountain Lake. See <a href="/roanoke/">what we do for the Roanoke Valley</a>.</p>
-{cta('hub')}"""
-    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Local news recaps", "url": SITE + "/local/",
+{g['hub_who']}
+{cta_fn('hub')}"""
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": g["hub_name"], "url": f"{SITE}/{base}/",
           "publisher": {"@type": "Organization", "name": "Value to Victory", "url": SITE + "/"}}
-    (OUT / "index.html").write_text(page("Weekly local news recaps for the Roanoke Valley | Value to Victory",
-        "Weekly recaps of local news for Roanoke, Franklin County, Smith Mountain Lake, Bedford, Botetourt, Salem and Vinton, Virginia, with links to every original story.",
-        SITE + "/local/", hero, mainb, ld), encoding="utf-8")
+    (out / "index.html").write_text(page(g["hub_title"], g["hub_desc"], f"{SITE}/{base}/", g["hub_hero"], mainb, ld, g), encoding="utf-8")
     newest = max((p.get("published", p["week_end"]) for p in posts), default="")
-    urls.insert(0, (SITE + "/local/", newest, "weekly", "0.7"))
+    urls.append((f"{SITE}/{base}/", newest, "weekly", "0.7"))
+    urls.extend(group_urls)
 
-    # sitemap block
+
+def main():
+    data = json.loads((HERE / "posts.json").read_text(encoding="utf-8"))
+    all_areas = data["areas"]
+    posts = sorted(data["posts"], key=lambda p: p["week_start"])
+    urls = []
+    n_groups = 0
+    for gk, g in GROUPS.items():
+        areas = {k: v for k, v in all_areas.items() if v.get("group", "va") == gk}
+        gposts = [p for p in posts if p["area"] in areas]
+        if not gposts:
+            continue
+        build_group(gk, g, areas, gposts, urls)
+        n_groups += 1
+
     sm = PUBLIC / "sitemap.xml"
     s = sm.read_text(encoding="utf-8")
     s = re.sub(r"\s*<!-- local:start -->.*?<!-- local:end -->", "", s, flags=re.S)
@@ -240,7 +312,7 @@ def main():
     ) + "\n  <!-- local:end -->"
     s = s.replace("\n</urlset>", block + "\n</urlset>")
     sm.write_text(s, encoding="utf-8")
-    print(f"built {len(posts)} posts, {len(areas)} areas, {len(urls)} sitemap urls")
+    print(f"built {len(posts)} posts, {len(all_areas)} areas, {n_groups} groups, {len(urls)} sitemap urls")
 
 
 if __name__ == "__main__":
