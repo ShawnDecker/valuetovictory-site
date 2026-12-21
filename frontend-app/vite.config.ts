@@ -24,6 +24,7 @@ export default defineConfig({
         coaching: path.resolve(__dirname, 'coaching/index.html'),
         business: path.resolve(__dirname, 'business/index.html'),
         memberships: path.resolve(__dirname, 'memberships/index.html'),
+        shop: path.resolve(__dirname, 'shop/index.html'),
       },
     },
   },

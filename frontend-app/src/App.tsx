@@ -11,6 +11,7 @@ import VideoDesign from './sections/VideoDesign';
 import WebsiteDesign from './sections/WebsiteDesign';
 import Transformation from './sections/Transformation';
 import Subscriptions from './sections/Subscriptions';
+import Shop from './sections/Shop';
 import Resources from './sections/Resources';
 import Products from './sections/Products';
 import StartBlock from './sections/StartBlock';
@@ -71,6 +72,8 @@ const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
       <Resources />
     </>
   ),
+  // One page to pick several things and pay once (Shawn 12-21: "a sale page funnel that allows for multiple items").
+  shop: () => <Shop />,
 };
 
 function App({ page }: { page: PageKey }) {

@@ -86,8 +86,8 @@ export const useCart = () =>
 export const openCart = () => update({ open: true });
 export const closeCart = () => update({ open: false, notice: '' });
 
-// Add and open the sheet. One membership per order: a new plan replaces the old one, and says so.
-export const addToCart = (slug: string) => {
+// Add, and open the sheet unless { open: false } (the /shop page keeps its own summary). One membership per order: a new plan replaces the old one, and says so.
+export const addToCart = (slug: string, opts: { open?: boolean } = {}) => {
   const product = CATALOG[slug];
   if (!product) return;
   let lines = [...state.lines];
@@ -104,7 +104,7 @@ export const addToCart = (slug: string) => {
   } else {
     lines.push({ slug, quantity: 1 });
   }
-  update({ lines, open: true, notice });
+  update({ lines, open: opts.open ?? true, notice });
 };
 
 export const removeFromCart = (slug: string) => update({ lines: state.lines.filter((l) => l.slug !== slug), notice: '' });

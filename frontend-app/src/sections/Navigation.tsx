@@ -39,6 +39,7 @@ const Navigation = ({ current = 'home' }: { current?: PageKey }) => {
     { label: 'Coaching', url: PAGES.coaching, page: 'coaching' },
     { label: 'Business', url: PAGES.business, page: 'business' },
     { label: 'Membership', url: PAGES.memberships, page: 'memberships' },
+    { label: 'Shop', url: PAGES.shop, page: 'shop' },
     { label: 'Newsletter', url: `${VTV.newsletter}?utm_source=valuetovictory&utm_medium=web&utm_campaign=site-menu&utm_content=nav_newsletter` }
   ];
 

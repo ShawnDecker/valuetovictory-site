@@ -8,6 +8,7 @@ export const PAGES = {
   coaching: '/coaching',
   business: '/business',
   memberships: '/memberships',
+  shop: '/shop',
 } as const;
 
 export type PageKey = keyof typeof PAGES;
@@ -29,6 +30,7 @@ const SECTION_PAGE: Record<string, string> = {
   products: PAGES.memberships,
   resources: PAGES.memberships,
   subscriptions: PAGES.memberships,
+  shop: PAGES.shop,
 };
 
 // Old one-page links still out there (emails, posts, bookmarks): valuetovictory.com/#services etc.
