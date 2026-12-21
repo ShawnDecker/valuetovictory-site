@@ -10,6 +10,7 @@ import { PAGES } from '@/lib/site-pages';
 // The checkout sheet: every item the visitor clicked, numbered 1, 2, 3, with one Checkout button.
 const CartSheet = () => {
   const { lines, open, notice } = useCart();
+  const page = typeof document !== 'undefined' ? document.body.dataset.page : undefined;
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const total = cartTotal(lines);
@@ -43,6 +44,7 @@ const CartSheet = () => {
             <div className="text-center py-10">
               <p className="text-[var(--text-body)] mb-6">Your cart is empty.</p>
               <div className="flex flex-col gap-2 max-w-xs mx-auto">
+                <a href={PAGES.shop} onClick={closeCart} className="btn-primary">See everything in one place</a>
                 <a href={PAGES.books} onClick={closeCart} className="btn-secondary">Browse the books</a>
                 <a href={PAGES.coaching} onClick={closeCart} className="btn-secondary">See coaching rates</a>
                 <a href={PAGES.memberships} onClick={closeCart} className="btn-secondary">Compare memberships</a>
@@ -104,7 +106,9 @@ const CartSheet = () => {
             <button type="button" onClick={go} disabled={busy} className="btn-primary w-full inline-flex items-center justify-center gap-2 disabled:opacity-60">
               {busy ? 'Opening secure checkout…' : <>Checkout <ArrowRight className="w-5 h-5" /></>}
             </button>
-            <button type="button" onClick={closeCart} className="w-full text-sm font-semibold text-black hover:text-[var(--gold-text)]">Keep shopping</button>
+            {page === 'shop'
+              ? <button type="button" onClick={closeCart} className="w-full text-sm font-semibold text-black hover:text-[var(--gold-text)]">Keep picking</button>
+              : <a href={PAGES.shop} onClick={closeCart} className="block w-full text-center text-sm font-semibold text-black hover:text-[var(--gold-text)]">Add more: see everything in one place</a>}
             <p className="flex items-center justify-center gap-1 text-xs text-[var(--text-body)]"><Lock className="w-3.5 h-3.5" /> Secure checkout by Stripe</p>
           </div>
         )}
