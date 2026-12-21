@@ -34,7 +34,7 @@ const AssessmentThumb = () => (
     </div>
     {/* Gauge moved up, T P I N K as score bars (Shawn 12-19). */}
     <div className="bg-[radial-gradient(ellipse_at_50%_20%,#1d2b4a,#0b1220_80%)] flex flex-col items-center justify-start pt-2.5 sm:pt-3 pb-2.5 gap-1.5 sm:gap-2 border-l-2 border-[#c9952e]">
-      <img src="/brand/assessment-gauge.svg" alt="" width={64} height={64} className="w-9 h-9 sm:w-12 sm:h-12 drop-shadow-xl" />
+      <img src="/brand/assessment-gauge.svg" alt="Value Engine assessment gauge" width={64} height={64} className="w-9 h-9 sm:w-12 sm:h-12 drop-shadow-xl" />
       {/* Score rows like the earlier card (Shawn 12-19: "like you had earlier"). */}
       <div className="flex-1 w-full flex flex-col justify-center gap-1 px-2 sm:px-3">
         {PILLAR_ROWS.map(([l, name, v], k) => (
@@ -54,7 +54,7 @@ const AssessmentThumb = () => (
 const NewsletterThumb = () => (
   // Mini version of the /daily header (Shawn 12-19: "make this section more like the newsletter").
   <div className="relative aspect-[16/9] rounded-2xl overflow-hidden bg-[radial-gradient(ellipse_at_50%_0%,#1d2b4a,#0b1220_75%)] border border-[var(--gold)]/40 flex flex-col items-center justify-center text-center px-4" aria-hidden="true">
-    <img src="/brand/vtv-crest-gold.png" alt="" width={64} height={64} className="w-11 h-11 sm:w-14 sm:h-14 object-contain drop-shadow-xl mb-1.5" />
+    <img src="/brand/vtv-crest-gold.png" alt="Value to Victory crest" width={64} height={64} className="w-11 h-11 sm:w-14 sm:h-14 object-contain drop-shadow-xl mb-1.5" />
     <div className="text-[9px] sm:text-[10px] font-semibold tracking-[0.3em] text-[#d9a640]">VALUE TO VICTORY</div>
     <div className="font-serif text-2xl sm:text-3xl text-white leading-tight mt-0.5">The Newsletter</div>
     <div className="flex items-center gap-2 my-1.5 w-2/3">
@@ -221,7 +221,7 @@ const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => 
                     <span className="font-semibold py-1.5">Signing you up…</span>
                   ) : (
                     <>
-                      <img src="/brand/newsletter-letter-navy.png" alt="" width={36} height={36} className="w-9 h-9" />
+                      <img src="/brand/newsletter-letter-navy.png" alt="Newsletter envelope" width={36} height={36} className="w-9 h-9" />
                       <span className="flex flex-col items-start leading-tight">
                         <small className="text-[10px] tracking-[0.18em] uppercase opacity-80">Free</small>
                         <b className="font-serif font-normal text-lg">Get the Newsletter</b>
@@ -262,7 +262,7 @@ export const StartBanners = ({ page = 'page' }: { page?: string }) => {
         <div id="newsletter" className="relative overflow-hidden rounded-2xl bg-[radial-gradient(ellipse_at_15%_0%,#22335a,#0b1220_70%)] border border-[var(--gold)]/50 shadow-[0_18px_40px_-24px_rgba(11,18,32,.9)] px-4 py-5 sm:px-6 lg:px-8 lg:py-5 flex flex-col lg:flex-row lg:items-center gap-4 lg:gap-6">
           <div className="absolute -right-16 -top-16 w-56 h-56 rounded-full bg-[var(--gold)] opacity-[0.07] blur-3xl pointer-events-none" aria-hidden="true" />
           <div className="relative flex items-center gap-4 min-w-0 lg:flex-1">
-            <img src="/brand/vtv-crest-gold.png" alt="" width={64} height={64} className="w-12 h-12 sm:w-16 sm:h-16 object-contain drop-shadow-xl flex-shrink-0" />
+            <img src="/brand/vtv-crest-gold.png" alt="Value to Victory crest" width={64} height={64} className="w-12 h-12 sm:w-16 sm:h-16 object-contain drop-shadow-xl flex-shrink-0" />
             <div className="min-w-0">
               <div className="text-[10px] sm:text-[11px] font-semibold tracking-[0.25em] uppercase text-[#d9a640]">Free · every day</div>
               <div className="font-serif text-2xl sm:text-3xl text-white leading-tight">The Newsletter</div>
@@ -282,7 +282,7 @@ export const StartBanners = ({ page = 'page' }: { page?: string }) => {
               <button type="submit" disabled={status === 'sending'} className="col-span-2 inline-flex items-center justify-center gap-3 px-5 py-2 rounded-xl border border-[#b8862f] bg-gradient-to-b from-[#f2cf72] to-[#c9952e] text-[#14161a] shadow-[0_8px_24px_-10px_rgba(201,149,46,.8)] whitespace-nowrap hover:brightness-105 transition disabled:opacity-60">
                 {status === 'sending' ? <span className="font-semibold py-1.5">Signing you up…</span> : (
                   <>
-                    <img src="/brand/newsletter-letter-navy.png" alt="" width={32} height={32} className="w-8 h-8" />
+                    <img src="/brand/newsletter-letter-navy.png" alt="Newsletter envelope" width={32} height={32} className="w-8 h-8" />
                     <span className="flex flex-col items-start leading-tight">
                       <small className="text-[9px] tracking-[0.18em] uppercase opacity-80">Free</small>
                       <b className="font-serif font-normal text-base">Get the Newsletter</b>
@@ -300,7 +300,7 @@ export const StartBanners = ({ page = 'page' }: { page?: string }) => {
         <div className="relative overflow-hidden rounded-2xl bg-[#faf7f1] border border-[var(--gold)]/50 shadow-[0_18px_40px_-28px_rgba(20,33,61,.6)] flex flex-row items-stretch">
           <div className="hidden sm:flex flex-row items-center gap-3 bg-[radial-gradient(ellipse_at_30%_20%,#1d2b4a,#0b1220_80%)] border-r-2 border-[#c9952e] px-4 py-3" aria-hidden="true">
             {/* Small copy of the assessment card's panel (Shawn 12-21): gauge plus the T P I N K score rows. */}
-            <img src="/brand/assessment-gauge.svg" alt="" width={44} height={44} className="w-11 h-11 drop-shadow-xl flex-shrink-0" />
+            <img src="/brand/assessment-gauge.svg" alt="Value Engine assessment gauge" width={44} height={44} className="w-11 h-11 drop-shadow-xl flex-shrink-0" />
             <div className="w-36 flex flex-col gap-[3px]">
               {PILLAR_ROWS.map(([l, name, v], k) => (
                 <div key={l} className={`rounded px-1.5 py-[2px] flex items-center gap-1.5 ${k === 0 ? 'bg-white' : 'bg-white/10'}`}>
