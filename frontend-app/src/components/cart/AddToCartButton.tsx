@@ -1,11 +1,12 @@
-import type { ReactNode } from 'react';
+import { useEffect, type ReactNode } from 'react';
 import { ShoppingCart, Check } from 'lucide-react';
-import { CATALOG, addToCart, useCart } from '@/lib/cart';
+import { CATALOG, addToCart, noteViewed, useCart } from '@/lib/cart';
 
 // "Add to cart" for any product in the cart catalog. Shows "In cart" once added (coaching can be
 // added again for another session).
 const AddToCartButton = ({ slug, className = '', children }: { slug: string; className?: string; children?: ReactNode }) => {
   const { lines } = useCart();
+  useEffect(() => { noteViewed(slug); }, [slug]);
   const product = CATALOG[slug];
   if (!product) return null;
   const inCart = lines.some((l) => l.slug === slug);

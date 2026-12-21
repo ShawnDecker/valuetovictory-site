@@ -98,13 +98,47 @@ export const addToCart = (slug: string, opts: { open?: boolean } = {}) => {
     lines = lines.filter((l) => CATALOG[l.slug]?.kind !== 'membership' || l.slug === slug);
   }
   const existing = lines.find((l) => l.slug === slug);
+  let added = true;
   if (existing) {
     if (product.kind === 'session') lines = lines.map((l) => (l.slug === slug ? { ...l, quantity: clampQty(l.quantity + 1) } : l));
-    else notice = notice || `${product.name} is already in your cart.`;
+    else { notice = notice || `${product.name} is already in your cart.`; added = false; }
   } else {
     lines.push({ slug, quantity: 1 });
   }
+  if (added) {
+    const item = gaItem(slug);
+    try { if (item) tracker()?.addToCart?.([item]); } catch { /* tracking never breaks the cart */ }
+  }
   update({ lines, open: opts.open ?? true, notice });
+};
+
+// ---------- analytics (GA4 ecommerce + Meta, via /js/vtv-tracking.js; queued until cookie consent) ----------
+type GaItem = { item_id: string; item_name: string; price: number; quantity: number; item_category: string };
+type VtvTrack = {
+  viewItemList?: (list: string, items: GaItem[]) => void;
+  addToCart?: (items: GaItem[]) => void;
+  beginCheckout?: (items: GaItem[]) => void;
+};
+const tracker = (): VtvTrack | undefined => (typeof window === 'undefined' ? undefined : (window as unknown as { vtvTrack?: VtvTrack }).vtvTrack);
+const CATEGORY: Record<CartKind, string> = { membership: 'membership', digital: 'book', session: 'coaching' };
+const gaItem = (slug: string, quantity = 1): GaItem | null => {
+  const p = CATALOG[slug];
+  return p ? { item_id: slug, item_name: p.detail ? `${p.name} (${p.detail})` : p.name, price: p.price, quantity, item_category: CATEGORY[p.kind] } : null;
+};
+const gaItems = (lines: CartLine[]) => lines.map((l) => gaItem(l.slug, l.quantity)).filter((x): x is GaItem => !!x);
+
+// Products shown on a page: every AddToCartButton notes its slug, and one view_item_list goes out per page.
+let viewed: string[] = [];
+let viewTimer: ReturnType<typeof setTimeout> | undefined;
+export const noteViewed = (slug: string) => {
+  if (typeof window === 'undefined' || !CATALOG[slug] || viewed.includes(slug)) return;
+  viewed.push(slug);
+  clearTimeout(viewTimer);
+  viewTimer = setTimeout(() => {
+    const items = viewed.map((s) => gaItem(s)).filter((x): x is GaItem => !!x);
+    viewed = [];
+    try { tracker()?.viewItemList?.(window.location.pathname, items); } catch { /* tracking never breaks the page */ }
+  }, 800);
 };
 
 export const removeFromCart = (slug: string) => update({ lines: state.lines.filter((l) => l.slug !== slug), notice: '' });
@@ -125,6 +159,7 @@ export const cartCheckoutUrl = (lines: CartLine[], returnUrl: string) =>
 
 export async function checkout(lines: CartLine[]): Promise<string | null> {
   if (!lines.length) return 'Your cart is empty.';
+  try { tracker()?.beginCheckout?.(gaItems(lines)); } catch { /* tracking never blocks checkout */ }
   window.location.href = cartCheckoutUrl(lines, window.location.href);
   return null;
 }
