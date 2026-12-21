@@ -11,6 +11,18 @@ import {
 // summary keeps a numbered list and the total, and one button pays for everything. It is the same
 // cart as the Add to cart buttons on /books, /coaching and /memberships.
 
+
+// Sold on their own pages: the Command Center dashboard (commandcenter.valuetovictory.com, $97, own
+// license + download) and the White-Label AI Starter Kit (assessment site, $197, portal delivery).
+const DIGITAL_TOOLS = [
+  { name: 'Command Center VTV', detail: 'Two-screen dashboard for Windows', price: 97, icon: '▦',
+    blurb: 'Turns your two monitors into a command center: tasks, calendar, inbox, notes, weather and your links. No installer, no account, no subscription.',
+    href: 'https://commandcenter.valuetovictory.com/?utm_source=valuetovictory&utm_medium=web&utm_campaign=shop' },
+  { name: 'White-Label AI Starter Kit', detail: 'Sell AI services under your own name', price: 197, icon: '✦',
+    blurb: '11 step-by-step files, setup prompts for every step and a setup skill to build websites, logos and short videos with AI and sell them under your own name.',
+    href: 'https://assessment.valuetovictory.com/white-label?utm_source=valuetovictory&utm_medium=web&utm_campaign=shop' },
+];
+
 const BOOKS = [
   { slug: 'rfm-audiobook', img: '/rfm-cover.jpg', blurb: 'Running From Miracles: even when a person doesn’t see God in his or her life, He is there.' },
   { slug: 'loav-presale', img: '/loav/cover.jpg', blurb: 'The book behind the P.I.N.K. framework: how to measure what truly matters. Delivered by email.' },
@@ -172,6 +184,30 @@ const Shop = () => {
               <p className="text-sm text-[var(--text-body)] mt-4">
                 Want the full feature list first? <a href="/memberships#subscriptions" className="font-semibold text-black underline underline-offset-2">Compare the plans</a>.
               </p>
+            </div>
+
+            {/* 4. Digital tools: each has its own checkout, license and delivery, so they open their own page (Shawn 12-21). */}
+            <div>
+              <h2 className="text-2xl font-bold text-black mb-1"><span className="text-[var(--gold-text)]">4.</span> Digital tools <span className="text-base font-normal text-[var(--text-body)]">(one-time purchase)</span></h2>
+              <p className="text-sm text-[var(--text-body)] mb-5">Each has its own checkout and download, so the button opens its page. All sales final.</p>
+              <div className="grid sm:grid-cols-2 gap-4">
+                {DIGITAL_TOOLS.map((t) => (
+                  <a key={t.name} href={t.href} className="group rounded-2xl border-2 border-[var(--border-light)] bg-white p-5 flex flex-col hover:border-black hover:shadow-md transition-all">
+                    <div className="flex items-center gap-3 mb-3">
+                      <span className="w-11 h-11 rounded-xl bg-[radial-gradient(ellipse_at_50%_20%,#1d2b4a,#0b1220_80%)] border border-[var(--gold)]/50 flex items-center justify-center text-[#e7c27a] text-xl flex-shrink-0" aria-hidden="true">{t.icon}</span>
+                      <div className="min-w-0">
+                        <p className="font-semibold text-black leading-tight">{t.name}</p>
+                        <p className="text-xs text-[var(--text-body)]">{t.detail}</p>
+                      </div>
+                    </div>
+                    <p className="text-sm text-[var(--text-body)] mb-4 flex-1">{t.blurb}</p>
+                    <div className="flex items-center justify-between">
+                      <p className="text-xl font-bold text-black">${t.price}<span className="text-sm font-normal text-[var(--text-body)]"> one time</span></p>
+                      <span className="inline-flex items-center gap-1 text-sm font-semibold text-[var(--burgundy)]">See it and buy <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" /></span>
+                    </div>
+                  </a>
+                ))}
+              </div>
             </div>
           </div>
 
