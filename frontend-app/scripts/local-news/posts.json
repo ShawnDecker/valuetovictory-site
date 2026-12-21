@@ -39,6 +39,26 @@
     "Buchanan",
     "Troutville"
    ]
+  },
+  "lynchburg": {
+   "name": "Lynchburg and Forest",
+   "blurb": "Lynchburg, Forest, Madison Heights and Campbell County.",
+   "places": [
+    "Lynchburg",
+    "Forest",
+    "Madison Heights",
+    "Campbell County"
+   ]
+  },
+  "new-river-valley": {
+   "name": "New River Valley",
+   "blurb": "Blacksburg, Christiansburg, Radford and Montgomery County.",
+   "places": [
+    "Blacksburg",
+    "Christiansburg",
+    "Radford",
+    "Montgomery County"
+   ]
   }
  },
  "posts": [
@@ -1298,6 +1318,244 @@
     }
    ],
    "takeaway": "A big new grocery store can change where people shop and how often they pass through Daleville. Nearby small businesses may see new traffic, along with new competition for attention. If you're sorting out where your time goes, the free assessment is a good place to start."
+  },
+  {
+   "area": "lynchburg",
+   "week_start": "2026-10-26",
+   "week_end": "2026-11-01",
+   "published": "2026-11-02",
+   "intro": "Lynchburg landed on a national retirement list this week, while airports in Campbell County and a restaurant closing on Wards Road were also in the news.",
+   "stories": [
+    {
+     "headline": "Lynchburg ranked for best places to retire in the U.S. in 2027",
+     "url": "https://wset.com/news/local/lynchburg-virginia-ranked-best-places-to-retire-in-the-us-in-2027-us-news-and-world-report-october-2026",
+     "outlet": "WSET",
+     "date": "2026-10-27",
+     "note": "Lynchburg made U.S. News' list of the best places to retire."
+    },
+    {
+     "headline": "A tale of two airports in Campbell County",
+     "url": "https://virginiabusiness.com/lynchburg-airport-federal-grants-brookneal-funding-cuts/",
+     "outlet": "Virginia Business",
+     "date": "2026-11-01",
+     "note": "A look at the two airports that serve Campbell County."
+    },
+    {
+     "headline": "Logan's Roadhouse off Wards Road confirms closure",
+     "url": "https://www.msn.com/en-us/food-and-drink/general/logan-s-roadhouse-off-wards-road-confirms-closure/ar-AA2gbkA0",
+     "outlet": "WSET",
+     "date": "2026-10-27",
+     "note": "A familiar Wards Road restaurant has confirmed it is closing."
+    }
+   ],
+   "takeaway": "A national ranking puts Lynchburg in front of people who are deciding where to live next. Businesses that are easy to find online are the ones new neighbors call first. If you want to see where your own time and energy are going, the free assessment is a good place to start."
+  },
+  {
+   "area": "lynchburg",
+   "week_start": "2026-11-16",
+   "week_end": "2026-11-22",
+   "published": "2026-11-23",
+   "intro": "Health care and schools led the week in Lynchburg, from a free clinic preparing for more patients to a state lab adding space.",
+   "stories": [
+    {
+     "headline": "Free Clinic of Central Virginia looks ahead after reopening, prepares for growing demand",
+     "url": "https://newsadvance.com/news/local/article_b1f7a9f8-fc55-41ac-b400-bcdb9dfa398e.html",
+     "outlet": "Lynchburg News and Advance",
+     "date": "2026-11-17",
+     "note": "The free clinic has reopened and is getting ready for more demand."
+    },
+    {
+     "headline": "Lynchburg lab is expanding as livestock health, food testing technology evolves",
+     "url": "https://cardinalnews.org/2026/11/21/lynchburg-lab-is-expanding-as-livestock-health-food-testing-technology-evolves/",
+     "outlet": "Cardinal News",
+     "date": "2026-11-21",
+     "note": "A Lynchburg lab that tests for livestock health and food safety is growing."
+    },
+    {
+     "headline": "LCS tackling low SOL scores and achievement gaps following results from VDOE report cards",
+     "url": "https://www.msn.com/en-us/news/other/lcs-tackling-low-sol-scores-and-achievement-gaps-following-results-from-vdoe-report-cards/ar-AA2hNPmY",
+     "outlet": "WSET",
+     "date": "2026-11-19",
+     "note": "Lynchburg City Schools is working on test scores after the state report cards came out."
+    }
+   ],
+   "takeaway": "Clinics, labs and schools are the kind of local anchors that keep a community steady. Small businesses grow alongside them when they show up clearly where people look. If you're sorting out where your time goes, the free assessment is a good place to start."
+  },
+  {
+   "area": "lynchburg",
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "published": "2026-11-30",
+   "intro": "Thanksgiving week in Lynchburg brought stormy weather, a virtual Turkey Trot, holiday meals for neighbors and a makers market downtown.",
+   "stories": [
+    {
+     "headline": "Lynchburg Turkey Trot moves to virtual format ahead of incoming weather",
+     "url": "https://www.wdbj7.com/2026/11/25/lynchburg-turkey-trot-moves-virtual-format-ahead-incoming-weather/",
+     "outlet": "WDBJ7",
+     "date": "2026-11-25",
+     "note": "The Turkey Trot went virtual because of the weather."
+    },
+    {
+     "headline": "Meals on Wheels of Greater Lynchburg delivers Thanksgiving dinners to neighbors",
+     "url": "https://wset.com/news/local/meals-on-wheels-of-greater-lynchburg-delivers-thanksgiving-dinners-to-neighbors-november-2026",
+     "outlet": "WSET",
+     "date": "2026-11-26",
+     "note": "Volunteers delivered Thanksgiving dinners around Lynchburg."
+    },
+    {
+     "headline": "Thousands of customers still without power after Thanksgiving storm across hometowns",
+     "url": "https://www.msn.com/en-us/news/other/thousands-still-without-power-after-thanksgiving-storms/ar-AA2io0ZH",
+     "outlet": "WDBJ7",
+     "date": "2026-11-26",
+     "note": "The Thanksgiving storm left thousands without power across the area."
+    },
+    {
+     "headline": "2026 Holiday Makers Market held at Lynchburg's Academy Center for the Arts",
+     "url": "https://www.wsls.com/news/local/2026/11/28/holiday-makers-market-held-in-lynchburg/",
+     "outlet": "WSLS",
+     "date": "2026-11-28",
+     "note": "Local makers gathered for a holiday market at the Academy Center for the Arts."
+    }
+   ],
+   "takeaway": "A holiday makers market is a reminder of how much local shoppers want to buy close to home. Being easy to find in that season matters. If you want a clear look at where your effort is going, the free assessment is a good place to start."
+  },
+  {
+   "area": "new-river-valley",
+   "week_start": "2026-10-12",
+   "week_end": "2026-10-18",
+   "published": "2026-10-19",
+   "intro": "Radford University was busy this week, with a new financial center and a transfer path for lab science students, while Virginia Tech tested electric aircraft and Blacksburg grew a prize pumpkin.",
+   "stories": [
+    {
+     "headline": "Radford University, Virginia Credit Union open Financial Success Center",
+     "url": "https://www.wdbj7.com/2026/10/15/making-cents-your-money-radford-university-virginia-credit-union-open-financial-success-center/",
+     "outlet": "WDBJ7",
+     "date": "2026-10-15",
+     "note": "A new center at Radford University focuses on money skills."
+    },
+    {
+     "headline": "Virginia Western, Radford University sign agreements guaranteeing transfer pathways for medical lab students",
+     "url": "https://www.wsls.com/news/local/2026/10/12/virginia-western-and-radford-uni-articulation-agreement/",
+     "outlet": "WSLS",
+     "date": "2026-10-12",
+     "note": "Medical lab students get a clear path from Virginia Western to Radford University."
+    },
+    {
+     "headline": "Virginia Tech's Smart Airspace project tests electric aircraft in Southwest Virginia",
+     "url": "https://www.msn.com/en-us/technology/aviation/virginia-tech-s-smart-airspace-project-tests-electric-aircraft-in-southwest-virginia/ar-AA2e5SyV",
+     "outlet": "WDBJ7",
+     "date": "2026-10-12",
+     "note": "Virginia Tech is testing electric aircraft in the region."
+    },
+    {
+     "headline": "Prize-winning pumpkin grown in Blacksburg",
+     "url": "https://www.wsls.com/video/news/2026/10/15/prize-winning-pumpkin-grown-in-blacksburg/",
+     "outlet": "WSLS",
+     "date": "2026-10-15",
+     "note": "A Blacksburg grower took a prize for a big pumpkin."
+    }
+   ],
+   "takeaway": "New training paths and new technology both bring new people and new skills into the valley. Local businesses that are easy to find are ready when they arrive. If you're sorting out where your time goes, the free assessment is a good place to start."
+  },
+  {
+   "area": "new-river-valley",
+   "week_start": "2026-11-09",
+   "week_end": "2026-11-15",
+   "published": "2026-11-16",
+   "intro": "Blacksburg got ready for a first-time football visitor, Virginia Tech baseball set its spring schedule, and a nationwide ground stop reached the Roanoke-Blacksburg airport.",
+   "stories": [
+    {
+     "headline": "Virginia Tech prepares for Stanford's first-ever visit to Blacksburg",
+     "url": "https://www.collegiatetimes.com/article/virginia-tech-prepares-for-stanford-s-first-ever-visit-to-blacksburg-20261113",
+     "outlet": "Collegiate Times",
+     "date": "2026-11-13",
+     "note": "Stanford came to Blacksburg for the first time."
+    },
+    {
+     "headline": "Virginia Tech baseball rolls out 2027 schedule",
+     "url": "https://hokiesports.com/news/2026/11/12/virginia-tech-baseball-rolls-out-2027-schedule",
+     "outlet": "Virginia Tech Athletics",
+     "date": "2026-11-12",
+     "note": "The 2027 baseball schedule is out."
+    },
+    {
+     "headline": "Travelers react to ground stop at Roanoke-Blacksburg Regional Airport",
+     "url": "https://www.wdbj7.com/2026/11/14/travelers-react-ground-stop-roanoke-blacksburg-regional-airport/",
+     "outlet": "WDBJ7",
+     "date": "2026-11-14",
+     "note": "A nationwide ground stop affected travelers at the regional airport."
+    }
+   ],
+   "takeaway": "Big game weekends fill Blacksburg's restaurants, hotels and shops. Planning ahead for those weekends pays off. If you want to see where your own time is going, the free assessment is a good place to start."
+  },
+  {
+   "area": "new-river-valley",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "published": "2026-12-07",
+   "intro": "Blacksburg hosted the governor's small business agenda this week, Radford received Helene relief funding, and Virginia Tech opened registration for its annual Baseball Night.",
+   "stories": [
+    {
+     "headline": "Spanberger unveils small business legislative agenda in Blacksburg",
+     "url": "https://www.wsls.com/news/local/2026/11/30/spanberger-small-business/",
+     "outlet": "WSLS",
+     "date": "2026-11-30",
+     "note": "The governor laid out a small business agenda in Blacksburg."
+    },
+    {
+     "headline": "Griffith Announces More Than $530,000 FEMA Grant for Helene Relief to Radford",
+     "url": "https://pcpatriot.com/griffith-announces-more-than-530000-fema-grant-for-helene-relief-to-radford/",
+     "outlet": "Patriot Publishing",
+     "date": "2026-12-04",
+     "note": "Radford is getting federal relief money tied to Helene."
+    },
+    {
+     "headline": "Evacuations over after ruptured gas line at Virginia Tech",
+     "url": "https://www.wdbj7.com/2026/12/03/some-virginia-tech-halls-evacuated-because-ruptured-gas-line/",
+     "outlet": "WDBJ7",
+     "date": "2026-12-03",
+     "note": "Evacuations at Virginia Tech ended after a gas line rupture."
+    },
+    {
+     "headline": "Registration open for 19th annual Baseball Night in Blacksburg featuring Dale Murphy",
+     "url": "https://hokiesports.com/news/2026/12/01/virginia-tech-baseball-registration-open-for-19th-annual-baseball-night-in-blacksburg-featuring-dale-murphy",
+     "outlet": "Virginia Tech Athletics",
+     "date": "2026-12-01",
+     "note": "Baseball Night returns with Dale Murphy as the featured guest."
+    }
+   ],
+   "takeaway": "When small business is on the state's agenda, it pays to be ready to show what you do and who you serve. If you're sorting out where your time goes, the free assessment is a good place to start."
+  },
+  {
+   "area": "new-river-valley",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-14",
+   "intro": "Giving and finals season shaped Virginia Tech this week, with a big Toys for Tots drive, students getting ready for exams, and a tribute to a longtime security officer.",
+   "stories": [
+    {
+     "headline": "Virginia Tech hosts 2026 Toys for Tots toy drive, over 4,000 toys donated",
+     "url": "https://www.wsls.com/video/news/2026/12/07/virginia-tech-hosts-2026-toys-for-tots-toy-drive-over-4000-toys-donated/",
+     "outlet": "WSLS",
+     "date": "2026-12-07",
+     "note": "More than 4,000 toys were donated."
+    },
+    {
+     "headline": "Virginia Tech students brace for finals week with study strategies and stress relief",
+     "url": "https://www.wsls.com/news/local/2026/12/09/virginia-tech-students-preparation-for-finals/",
+     "outlet": "WSLS",
+     "date": "2026-12-09",
+     "note": "Students are getting ready for finals week."
+    },
+    {
+     "headline": "Virginia Tech honors security officer who served the Hokie community for 20 years",
+     "url": "https://www.wsls.com/news/local/2026/12/10/longtime-vt-security-officer-passes-away/",
+     "outlet": "WSLS",
+     "date": "2026-12-10",
+     "note": "The university honored 20 years of service to the Hokie community."
+    }
+   ],
+   "takeaway": "Finals week means a quieter town for a few weeks, then a busy return in January. It's a good window to plan. If you want a clear look at where your effort is going, the free assessment is a good place to start."
   }
  ]
 }
