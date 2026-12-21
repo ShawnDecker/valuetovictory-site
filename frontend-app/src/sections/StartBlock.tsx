@@ -65,13 +65,13 @@ const NewsletterThumb = () => (
   </div>
 );
 
-const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => {
+// Shared Newsletter sign-up state and submit, used by the cards and the thin top banners.
+const useNewsletterSignup = (page: string, variant: string) => {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [honey, setHoney] = useState('');
   const [status, setStatus] = useState<Status>('idle');
   const [message, setMessage] = useState('');
-  const dark = variant === 'closing';
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -108,6 +108,13 @@ const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => 
       setMessage('Could not reach the sign-up. Please try again in a moment.');
     }
   };
+
+  return { name, setName, email, setEmail, honey, setHoney, status, message, submit };
+};
+
+const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => {
+  const { name, setName, email, setEmail, honey, setHoney, status, message, submit } = useNewsletterSignup(page, variant);
+  const dark = variant === 'closing';
 
   const field = dark
     ? 'w-full min-w-0 px-4 py-3.5 bg-white/10 border border-white/20 rounded-xl text-white placeholder:text-white/50 focus:outline-none focus:ring-2 focus:ring-[var(--gold)]'
@@ -237,6 +244,86 @@ const StartBlock = ({ variant = 'closing', page = 'home' }: StartBlockProps) => 
             </a>
           </p>
         )}
+      </div>
+    </section>
+  );
+};
+
+// Thin horizontal sign-up strips shown at the top of every page but home (Shawn 12-21:
+// "horizontal at the top, newsletter first then assessment, keep kinda thin").
+export const StartBanners = ({ page = 'page' }: { page?: string }) => {
+  const { name, setName, email, setEmail, honey, setHoney, status, message, submit } = useNewsletterSignup(page, 'banner');
+  const field = 'min-w-0 w-full sm:w-40 lg:w-44 px-4 py-3 bg-white/10 border border-white/25 rounded-xl text-sm text-white placeholder:text-white/55 focus:outline-none focus:ring-2 focus:ring-[var(--gold)]';
+  return (
+    <section aria-label="Start here, free" className="section-container pt-4 pb-4">
+      <div className="max-w-6xl mx-auto space-y-4">
+        {/* Newsletter first: navy, gold crest and rule, like the /daily header (Shawn 12-21: about twice as thick, more designed). */}
+        <div id="newsletter" className="relative overflow-hidden rounded-2xl bg-[radial-gradient(ellipse_at_15%_0%,#22335a,#0b1220_70%)] border border-[var(--gold)]/50 shadow-[0_18px_40px_-24px_rgba(11,18,32,.9)] px-4 py-5 sm:px-6 lg:px-8 lg:py-5 flex flex-col lg:flex-row lg:items-center gap-4 lg:gap-6">
+          <div className="absolute -right-16 -top-16 w-56 h-56 rounded-full bg-[var(--gold)] opacity-[0.07] blur-3xl pointer-events-none" aria-hidden="true" />
+          <div className="relative flex items-center gap-4 min-w-0 lg:flex-1">
+            <img src="/brand/vtv-crest-gold.png" alt="" width={64} height={64} className="w-12 h-12 sm:w-16 sm:h-16 object-contain drop-shadow-xl flex-shrink-0" />
+            <div className="min-w-0">
+              <div className="text-[10px] sm:text-[11px] font-semibold tracking-[0.25em] uppercase text-[#d9a640]">Free · every day</div>
+              <div className="font-serif text-2xl sm:text-3xl text-white leading-tight">The Newsletter</div>
+              <div className="flex items-center gap-2 my-1 max-w-[16rem]" aria-hidden="true">
+                <span className="flex-1 h-px bg-gradient-to-r from-[#d9a640] to-transparent" /><span className="text-[#d9a640] text-[10px]">✦</span><span className="flex-1 h-px bg-gradient-to-l from-[#d9a640] to-transparent" />
+              </div>
+              <div className="hidden sm:block text-sm text-white/75 whitespace-nowrap"><span className="font-serif italic text-[#f1dfb6]">Master Your Value.</span> One idea a day you can use.</div>
+            </div>
+          </div>
+          {status === 'done' ? (
+            <div role="status" className="relative flex items-center gap-2 text-white"><Check className="w-5 h-5 text-[var(--gold)]" />{message}</div>
+          ) : (
+            <form onSubmit={submit} className="relative grid grid-cols-2 sm:flex sm:flex-row gap-2.5 sm:items-center">
+              <input type="text" value={name} onChange={(e) => setName(e.target.value)} placeholder="First name" aria-label="First name" autoComplete="given-name" required className={field} />
+              <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email address" aria-label="Email address" autoComplete="email" required className={field} />
+              <input type="text" value={honey} onChange={(e) => setHoney(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute -left-[9999px] w-px h-px opacity-0" name="_honey" />
+              <button type="submit" disabled={status === 'sending'} className="col-span-2 inline-flex items-center justify-center gap-3 px-5 py-2 rounded-xl border border-[#b8862f] bg-gradient-to-b from-[#f2cf72] to-[#c9952e] text-[#14161a] shadow-[0_8px_24px_-10px_rgba(201,149,46,.8)] whitespace-nowrap hover:brightness-105 transition disabled:opacity-60">
+                {status === 'sending' ? <span className="font-semibold py-1.5">Signing you up…</span> : (
+                  <>
+                    <img src="/brand/newsletter-letter-navy.png" alt="" width={32} height={32} className="w-8 h-8" />
+                    <span className="flex flex-col items-start leading-tight">
+                      <small className="text-[9px] tracking-[0.18em] uppercase opacity-80">Free</small>
+                      <b className="font-serif font-normal text-base">Get the Newsletter</b>
+                    </span>
+                    <ArrowRight className="w-4 h-4" />
+                  </>
+                )}
+              </button>
+              {status === 'error' && <p role="alert" className="col-span-2 text-xs text-red-300 sm:max-w-[10rem]">{message}</p>}
+            </form>
+          )}
+        </div>
+
+        {/* Then the assessment: cream panel with the gauge and the T P I N K pillars, like the assessment hero. */}
+        <div className="relative overflow-hidden rounded-2xl bg-[#faf7f1] border border-[var(--gold)]/50 shadow-[0_18px_40px_-28px_rgba(20,33,61,.6)] flex flex-row items-stretch">
+          <div className="hidden sm:flex flex-row items-center gap-3 bg-[radial-gradient(ellipse_at_30%_20%,#1d2b4a,#0b1220_80%)] border-r-2 border-[#c9952e] px-4 py-3" aria-hidden="true">
+            {/* Small copy of the assessment card's panel (Shawn 12-21): gauge plus the T P I N K score rows. */}
+            <img src="/brand/assessment-gauge.svg" alt="" width={44} height={44} className="w-11 h-11 drop-shadow-xl flex-shrink-0" />
+            <div className="w-36 flex flex-col gap-[3px]">
+              {PILLAR_ROWS.map(([l, name, v], k) => (
+                <div key={l} className={`rounded px-1.5 py-[2px] flex items-center gap-1.5 ${k === 0 ? 'bg-white' : 'bg-white/10'}`}>
+                  <span className={`text-[9px] font-bold w-2 ${k === 0 ? 'text-[var(--burgundy)]' : 'text-[#e7c27a]'}`}>{l}</span>
+                  <span className={`text-[8px] w-11 truncate ${k === 0 ? 'text-black' : 'text-white/80'}`}>{name}</span>
+                  <span className={`flex-1 h-1 rounded-full ${k === 0 ? 'bg-black/10' : 'bg-white/10'}`}>
+                    <span className="block h-full rounded-full bg-gradient-to-r from-[#8b5a2b] to-[#e7c27a]" style={{ width: `${v}%` }} />
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="flex-1 min-w-0 flex flex-row items-center gap-3 sm:gap-6 px-4 py-4 sm:px-6 lg:px-8 lg:py-5">
+            <div className="min-w-0 flex-1">
+              <div className="text-[10px] sm:text-[11px] font-semibold tracking-[0.22em] uppercase text-[#9a6b1f]">Free 5-minute assessment</div>
+              <div className="text-[#14213d] font-extrabold text-lg sm:text-2xl leading-tight">What&rsquo;s your <span className="font-serif italic font-normal text-[#a07a2c]">Master Value</span> Score?</div>
+              <div className="hidden sm:block text-sm text-black/60 mt-1">25 questions, about 5 minutes. No credit card.</div>
+            </div>
+            <button onClick={() => go(VTV.join)} className="flex-shrink-0 inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3 rounded-xl bg-[var(--burgundy)] text-white text-sm sm:text-base font-semibold whitespace-nowrap shadow-[0_8px_24px_-12px_rgba(139,26,55,.8)] hover:opacity-90 transition group">
+              <span className="sm:hidden">Start free</span><span className="hidden sm:inline">Take the Free Assessment</span>
+              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+            </button>
+          </div>
+        </div>
       </div>
     </section>
   );

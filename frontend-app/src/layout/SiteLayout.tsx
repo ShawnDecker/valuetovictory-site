@@ -1,12 +1,12 @@
 import type { ReactNode } from 'react';
 import Navigation from '@/sections/Navigation';
 import Footer from '@/sections/Footer';
-import StartBlock from '@/sections/StartBlock';
+import { StartBanners } from '@/sections/StartBlock';
 import CartSheet from '@/components/cart/CartSheet';
 import type { PageKey } from '@/lib/site-pages';
 
-// Shared shell for every page: skip link, menu, the page's sections, the closing
-// "start here" block (assessment + Newsletter) on every page but home, then the footer.
+// Shared shell for every page: skip link, menu, the thin "start here" strips (Newsletter,
+// then assessment) at the top of every page but home, the page's sections, then the footer.
 const SiteLayout = ({ page, children }: { page: PageKey; children: ReactNode }) => (
   <div className="min-h-screen bg-white">
     <a
@@ -17,8 +17,8 @@ const SiteLayout = ({ page, children }: { page: PageKey; children: ReactNode }) 
     </a>
     <Navigation current={page} />
     <main id="main" tabIndex={-1} className={`focus:outline-none ${page === 'home' ? '' : 'pt-28 lg:pt-32'}`}>
+      {page !== 'home' && <StartBanners page={page} />}
       {children}
-      {page !== 'home' && <StartBlock variant="closing" page={page} />}
     </main>
     <Footer />
     {/* The cart's checkout sheet, opened by the header cart icon and every Add to cart button. */}

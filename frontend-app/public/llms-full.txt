@@ -32,6 +32,7 @@
 ## Local
 
 - [Value to Victory in the Roanoke Valley](https://valuetovictory.com/roanoke/): coaching, AI integration, social media marketing and real estate value consulting from Vinton, Virginia, serving Roanoke, Salem and Roanoke County.
+- [Weekly local news recaps](https://valuetovictory.com/local/): a weekly roundup of local news for the Roanoke Valley (Roanoke, Salem, Vinton), Franklin County and Smith Mountain Lake, Bedford and Botetourt County, with links to every original story.
 - [D & D Appraisal Services](https://valuetovictory.com/appraisal/): residential, estate, divorce, tax appeal and land appraisals across the Roanoke Valley since 2003. A sister company of Value to Victory; appraisals stay independent.
 
 ## Optional
@@ -50,6 +51,7 @@ Books
 Coaching
 Business
 Membership
+Shop
 Newsletter
 Join Now
 Home
@@ -57,6 +59,7 @@ Books
 Coaching
 Business
 Membership
+Shop
 Newsletter
 Member Log In
 Get the Free Book
@@ -218,6 +221,7 @@ Books
 Coaching
 Business
 Membership
+Shop
 Newsletter
 Join Now
 Home
@@ -225,10 +229,25 @@ Books
 Coaching
 Business
 Membership
+Shop
 Newsletter
 Member Log In
 Get the Free Book
 Join Membership
+Free · every day
+The Newsletter
+✦
+Master Your Value. One idea a day you can use.
+FreeGet the Newsletter
+TTime
+PPeople
+IInfluence
+NNumbers
+KKnowledge
+Free 5-minute assessment
+What’s your Master Value Score?
+25 questions, about 5 minutes. No credit card.
+Start freeTake the Free Assessment
 Books
 Running From Miracles
 It’s Time to Come Home · Shawn E. Decker
@@ -236,6 +255,7 @@ A story of hope. Through the eyes of Shawn, his parents and others, you will see
 Each chapter closes with reflections and prayers so you can apply the lessons to your own life.
 Free ebook — only here
 Audiobook — $9.97
+More about the audiobook
 Or read it on
 Amazon Kindle
 Apple Books
@@ -244,38 +264,12 @@ Everand
 The Lost Art of Value
 Time for P.I.N.K. · Shawn E. Decker
 The book behind the P.I.N.K. framework: the four things every valuation actually runs on, and how to measure what truly matters so you can build a life that reflects it.
-Get the eBook — $17.77
+eBook — $17.77
 Read more about the book
 Or order it on Amazon
 Kindle $17.77
 Paperback $27.77
 Hardcover $34.77
-Start Here, Free
-Ready to transform your life?
-Free 5-minute assessment
-What’s your Master ValueScore?Take the Free Assessment
-TTime
-PPeople
-IInfluence
-NNumbers
-KKnowledge
-Take the free assessment
-25 questions, about 5 minutes. See your P.I.N.K. score across People, Influence, Numbers, Knowledge and Time, and where your value is leaking.
-No credit card
-Free score and report
-A personal action plan
-Take the Free Assessment
-VALUE TO VICTORY
-The Newsletter
-✦
-Master Your Value
-Free · every day
-Get the free Newsletter
-A short daily email from Shawn: one idea about time, value and people you can use the same day.
-FreeGet the Newsletter→
-Free. Unsubscribe any time.
-Rather talk?
-Call 540-632-6503
 Value to Victory
 Guiding your journey to success through expert coaching across six life dimensions.
 Stay Inspired
@@ -323,6 +317,7 @@ Books
 Coaching
 Business
 Membership
+Shop
 Newsletter
 Join Now
 Home
@@ -330,10 +325,25 @@ Books
 Coaching
 Business
 Membership
+Shop
 Newsletter
 Member Log In
 Get the Free Book
 Join Membership
+Free · every day
+The Newsletter
+✦
+Master Your Value. One idea a day you can use.
+FreeGet the Newsletter
+TTime
+PPeople
+IInfluence
+NNumbers
+KKnowledge
+Free 5-minute assessment
+What’s your Master Value Score?
+25 questions, about 5 minutes. No credit card.
+Start freeTake the Free Assessment
 Coaching with Shawn
 One hour can change what you do next.
 Life coaching and real estate consulting, one on one with Shawn E. Decker. Bring the decision you are stuck on and leave with a plan.
@@ -351,19 +361,19 @@ Life Coaching
 60 minutes
 $300
 $240 for your first session
-Book & pay
+Add to cart
 First session? Use code FIRSTSESSION at checkout.
 Real Estate Consulting
 30 minutes
 $300
 $240 for your first session
-Book & pay
+Add to cart
 First session? Use code FIRSTSESSION at checkout.
 Real Estate Consulting
 60 minutes
 $500
 $400 for your first session
-Book & pay
+Add to cart
 First session? Use code FIRSTSESSION at checkout.
 Book a free 15-minute call
 Full coaching details and member discounts
@@ -393,32 +403,6 @@ Value Builder$47/mo
 Two seats for you and your partner, AI Skills Level 215% off coaching
 Victory VIP$497/mo
 A 1:1 coaching session every month, AI Skills Level 320% off coaching
-Start Here, Free
-Ready to transform your life?
-Free 5-minute assessment
-What’s your Master ValueScore?Take the Free Assessment
-TTime
-PPeople
-IInfluence
-NNumbers
-KKnowledge
-Take the free assessment
-25 questions, about 5 minutes. See your P.I.N.K. score across People, Influence, Numbers, Knowledge and Time, and where your value is leaking.
-No credit card
-Free score and report
-A personal action plan
-Take the Free Assessment
-VALUE TO VICTORY
-The Newsletter
-✦
-Master Your Value
-Free · every day
-Get the free Newsletter
-A short daily email from Shawn: one idea about time, value and people you can use the same day.
-FreeGet the Newsletter→
-Free. Unsubscribe any time.
-Rather talk?
-Call 540-632-6503
 Value to Victory
 Guiding your journey to success through expert coaching across six life dimensions.
 Stay Inspired
@@ -466,6 +450,7 @@ Books
 Coaching
 Business
 Membership
+Shop
 Newsletter
 Join Now
 Home
@@ -473,10 +458,25 @@ Books
 Coaching
 Business
 Membership
+Shop
 Newsletter
 Member Log In
 Get the Free Book
 Join Membership
+Free · every day
+The Newsletter
+✦
+Master Your Value. One idea a day you can use.
+FreeGet the Newsletter
+TTime
+PPeople
+IInfluence
+NNumbers
+KKnowledge
+Free 5-minute assessment
+What’s your Master Value Score?
+25 questions, about 5 minutes. No credit card.
+Start freeTake the Free Assessment
 AI Skills
 AI skills for your business
 Put AI on the busywork, keep the judgment yours. Every membership includes it, and each level builds on the one before.
@@ -508,7 +508,7 @@ Found on Google and AI
 Search basics, share previews and AI-readable pages set up from day one.
 Fast and easy to update
 Quick to load, simple to change, and hosted without a monthly site builder.
-Talk about your website: free 30-minute call
+Talk about your website: free 15-minute call
 Video & Design
 Video and design for social media
 Need videos, posts and marketing pieces but don’t have the time or the tools? We plan, edit and design social media video and everyday marketing that tells your story and gives people a next step.
@@ -525,7 +525,7 @@ Video ads
 4:5 · feed ad with call to action
 Ad-ready versions with a clear call to action, so every post points somewhere people can act.
 Samples made from our own footage. Tap a video to play it with sound.
-Book a free 30-minute call
+Book a free 15-minute call
 Design
 Social posts, carousels and everyday marketing
 The pieces a small business needs every week, designed as one system so every post, flyer and email looks like you.
@@ -543,33 +543,7 @@ Newsletters and announcements
 Profile banner
 LinkedIn · 1584 x 396
 Samples from our own brand. Yours are built from your photos, your colors and your offers.
-Book a free 30-minute call
-Start Here, Free
-Ready to transform your life?
-Free 5-minute assessment
-What’s your Master ValueScore?Take the Free Assessment
-TTime
-PPeople
-IInfluence
-NNumbers
-KKnowledge
-Take the free assessment
-25 questions, about 5 minutes. See your P.I.N.K. score across People, Influence, Numbers, Knowledge and Time, and where your value is leaking.
-No credit card
-Free score and report
-A personal action plan
-Take the Free Assessment
-VALUE TO VICTORY
-The Newsletter
-✦
-Master Your Value
-Free · every day
-Get the free Newsletter
-A short daily email from Shawn: one idea about time, value and people you can use the same day.
-FreeGet the Newsletter→
-Free. Unsubscribe any time.
-Rather talk?
-Call 540-632-6503
+Book a free 15-minute call
 Value to Victory
 Guiding your journey to success through expert coaching across six life dimensions.
 Stay Inspired
@@ -617,6 +591,7 @@ Books
 Coaching
 Business
 Membership
+Shop
 Newsletter
 Join Now
 Home
@@ -624,10 +599,25 @@ Books
 Coaching
 Business
 Membership
+Shop
 Newsletter
 Member Log In
 Get the Free Book
 Join Membership
+Free · every day
+The Newsletter
+✦
+Master Your Value. One idea a day you can use.
+FreeGet the Newsletter
+TTime
+PPeople
+IInfluence
+NNumbers
+KKnowledge
+Free 5-minute assessment
+What’s your Master Value Score?
+25 questions, about 5 minutes. No credit card.
+Start freeTake the Free Assessment
 Membership
 Join the Value Revolution
 Start free with your value assessment, then keep growing every month
@@ -649,6 +639,7 @@ Community access
 Spouse or partner seat
 Priority coaching
 Become a Member
+Add to cart
 Value Builder
 For a spouse or partner, building value together
 $47/month
@@ -661,6 +652,7 @@ Priority community support
 15% member discount on coaching
 Premium 1-on-1 access
 Build Your Value
+Add to cart
 Victory VIP
 The complete transformation experience
 $497/month
@@ -672,6 +664,7 @@ Custom value strategy
 Direct line to the team
 20% member discount on coaching
 Go VIP
+Add to cart
 Cancel anytime
 Free assessment — no card needed
 Secure Stripe checkout
@@ -682,19 +675,19 @@ Life Coaching
 60 minutes
 $300
 $240 for your first session
-Book & pay
+Add to cart
 First session? Use code FIRSTSESSION at checkout.
 Real Estate Consulting
 30 minutes
 $300
 $240 for your first session
-Book & pay
+Add to cart
 First session? Use code FIRSTSESSION at checkout.
 Real Estate Consulting
 60 minutes
 $500
 $400 for your first session
-Book & pay
+Add to cart
 First session? Use code FIRSTSESSION at checkout.
 Book a free 15-minute call
 Full coaching details and member discounts
@@ -781,32 +774,6 @@ Open the free tool
 Get New Resources First
 Free tools, templates, and insights — delivered to your inbox.
 Get Access
-Start Here, Free
-Ready to transform your life?
-Free 5-minute assessment
-What’s your Master ValueScore?Take the Free Assessment
-TTime
-PPeople
-IInfluence
-NNumbers
-KKnowledge
-Take the free assessment
-25 questions, about 5 minutes. See your P.I.N.K. score across People, Influence, Numbers, Knowledge and Time, and where your value is leaking.
-No credit card
-Free score and report
-A personal action plan
-Take the Free Assessment
-VALUE TO VICTORY
-The Newsletter
-✦
-Master Your Value
-Free · every day
-Get the free Newsletter
-A short daily email from Shawn: one idea about time, value and people you can use the same day.
-FreeGet the Newsletter→
-Free. Unsubscribe any time.
-Rather talk?
-Call 540-632-6503
 Value to Victory
 Guiding your journey to success through expert coaching across six life dimensions.
 Stay Inspired
