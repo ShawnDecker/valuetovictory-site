@@ -176,7 +176,7 @@ GROUPS = {
     "va": {
         "base": "local", "crumb": "Local news", "kicker": "Weekly local recap", "take": "What it means for local business",
         "cta": cta, "geo": '<meta name="geo.region" content="US-VA" />\n',
-        "footer": 'Value to Victory · Vinton, Virginia · <a href="/">valuetovictory.com</a> · <a href="/local/">Local news recaps</a> · <a href="/roanoke/">Roanoke Valley</a> · <a href="/city-news/">Big-city recaps</a>',
+        "footer": 'Value to Victory · Vinton, Virginia · <a href="/">valuetovictory.com</a> · <a href="/local/">Local news recaps</a> · <a href="/roanoke/">Roanoke Valley</a> · <a href="/city-news/">Big-city recaps</a> · <a href="https://shawnedecker.com/">Shawn E. Decker</a>',
         "archive_intro": "Each recap links to the original stories, plus a short note on what it means for people running a business here.",
         "hub_title": "Weekly local news recaps for the Roanoke Valley | Value to Victory",
         "hub_desc": "Weekly local news recaps for Roanoke, Franklin County, Smith Mountain Lake, Bedford, Botetourt, Lynchburg and the New River Valley, with links to every story.",
@@ -189,7 +189,7 @@ GROUPS = {
     "city": {
         "base": "city-news", "crumb": "City recaps", "kicker": "Weekly city recap", "take": "What it means for you",
         "cta": cta_city, "geo": "",
-        "footer": 'Value to Victory · <a href="/">valuetovictory.com</a> · <a href="/city-news/">Big-city weekly recaps</a> · <a href="/coaching">Life coaching</a> · <a href="/books">Books</a>',
+        "footer": 'Value to Victory · <a href="/">valuetovictory.com</a> · <a href="/city-news/">Big-city weekly recaps</a> · <a href="/coaching">Life coaching</a> · <a href="/books">Books</a> · <a href="https://shawnedecker.com/">Shawn E. Decker</a>',
         "archive_intro": "Each recap links to the original stories: AI and tech, small business and social media, books and authors, personal growth, and real estate.",
         "hub_title": "Weekly news recaps for the 10 largest US cities | Value to Victory",
         "hub_desc": "Weekly news recaps for the 10 largest US cities, New York to Jacksonville: AI, small business, social media, books, personal growth and real estate.",
