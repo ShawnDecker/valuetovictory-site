@@ -59,6 +59,116 @@
     "Radford",
     "Montgomery County"
    ]
+  },
+  "new-york": {
+   "name": "New York City",
+   "blurb": "Manhattan, Brooklyn, Queens, the Bronx and Staten Island.",
+   "places": [
+    "New York City",
+    "Manhattan",
+    "Brooklyn",
+    "Queens"
+   ],
+   "group": "city"
+  },
+  "los-angeles": {
+   "name": "Los Angeles",
+   "blurb": "Los Angeles and the surrounding county.",
+   "places": [
+    "Los Angeles",
+    "Hollywood",
+    "Santa Monica",
+    "Long Beach"
+   ],
+   "group": "city"
+  },
+  "chicago": {
+   "name": "Chicago",
+   "blurb": "Chicago and the near suburbs.",
+   "places": [
+    "Chicago",
+    "Cook County",
+    "Evanston",
+    "Oak Park"
+   ],
+   "group": "city"
+  },
+  "houston": {
+   "name": "Houston",
+   "blurb": "Houston and Harris County.",
+   "places": [
+    "Houston",
+    "Harris County",
+    "The Woodlands",
+    "Sugar Land"
+   ],
+   "group": "city"
+  },
+  "phoenix": {
+   "name": "Phoenix",
+   "blurb": "Phoenix and the Valley of the Sun.",
+   "places": [
+    "Phoenix",
+    "Scottsdale",
+    "Tempe",
+    "Mesa"
+   ],
+   "group": "city"
+  },
+  "philadelphia": {
+   "name": "Philadelphia",
+   "blurb": "Philadelphia and the nearby suburbs.",
+   "places": [
+    "Philadelphia",
+    "Center City",
+    "Main Line",
+    "Camden"
+   ],
+   "group": "city"
+  },
+  "san-antonio": {
+   "name": "San Antonio",
+   "blurb": "San Antonio and Bexar County.",
+   "places": [
+    "San Antonio",
+    "Bexar County",
+    "New Braunfels",
+    "Boerne"
+   ],
+   "group": "city"
+  },
+  "san-diego": {
+   "name": "San Diego",
+   "blurb": "San Diego and San Diego County.",
+   "places": [
+    "San Diego",
+    "La Jolla",
+    "Chula Vista",
+    "Carlsbad"
+   ],
+   "group": "city"
+  },
+  "dallas": {
+   "name": "Dallas",
+   "blurb": "Dallas and the Dallas-Fort Worth area.",
+   "places": [
+    "Dallas",
+    "Fort Worth",
+    "Plano",
+    "Irving"
+   ],
+   "group": "city"
+  },
+  "jacksonville": {
+   "name": "Jacksonville",
+   "blurb": "Jacksonville and Northeast Florida.",
+   "places": [
+    "Jacksonville",
+    "Duval County",
+    "Jacksonville Beach",
+    "St. Johns County"
+   ],
+   "group": "city"
   }
  },
  "posts": [
@@ -1556,6 +1666,1318 @@
     }
    ],
    "takeaway": "Finals week means a quieter town for a few weeks, then a busy return in January. It's a good window to plan. If you want a clear look at where your effort is going, the free assessment is a good place to start."
+  },
+  {
+   "area": "new-york",
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "published": "2026-11-29",
+   "intro": "This week in New York City was all about small food businesses finding their footing. A viral gnocchi shop, a Tokyo udon favorite and a first-year bakery owner all show how many people are still betting on their own ideas here.",
+   "stories": [
+    {
+     "headline": "Viral gnocchi shop shows NYC small biz dreams are alive and well: ‘World of opportunity’",
+     "url": "https://finance.yahoo.com/small-business/articles/viral-gnocchi-shop-shows-nyc-231900474.html",
+     "outlet": "New York Post",
+     "date": "2026-11-23",
+     "note": "A local shop that went viral is a reminder that a small idea can still find a big audience in this city."
+    },
+    {
+     "headline": "A Top-Rated Tokyo Udon Shop Opens in NYC",
+     "url": "https://www.msn.com/en-us/food-and-drink/world-cuisines/a-top-rated-tokyo-udon-shop-opens-in-nyc/ar-AA2i9pGM",
+     "outlet": "Eater New York",
+     "date": "2026-11-24",
+     "note": "A well-known shop choosing NYC for its next location shows how much pull the city still has for food businesses."
+    },
+    {
+     "headline": "I quit my corporate job to open a cinnamon roll bakery. A year later, here's what surprised me most.",
+     "url": "https://www.msn.com/en-us/money/general/i-quit-my-corporate-job-to-open-a-cinnamon-roll-bakery-a-year-later-here-s-what-surprised-me-most/ar-AA2igrua",
+     "outlet": "Business Insider",
+     "date": "2026-11-26",
+     "note": "A first-person look at leaving a steady job to build something of your own, one year in."
+    }
+   ],
+   "takeaway": "If you have been thinking about starting something, these stories are a good nudge: people are taking the leap and learning as they go. The first year teaches you more than any plan can. If you want a clear look at where you stand before your next move, the free assessment is a simple place to start."
+  },
+  {
+   "area": "new-york",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "published": "2026-12-06",
+   "intro": "New York City buyers got news this week about help for first homes, while local coffee and library stories kept things close to home. It was a good week for anyone planning a move, a business or a little time with a good book.",
+   "stories": [
+    {
+     "headline": "NYC Offers $100K to First-Time Homebuyers. But It’ll Cost You.",
+     "url": "https://www.brownstoner.com/real-estate-market/nyc-homefirst-homebuyer-down-payment-assistance-forgivable-loan/",
+     "outlet": "Brownstoner",
+     "date": "2026-11-30",
+     "note": "Help for first-time buyers is worth a close read, including the fine print the headline points to."
+    },
+    {
+     "headline": "La Cabra Opens Fourth New York City Location in Partnership with Square",
+     "url": "https://uk.finance.yahoo.com/news/la-cabra-opens-fourth-york-140000960.html",
+     "outlet": "Yahoo Finance",
+     "date": "2026-12-04",
+     "note": "A coffee brand growing to a fourth city location, with a payments partner, is a sign of steady local demand."
+    },
+    {
+     "headline": "Get some culture at New York City's libraries with these December events",
+     "url": "https://www.wnyc.org/browse/shows/episode/simplecast/184dee33-393b-49a5-b818-bbb0fc909892",
+     "outlet": "WNYC",
+     "date": "2026-11-30",
+     "note": "The city's libraries keep offering free ways to learn and connect this month."
+    }
+   ],
+   "takeaway": "Buying a first home in New York takes planning, and programs like this one are worth understanding before you commit. Read the terms, ask questions, and know your numbers. If you are getting ready to buy or sell, real estate coaching can help you walk through the steps with confidence."
+  },
+  {
+   "area": "new-york",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-13",
+   "intro": "New York City tech and small business stories stood out this week. An AI startup raised new funding, a well-known duo opened a fish and chips shop, and a TV real estate star made a big purchase in the city.",
+   "stories": [
+    {
+     "headline": "NYC AI startup Zo raises $20M, credits city for fostering tech innovation over San Francisco",
+     "url": "https://www.msn.com/en-us/news/other/nyc-ai-startup-zo-raises-20m-credits-city-for-fostering-tech-innovation-over-san-francisco/ar-AA2j8g3A",
+     "outlet": "Yahoo Finance",
+     "date": "2026-12-08",
+     "note": "A local AI company giving credit to the city's tech scene shows NYC is a real home for new startups."
+    },
+    {
+     "headline": "The Dame Duo Goes Back to Their Roots With a Fish and Chips Shop",
+     "url": "https://www.msn.com/en-us/money/general/the-dame-duo-goes-back-to-their-roots-with-a-fish-and-chips-shop/ar-AA2jn33B",
+     "outlet": "Eater New York",
+     "date": "2026-12-11",
+     "note": "Going back to your roots can be a smart way to build something new."
+    },
+    {
+     "headline": "Josh Flagg Makes $17.2 Million NYC Real Estate Purchase, Plans Restaurant and Facelift",
+     "url": "https://hoodline.com/2026/12/josh-flagg-makes-17-2-million-nyc-real-estate-purchase-plans-restaurant-and-facelift/",
+     "outlet": "Hoodline",
+     "date": "2026-12-11",
+     "note": "A big buy from a known real estate name shows continued interest in NYC property."
+    }
+   ],
+   "takeaway": "Whether it is a startup, a small shop or a property, each of these stories starts with someone deciding what they want and acting on it. Your own path can start smaller, but it starts the same way. For a short, steady dose of ideas like these, the free Daily Newsletter is an easy next step."
+  },
+  {
+   "area": "new-york",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "AI was the big theme in New York City this week, from flood research to schools to real estate listings. Local shops also got a spotlight as the holidays came close.",
+   "stories": [
+    {
+     "headline": "Cornell researchers use AI to uncover hidden flood risks in New York city",
+     "url": "https://tech.cornell.edu/news/bayflood-ai-nyc-flood-monitoring/",
+     "outlet": "Cornell Tech",
+     "date": "2026-12-18",
+     "note": "Using AI to understand local risks is a practical example of tech serving the city."
+    },
+    {
+     "headline": "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?",
+     "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
+     "outlet": "Chalkbeat",
+     "date": "2026-12-17",
+     "note": "Students learning how to use AI tools well is a skill that will follow them into work."
+    },
+    {
+     "headline": "NYC wants agents to flag AI-edited listing photos: REwire",
+     "url": "https://www.inman.com/2026/12/17/nyc-wants-agents-to-flag-ai-listing-photos-rewire/",
+     "outlet": "Inman Real Estate News",
+     "date": "2026-12-17",
+     "note": "Clear rules about AI-edited listing photos matter to anyone shopping for a home."
+    },
+    {
+     "headline": "Shop local: 75 NYC businesses to find the perfect holiday gift",
+     "url": "https://www.6sqft.com/shop-local-nyc-gifts/",
+     "outlet": "6sqft",
+     "date": "2026-12-16",
+     "note": "A big list of local businesses makes it easy to shop small this season."
+    }
+   ],
+   "takeaway": "AI is showing up everywhere, from classrooms to home listings, so learning how it works is worth your time. At the same time, local businesses still depend on neighbors choosing them. If you want a simple way to see where you can grow next, try the free assessment."
+  },
+  {
+   "area": "los-angeles",
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "published": "2026-11-29",
+   "intro": "Los Angeles had a mix of books, housing and tech news this week. A library will honor a literary figure, backyard homes keep growing, and schools made a call on AI search tools.",
+   "stories": [
+    {
+     "headline": "Carlos Bulosan to be honored by Los Angeles Public Library",
+     "url": "https://www.msn.com/en-us/news/other/carlos-bulosan-to-be-honored-by-los-angeles-public-library/ar-AA2iolq3",
+     "outlet": "AsAmNews",
+     "date": "2026-11-27",
+     "note": "Naming a library after a writer keeps local literary history in view for new readers."
+    },
+    {
+     "headline": "L.A. has ADU fever: Accessory dwelling units make up 41% of new housing permits",
+     "url": "https://www.msn.com/en-us/news/other/la-has-adu-fever-accessory-dwelling-units-make-up-41-of-new-housing-permits/ar-AA2i7mmW",
+     "outlet": "Los Angeles Times",
+     "date": "2026-11-24",
+     "note": "Accessory dwelling units are a big part of how the city is adding homes right now."
+    },
+    {
+     "headline": "Los Angeles schools switch off Google’s AI Overviews on student laptops",
+     "url": "https://thenextweb.com/news/la-schools-disable-google-ai-overviews-search-standoff",
+     "outlet": "The Next Web",
+     "date": "2026-11-27",
+     "note": "How schools handle AI tools affects how the next generation learns to search and think."
+    }
+   ],
+   "takeaway": "For homeowners and buyers, the ADU trend is worth watching, since it changes how people think about space and income. Books and learning tools are shaping the next generation of thinkers too. If you are weighing a purchase, a sale or an ADU project, real estate coaching can help you think it through."
+  },
+  {
+   "area": "los-angeles",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "published": "2026-12-06",
+   "intro": "Los Angeles business news leaned toward retail and big events this week. New stores opened, Rodeo Drive rents made headlines, and leaders talked about the opportunities around LA28.",
+   "stories": [
+    {
+     "headline": "WATCH: Conversations on the economic opportunities surrounding the LA28 Olympic and Paralympic Games",
+     "url": "https://www.msn.com/en-us/news/other/watch-conversations-on-the-economic-opportunities-surrounding-the-la28-olympic-and-paralympic-games/ar-AA2iO7pQ",
+     "outlet": "Axios",
+     "date": "2026-12-03",
+     "note": "Big events can open doors for local businesses that plan ahead."
+    },
+    {
+     "headline": "Tyler, The Creator's GOLF WANG Opens New Los Angeles Store",
+     "url": "https://www.msn.com/en-us/news/other/tyler-the-creator-s-golf-wang-opens-new-los-angeles-store/ar-AA2iFY4P",
+     "outlet": "Complex",
+     "date": "2026-12-01",
+     "note": "A creative brand opening a new store shows how strong a loyal community can be."
+    },
+    {
+     "headline": "Kylie Jenner sparks fan frenzy as she opens first-ever pop-up shop in LA for her Khy fashion label",
+     "url": "https://nypost.com/2026/12/04/business/kylie-jenners-first-khy-pop-up-shop-opens-in-la-sparks-fan-frenzy/",
+     "outlet": "New York Post",
+     "date": "2026-12-04",
+     "note": "Pop-up shops remain a popular way to test a brand in person."
+    },
+    {
+     "headline": "Rodeo Rents Outpace Global Peers",
+     "url": "https://labusinessjournal.com/real-estate/rodeo-rents-outpace-global-peers/",
+     "outlet": "Los Angeles Business Journal",
+     "date": "2026-11-30",
+     "note": "Retail rents on one of the city's best-known streets show how valuable a good location is."
+    }
+   ],
+   "takeaway": "Whether you run a shop or are just starting one, these stories show the value of community and timing. Big events and loyal fans both reward people who prepare early. For more ideas like this in your inbox, sign up for the free Daily Newsletter."
+  },
+  {
+   "area": "los-angeles",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-13",
+   "intro": "Books took the lead in Los Angeles this week. A beloved bookstore popped up in a new spot, a new shop opened in Glassell Park, and a library branch was dedicated to a poet.",
+   "stories": [
+    {
+     "headline": "Vroman's Bookstore has popped up in Glendora, all to deliver holiday cheer",
+     "url": "https://www.nbclosangeles.com/the-scene/vromans-bookstore-has-popped-up-in-glendora-all-to-deliver-holiday-cheer/3979735/",
+     "outlet": "NBC Los Angeles",
+     "date": "2026-12-07",
+     "note": "A pop-up from a well-known bookstore brings holiday reading to more neighborhoods."
+    },
+    {
+     "headline": "LA’s new bookstore Way Station Books opens in Glassell Park",
+     "url": "https://www.ocregister.com/2026/12/11/las-new-bookstore-way-station-books-opens-in-glassell-park/",
+     "outlet": "Orange County Register",
+     "date": "2026-12-11",
+     "note": "A brand new bookstore is good news for readers and for local small business."
+    },
+    {
+     "headline": "Los Angeles dedicates library to Fil-Am literary icon Carlos Bulosan",
+     "url": "https://usa.inquirer.net/218089/los-angeles-dedicates-library-to-fil-am-literary-icon-carlos-bulosan",
+     "outlet": "INQUIRER.net USA",
+     "date": "2026-12-13",
+     "note": "Dedicating a library to a literary icon honors the people who shaped the city's stories."
+    },
+    {
+     "headline": "Mid-Century Silver Lake homes nominated as landmarks and more real estate news",
+     "url": "https://www.theeastsiderla.com/real_estate/mid-century-silver-lake-homes-nominated-as-landmarks-and-more-real-estate-news/article_25f29569-c4fa-48a0-85ca-94d2b53ef277.html",
+     "outlet": "The Eastsider LA",
+     "date": "2026-12-11",
+     "note": "Landmark nominations shape how neighborhoods keep their character as they change."
+    }
+   ],
+   "takeaway": "Bookstores and libraries are still places where people grow, one page at a time. And for homeowners, landmark news is a reminder that history can shape what you can do with a property. If you want a clear picture of your own next step, the free assessment is a good place to begin."
+  },
+  {
+   "area": "los-angeles",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "Los Angeles mixed AI, small shops and housing this week. A museum and a children's hospital both put AI to new use, while local shops and big brands looked for ways to connect with neighbors.",
+   "stories": [
+    {
+     "headline": "In a global first, Los Angeles museum blends AI, emotions and vast array of data into art",
+     "url": "https://www.msn.com/en-us/technology/artificial-intelligence/in-a-global-first-los-angeles-museum-blends-ai-emotions-and-vast-array-of-data-into-art/ar-AA2jPVZ1",
+     "outlet": "KCRA",
+     "date": "2026-12-18",
+     "note": "Art that uses AI shows how creative people are finding new ways to work with the technology."
+    },
+    {
+     "headline": "Children's Hospital Los Angeles Accelerates AI Innovation with MIND",
+     "url": "https://www.prnewswire.com/news-releases/childrens-hospital-los-angeles-accelerates-ai-innovation-with-mind-302967002.html",
+     "outlet": "PR Newswire",
+     "date": "2026-12-15",
+     "note": "A hospital investing in AI innovation shows the tech reaching care for kids."
+    },
+    {
+     "headline": "It’s not enough to open an L.A. store. Why big brands want to be community hubs too",
+     "url": "https://www.msn.com/en-us/news/other/its-not-enough-to-open-an-la-store-why-big-brands-want-to-be-community-hubs-too/ar-AA2jR7uU",
+     "outlet": "Los Angeles Times",
+     "date": "2026-12-18",
+     "note": "Brands that act like community hubs are learning what local shops have long known."
+    },
+    {
+     "headline": "Curated Vintage Shop AMT Vintage Brings East Coast Roots to Old Pasadena",
+     "url": "https://www.pasadenanow.com/business/curated-vintage-shop-amt-vintage-brings-east-coast-roots-to-old-pasadena/",
+     "outlet": "Pasadena Now",
+     "date": "2026-12-16",
+     "note": "A new vintage shop in Old Pasadena adds to the area's small business scene."
+    },
+    {
+     "headline": "LA County Home Sales Drop by Double Digits as State Hits 2020 Low",
+     "url": "https://www.pasadenanow.com/business/la-county-home-sales-drop-by-double-digits-as-state-hits-2020-low/",
+     "outlet": "Pasadena Now",
+     "date": "2026-12-18",
+     "note": "Fewer home sales in the county is useful context for anyone planning a move."
+    }
+   ],
+   "takeaway": "AI is opening new doors in art and health care, and community still wins in retail. For buyers and sellers, a slower sales market can mean more time to plan. If you are thinking about a move, real estate coaching can help you make a steady plan."
+  },
+  {
+   "area": "chicago",
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "published": "2026-11-29",
+   "intro": "Chicago news this week touched on AI in real estate, reading for kids and new apartments near transit. Each story points to a city that keeps building.",
+   "stories": [
+    {
+     "headline": "reAlpha Expands Real Estate Brokerage Footprint into Illinois and Ohio, Focusing on Chicago and Columbus Markets",
+     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/GlobeNewswire/8963994/realpha-expands-real-estate-brokerage-footprint-into-illinois-and-ohio-focusing-on-chicago-and-columbus-markets/",
+     "outlet": "The Globe and Mail",
+     "date": "2026-11-23",
+     "note": "An AI-driven real estate company choosing Chicago shows the tech reaching how people buy homes."
+    },
+    {
+     "headline": "White Sox Charities caps record-setting year with gift of reading",
+     "url": "https://www.mlb.com/app-firstpitch/redsox/news/white-sox-charities-donates-book-vending-machine-to-chicago-school",
+     "outlet": "MLB.com",
+     "date": "2026-11-25",
+     "note": "Giving the gift of reading is one of the best ways to help kids grow."
+    },
+    {
+     "headline": "Chicago developer planning 50 transit-oriented Lake View apartments",
+     "url": "https://chicago.suntimes.com/real-estate/2026/11/24/chicago-developer-jab-50-transit-oriented-lake-view-apartments",
+     "outlet": "Chicago Sun-Times",
+     "date": "2026-11-24",
+     "note": "New apartments near transit are part of how Lake View is adding homes."
+    }
+   ],
+   "takeaway": "Tech is changing how homes are bought and sold, and new housing near transit gives renters and buyers more choices. A love of reading, started young, still pays off for life. To keep learning a little every day, the free Daily Newsletter is a simple way to start."
+  },
+  {
+   "area": "chicago",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "published": "2026-12-06",
+   "intro": "Chicago was full of AI and entrepreneur news this week. Law students are building an AI startup, small businesses got a shot at airport space, and a local author won a book award.",
+   "stories": [
+    {
+     "headline": "University of Chicago Law School Launches Program Where Students Found an AI Startup",
+     "url": "https://www.law.com/legaltechnews/2026/12/03/university-of-chicago-law-school-launches-program-where-students-found-an-ai-startup-/",
+     "outlet": "Law.com",
+     "date": "2026-12-03",
+     "note": "Students learning to build a company while in school is a strong head start."
+    },
+    {
+     "headline": "Chicago Opens Bids for 26 O’Hare Concessions, Reserving 12 for Small Businesses",
+     "url": "https://chicagodefender.com/chicago-opens-bids-for-26-ohare-concessions-reserving-12-for-small-businesses/",
+     "outlet": "Chicago Defender",
+     "date": "2026-12-01",
+     "note": "Setting aside spots for small businesses at O'Hare opens a big door for local owners."
+    },
+    {
+     "headline": "Pulitzer Prize-winning author Daniel Kraus wins Chicago Review of Books Award for ‘Partially Devoured’",
+     "url": "https://chicago.suntimes.com/books/2026/12/03/pulitzer-prize-winning-author-daniel-kraus-wins-chicago-review-of-books-award-for-partially-devoured",
+     "outlet": "Chicago Sun-Times",
+     "date": "2026-12-03",
+     "note": "An award for a local author celebrates the city's strong book scene."
+    }
+   ],
+   "takeaway": "Chicago is making room for new builders, whether they are students, AI founders or small business owners. Opportunities like these reward people who are ready when the door opens. If you want to see where you stand today, take the free assessment."
+  },
+  {
+   "area": "chicago",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-13",
+   "intro": "Food entrepreneurs, quantum startups and good books led Chicago news this week. It was a week of growth for local makers and readers alike.",
+   "stories": [
+    {
+     "headline": "FoodLab Chicago to Expand Citywide, Opening Doors for More Local Food Entrepreneurs",
+     "url": "https://chicagodefender.com/foodlab-chicago-to-expand-citywide-opening-doors-for-more-local-food-entrepreneurs/",
+     "outlet": "Chicago Defender",
+     "date": "2026-12-12",
+     "note": "Expanding support for food entrepreneurs helps more local ideas become real businesses."
+    },
+    {
+     "headline": "Alchemist Chicago Announces Seven Quantum Startups for Duality’s Sixth Cohort",
+     "url": "https://polsky.uchicago.edu/2026/12/08/alchemist-chicago-announces-seven-quantum-startups-for-dualitys-sixth-cohort/",
+     "outlet": "Polsky Center for Entrepreneurship and Innovation",
+     "date": "2026-12-08",
+     "note": "New startups joining an accelerator cohort show Chicago's tech scene is growing."
+    },
+    {
+     "headline": "Portillo's announces opening date for new kind of store on Mag Mile: See inside",
+     "url": "https://www.msn.com/en-us/money/general/portillo-s-announces-opening-date-for-new-kind-of-store-on-mag-mile-see-inside/ar-AA2jiNnO",
+     "outlet": "NBC 5 Chicago",
+     "date": "2026-12-10",
+     "note": "A hometown brand trying a new kind of store shows how even known names keep experimenting."
+    },
+    {
+     "headline": "Want to end 2026 with a good book? Enjoy these recommendations from UChicago Library staff",
+     "url": "https://news.uchicago.edu/story/want-end-2026-good-book-enjoy-these-recommendations-uchicago-library-staff",
+     "outlet": "University of Chicago News",
+     "date": "2026-12-10",
+     "note": "Library staff picks are an easy way to find your next good read before the year ends."
+    }
+   ],
+   "takeaway": "Growth looks different for everyone: a first food stall, a new startup or one more good book. The common thread is people taking the next step. For a short daily nudge to keep going, try the free Daily Newsletter."
+  },
+  {
+   "area": "chicago",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "Housing was a big story in Chicago this week, with home prices up and sellers in a strong spot. A startup idea for empty offices and a new grocery store coming to Jefferson Park rounded out the week.",
+   "stories": [
+    {
+     "headline": "Chicago home prices jump 11% as November inventory drops nearly 20%",
+     "url": "https://chicagoagentmagazine.com/2026/12/18/chicago-home-prices-jump-11-as-november-inventory-drops-nearly-20/",
+     "outlet": "Chicago Agent Magazine",
+     "date": "2026-12-18",
+     "note": "Rising prices and fewer listings matter to anyone buying or selling in the city."
+    },
+    {
+     "headline": "Why the Hottest Market for Home Sellers Right Now Is Chicago",
+     "url": "https://www.msn.com/en-us/news/other/why-the-hottest-market-for-home-sellers-right-now-is-chicago/ar-AA2jS3eY",
+     "outlet": "WSJ",
+     "date": "2026-12-18",
+     "note": "National attention on Chicago sellers shows how competitive the local market is right now."
+    },
+    {
+     "headline": "This Chicago Startup Wants to Turn Empty Offices Into Urban Farms",
+     "url": "https://www.msn.com/en-us/money/general/this-chicago-startup-wants-to-turn-empty-offices-into-urban-farms/ar-AA2k3xxK",
+     "outlet": "Inc.com",
+     "date": "2026-12-20",
+     "note": "Turning empty offices into farms is a creative way to put unused space to work."
+    },
+    {
+     "headline": "Chicago’s 1st Sprouts Farmers Market Opening Next Year In Jefferson Park",
+     "url": "https://blockclubchicago.org/2026/12/16/chicagos-1st-sprouts-farmers-market-opening-next-year-in-jefferson-park/",
+     "outlet": "Block Club Chicago",
+     "date": "2026-12-16",
+     "note": "A new grocery store coming to a neighborhood is welcome news for residents."
+    }
+   ],
+   "takeaway": "If you are buying in Chicago right now, preparation matters more than ever, and sellers have a real opportunity. Creative ideas like urban farms show there is still room to build something new. If you are planning a move, real estate coaching for buyers and sellers can help you get ready."
+  },
+  {
+   "area": "houston",
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "published": "2026-11-29",
+   "intro": "Houston's week mixed new tech, new businesses and a good stack of books. Here are the stories worth a second look.",
+   "stories": [
+    {
+     "headline": "Clear Lake company brings A.I. hologram tech to Houston airport, hospitals",
+     "url": "https://www.msn.com/en-us/news/other/clear-lake-company-brings-ai-hologram-tech-to-houston-airport-hospitals/ar-AA2iazN3",
+     "outlet": "FOX 26 Houston",
+     "date": "2026-11-24",
+     "note": "Local companies are putting new AI tools to work in places people visit every day."
+    },
+    {
+     "headline": "From refugees to entrepreneurs: Afghan businesses take root in Houston",
+     "url": "https://www.marketplace.org/story/2026/11/24/afghans-go-from-refugees-to-entreprenuers-in-houston",
+     "outlet": "Marketplace.org",
+     "date": "2026-11-24",
+     "note": "It is a reminder that a new start can grow into a business that serves a whole community."
+    },
+    {
+     "headline": "Chris Shepherd recommends 4 new books that will make Houston cooks smarter",
+     "url": "https://www.msn.com/en-us/food-and-drink/recipes/chris-shepherd-recommends-4-new-books-that-will-make-houston-cooks-smarter/ar-AA2idZEc",
+     "outlet": "CultureMap Houston",
+     "date": "2026-11-25",
+     "note": "Good books keep curious cooks learning, whether in a home kitchen or a restaurant."
+    },
+    {
+     "headline": "French chef's bakery and cafe opens first U.S. location in Houston",
+     "url": "https://www.msn.com/en-us/food-and-drink/world-cuisines/french-chef-s-bakery-and-cafe-opens-first-us-location-in-houston/ar-AA2i4pJI",
+     "outlet": "CultureMap Houston",
+     "date": "2026-11-23",
+     "note": "A first U.S. location choosing Houston says something about how the city is seen."
+    }
+   ],
+   "takeaway": "Every one of these stories starts with someone willing to try something new in Houston. If you are building a business or a career, that same step is open to you. The free Daily Newsletter is an easy way to keep learning a little each day."
+  },
+  {
+   "area": "houston",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "published": "2026-12-06",
+   "intro": "This week in Houston brought a business plan contest, fresh plans for the East End and a list of new places to shop. Here is the short list.",
+   "stories": [
+    {
+     "headline": "Houston’s Next Big Business Starts Here: Houston City College’s 2027 Business Plan Competition Opens January 4",
+     "url": "https://stylemagazine.com/news/2026/dec/01/houstons-next-big-business-starts-here-houston-city-colleges-2027-business-plan-competition-opens-january-4/",
+     "outlet": "Houston Style Magazine",
+     "date": "2026-12-01",
+     "note": "Anyone with a business idea now has a clear date to start working toward."
+    },
+    {
+     "headline": "Exclusive: Houston’s East End wants to reinvent a forgotten rail corridor",
+     "url": "https://www.msn.com/en-us/news/other/exclusive-houstons-east-end-wants-to-turn-a-forgotten-rail-corridor-into-a-destination/ar-AA2iMhYF",
+     "outlet": "Houston Chronicle",
+     "date": "2026-12-03",
+     "note": "Neighborhood plans like this can shape where people want to live and work next."
+    },
+    {
+     "headline": "Where to shop in Houston right now: 13 delightful drops for December",
+     "url": "https://www.msn.com/en-us/lifestyle/other/where-to-shop-in-houston-right-now-13-delightful-drops-for-december/ar-AA2iEmyX",
+     "outlet": "CultureMap Houston",
+     "date": "2026-12-01",
+     "note": "Local shops and makers get a spotlight during the busiest shopping month of the year."
+    }
+   ],
+   "takeaway": "Ideas, shops and neighborhood plans all start small and grow with steady effort. Pick one idea of your own and give it a little time this week. If you want a clear picture of where to begin, the free assessment can help."
+  },
+  {
+   "area": "houston",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-13",
+   "intro": "Houston saw new money for AI education, a coffee shop with a big first step, and a busy week for home sales. Here is what stood out.",
+   "stories": [
+    {
+     "headline": "HPE Invests $10M to Advance AI Education and Research at the University of Houston",
+     "url": "https://www.uh.edu/news-events/stories/2026/december/12092026-hpe-ai-investment.php",
+     "outlet": "University of Houston",
+     "date": "2026-12-09",
+     "note": "Investment in AI learning helps prepare local students for the jobs ahead."
+    },
+    {
+     "headline": "Award-winning Canadian coffee shop opens first U.S. location in EaDo",
+     "url": "https://www.msn.com/en-us/food-and-drink/beverages/award-winning-canadian-coffee-shop-opens-first-us-location-in-eado/ar-AA2jdtOJ",
+     "outlet": "CultureMap Houston",
+     "date": "2026-12-09",
+     "note": "A brand choosing EaDo for its first U.S. shop is a vote of confidence in the neighborhood."
+    },
+    {
+     "headline": "Houston home sales receive unexpected boost in first week of December",
+     "url": "https://houstonagentmagazine.com/2026/12/11/har-weekly-activity-snapshot-week-49-2026/",
+     "outlet": "Houston Agent Magazine",
+     "date": "2026-12-11",
+     "note": "Early December activity gives buyers and sellers something to watch going into the new year."
+    },
+    {
+     "headline": "Reputation for flooding, rising costs aren't keeping people from buying Houston homes",
+     "url": "https://www.bizjournals.com/houston/news/2026/12/07/houston-flooding-reputation-home-sales.html",
+     "outlet": "The Business Journals",
+     "date": "2026-12-07",
+     "note": "Buyers are still choosing Houston, which shows how much people value living here."
+    }
+   ],
+   "takeaway": "Learning new skills and making smart moves on a home both take good information. If you are thinking about buying or selling in Houston, it helps to talk it through before you act. Real estate coaching for buyers and sellers is one simple place to start."
+  },
+  {
+   "area": "houston",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "Houston closed out the week with big news in manufacturing, a local entrepreneur helping families, and a hopeful note for homebuyers. Here are the picks.",
+   "stories": [
+    {
+     "headline": "This Houston startup wants to bring shipbuilding back to the U.S.",
+     "url": "https://www.msn.com/en-us/money/general/this-houston-startup-wants-to-bring-shipbuilding-back-to-the-us/ar-AA2jVrUv",
+     "outlet": "Fast Company",
+     "date": "2026-12-18",
+     "note": "Startups like this show how Houston keeps building new kinds of industry."
+    },
+    {
+     "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
+     "url": "https://www.msn.com/en-us/news/other/apple-starts-shipping-first-us-made-mac-minis-from-houston/vi-AA2jBZ90",
+     "outlet": "CNBC",
+     "date": "2026-12-15",
+     "note": "Tech made in Houston is now heading out to customers."
+    },
+    {
+     "headline": "Houston homebuyers could get a break in 2027",
+     "url": "https://www.msn.com/en-us/news/other/houston-homebuyers-could-get-a-break-in-2027/ar-AA2jvW3a",
+     "outlet": "Axios",
+     "date": "2026-12-14",
+     "note": "Buyers who have been waiting may want to keep an eye on the year ahead."
+    },
+    {
+     "headline": "Houston entrepreneur giving away money to help families pay electric bills, hosting free gas giveaway",
+     "url": "https://www.click2houston.com/news/local/2026/12/18/houston-entrepreneur-giving-away-money-to-help-families-pay-electric-bills-hosting-free-gas-giveaway/",
+     "outlet": "Click2Houston",
+     "date": "2026-12-18",
+     "note": "Success means more when it is shared with neighbors, especially at the holidays."
+    }
+   ],
+   "takeaway": "Big companies and local entrepreneurs both shaped this week in Houston. Whatever you are building, it helps to plan ahead and look for ways to help others along the way. The free Daily Newsletter offers short, useful ideas to carry into the new year."
+  },
+  {
+   "area": "phoenix",
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "published": "2026-11-29",
+   "intro": "Phoenix kicked off the holiday season with a big local market, news for renters and new tech projects. Here is what to know.",
+   "stories": [
+    {
+     "headline": "Phoenix Flea celebrates Small Business Saturday with 100+ local vendors",
+     "url": "https://www.yahoo.com/lifestyle/articles/phoenix-flea-celebrates-small-business-032237960.html",
+     "outlet": "FOX 10 Phoenix",
+     "date": "2026-11-28",
+     "note": "Small Business Saturday events give local vendors a real chance to be seen."
+    },
+    {
+     "headline": "Metro Phoenix renters have the upper hand. Here’s why",
+     "url": "https://www.sanluisobispo.com/news/nation-world/national/article318210820.html",
+     "outlet": "azcentral.com and The Arizona Republic",
+     "date": "2026-11-23",
+     "note": "Renters who know their position can make better choices about where to live."
+    },
+    {
+     "headline": "Three data center projects planned around Phoenix, Arizona",
+     "url": "https://www.datacenterdynamics.com/en/news/three-data-center-projects-planned-around-phoenix-arizona/",
+     "outlet": "Data Center Dynamics",
+     "date": "2026-11-25",
+     "note": "New tech projects show how the Valley keeps growing as a place for the digital economy."
+    }
+   ],
+   "takeaway": "Small businesses, renters and tech builders all had news this week in Phoenix. Knowing where you stand helps you make your next move with confidence. If you want a quick look at your own strengths, try the free assessment."
+  },
+  {
+   "area": "phoenix",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "published": "2026-12-06",
+   "intro": "This week Phoenix talked about home prices, AI in the classroom and a shop using new tools. The local library also asked for ideas.",
+   "stories": [
+    {
+     "headline": "Will Phoenix homes get more affordable in 2027? Here’s what Zillow says",
+     "url": "https://www.msn.com/en-us/news/other/will-phoenix-homes-get-more-affordable-in-2027-here-s-what-zillow-says/ar-AA2iOXye",
+     "outlet": "AZ Family",
+     "date": "2026-12-03",
+     "note": "A look ahead at prices helps families plan their next step on housing."
+    },
+    {
+     "headline": "Navigating AI in Tempe high school classrooms",
+     "url": "https://www.msn.com/en-us/money/general/navigating-ai-in-tempe-high-school-classrooms/vi-AA2iZLeH",
+     "outlet": "FOX 10 Phoenix",
+     "date": "2026-12-06",
+     "note": "Students and teachers are learning how to use AI in thoughtful ways."
+    },
+    {
+     "headline": "Classic car shop owner shifts strategy as ASU-linked firm introduces automation to restorations",
+     "url": "https://www.bizjournals.com/phoenix/news/2026/11/30/main-machine-ai-automate-car-restoration.html",
+     "outlet": "The Business Journals",
+     "date": "2026-11-30",
+     "note": "A longtime craft is finding new ways to work with help from automation."
+    },
+    {
+     "headline": "Manzanita Library Seeks Community Input in Phoenix",
+     "url": "https://www.signalsaz.com/articles/manzanita-library-seeks-community-input-in-phoenix/",
+     "outlet": "Signals AZ",
+     "date": "2026-12-04",
+     "note": "Residents have a chance to shape what their neighborhood library offers."
+    }
+   ],
+   "takeaway": "From classrooms to car shops, people across Phoenix are learning to work with new tools. Staying curious is one of the best habits for any career. The free Daily Newsletter is a simple way to keep that habit going."
+  },
+  {
+   "area": "phoenix",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-13",
+   "intro": "Phoenix had a creative week with a new art gallery and a library mural contest. Local businesses came together and home sales news gave buyers context.",
+   "stories": [
+    {
+     "headline": "A new Phoenix gallery opens with an homage to well-known Arizona artist Ed Mell",
+     "url": "https://www.kjzz.org/the-show/2026-12-08/a-new-phoenix-gallery-opens-with-an-homage-to-well-known-arizona-artist-ed-mell",
+     "outlet": "KJZZ",
+     "date": "2026-12-08",
+     "note": "New galleries give local artists and visitors one more place to connect."
+    },
+    {
+     "headline": "Phoenix Cholla Library mural competition enters final days",
+     "url": "https://www.yourvalley.net/phoenix-independent/stories/phoenix-cholla-library-mural-competition-enters-final-days,747863",
+     "outlet": "www.yourvalley.net",
+     "date": "2026-12-09",
+     "note": "Library projects like this invite the community to leave its mark."
+    },
+    {
+     "headline": "Maryvale businesses team up for holiday toy drive",
+     "url": "https://www.msn.com/en-us/money/general/maryvale-businesses-team-up-for-holiday-toy-drive/vi-AA2j0kxS",
+     "outlet": "FOX 10 Phoenix",
+     "date": "2026-12-07",
+     "note": "Local businesses working together can make a real difference at the holidays."
+    },
+    {
+     "headline": "Arizona home sales are near record lows, but faring better than many large U.S. metro areas",
+     "url": "https://www.abc15.com/news/local-news/arizona-home-sales-are-near-record-lows-but-faring-better-than-many-large-u-s-metro-areas",
+     "outlet": "ABC15 Arizona",
+     "date": "2026-12-11",
+     "note": "Seeing how Arizona compares with other big metros helps buyers read the market."
+    }
+   ],
+   "takeaway": "Art, teamwork and a clear view of the housing market all showed up in Phoenix this week. If a home move is on your mind for 2027, start with good questions and solid advice. Real estate coaching for buyers and sellers can help you sort out your options."
+  },
+  {
+   "area": "phoenix",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "Phoenix rounded out the week with library fun, a local menswear shop and news for startups and homebuyers. Here are the highlights.",
+   "stories": [
+    {
+     "headline": "Phoenix's Ironwood Library hosts a jigsaw puzzle swap this month",
+     "url": "https://www.yourvalley.net/phoenix-independent/stories/phoenixs-ironwood-library-hosts-a-jigsaw-puzzle-swap-this-month,750521",
+     "outlet": "www.yourvalley.net",
+     "date": "2026-12-17",
+     "note": "Simple library events bring neighbors together and keep minds busy."
+    },
+    {
+     "headline": "Phoenix-based AI company founder joins Arizona workforce committee",
+     "url": "https://www.yourvalley.net/phoenix-independent/stories/founder-of-phoenix-based-ai-company-wise-roots-joins-arizona-workforce-committee,749781",
+     "outlet": "www.yourvalley.net",
+     "date": "2026-12-15",
+     "note": "Local tech founders are adding their voice to how Arizona prepares its workforce."
+    },
+    {
+     "headline": "Dress like yourself: Inside Herschede’s Phoenix menswear shop",
+     "url": "https://www.azfamily.com/2026/12/16/dress-like-yourself-inside-herschedes-phoenix-menswear-shop/",
+     "outlet": "AZ Family",
+     "date": "2026-12-16",
+     "note": "A local shop built around personal style shows how small businesses stand out."
+    },
+    {
+     "headline": "Buying a home in Phoenix in 2027? Why buyers have the edge despite high rates",
+     "url": "https://www.phoenixnewtimes.com/news/buying-a-home-in-phoenix-in-2027-why-buyers-have-the-edge-despite-high-rates-40724073/",
+     "outlet": "Phoenix New Times",
+     "date": "2026-12-15",
+     "note": "Buyers looking at 2027 may have more room to negotiate than they expect."
+    },
+    {
+     "headline": "Tech industry veterans launching $10 million fund for early-stage startups",
+     "url": "https://www.bizjournals.com/phoenix/news/2026/12/16/founders-launch-fund.html",
+     "outlet": "The Business Journals",
+     "date": "2026-12-16",
+     "note": "New funding sources can help early ideas in the Valley get off the ground."
+    }
+   ],
+   "takeaway": "This week showed many ways to grow in Phoenix, from a puzzle swap to a new startup fund. Small steps add up, whether you are building a business or planning a home purchase. The free assessment is a good place to see where to focus next."
+  },
+  {
+   "area": "philadelphia",
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "published": "2026-11-29",
+   "intro": "Philadelphia spent the week shopping local, reading up and watching the housing market. Here are the stories worth your time.",
+   "stories": [
+    {
+     "headline": "More than books, Philly's libraries become lifelines in many city neighborhoods",
+     "url": "https://www.phillytrib.com/news/local_news/more-than-books-phillys-libraries-become-lifelines-in-many-city-neighborhoods/article_11323332-1f96-4d70-86c1-bc6dd00aa9c5.html",
+     "outlet": "The Philadelphia Tribune",
+     "date": "2026-11-25",
+     "note": "Libraries keep showing up for neighbors in ways that go well beyond the shelves."
+    },
+    {
+     "headline": "As Center City’s retail market rebounds, boosters try to sell Philadelphia to national chains",
+     "url": "https://whyy.org/articles/center-city-retail-market/",
+     "outlet": "WHYY",
+     "date": "2026-11-25",
+     "note": "A stronger Center City gives local shops and new businesses more room to grow."
+    },
+    {
+     "headline": "Philadelphia Holiday Markets 2026: Where to Shop Local This Season",
+     "url": "https://southphillyreview.com/2026/11/27/philadelphia-holiday-markets/",
+     "outlet": "South Philly Review",
+     "date": "2026-11-27",
+     "note": "Holiday markets are a great way to support makers and small businesses close to home."
+    },
+    {
+     "headline": "Top 10 home sales in Greater Philadelphia for Thanksgiving week",
+     "url": "https://www.bizjournals.com/philadelphia/news/2026/11/26/top-home-sales-greater-philadelphia-thanksgiving.html",
+     "outlet": "The Business Journals",
+     "date": "2026-11-26",
+     "note": "Weekly sales lists give a quick view of what is moving in the region."
+    }
+   ],
+   "takeaway": "Local libraries, shops and markets all had a good week in Philadelphia. Supporting the places around you is one way to build the community you want. For a little daily inspiration, sign up for the free Daily Newsletter."
+  },
+  {
+   "area": "philadelphia",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-13",
+   "intro": "Philadelphia celebrated its tech community, cheered a growing robotics startup and welcomed new bagel shops. Readers also got a new book and a look at the 2027 housing market.",
+   "stories": [
+    {
+     "headline": "The votes are in: Find out Philly’s 2026 Technical.ly Awards winners",
+     "url": "https://technical.ly/entrepreneurship/technically-awards-winners-2026-philadelphia/",
+     "outlet": "Technical.ly",
+     "date": "2026-12-07",
+     "note": "Awards like these shine a light on the people building Philly's tech scene."
+    },
+    {
+     "headline": "Philadelphia robotics startup Burro raises $30M Series C to bring manufacturing closer to home",
+     "url": "https://technical.ly/entrepreneurship/burro-raises-30m-series-c-aston-pennsylvania-manufacturing-plant/",
+     "outlet": "Technical.ly",
+     "date": "2026-12-08",
+     "note": "A big funding round for a local startup is good news for the region's makers."
+    },
+    {
+     "headline": "Schmear Bagel opening South Philly bakery and dual-brand Manayunk shop",
+     "url": "https://www.bizjournals.com/philadelphia/news/2026/12/10/schmear-bagel-parlor-grays-ferry-bakery-manayunk.html",
+     "outlet": "The Business Journals",
+     "date": "2026-12-10",
+     "note": "New shops in South Philly and Manayunk show local food businesses are growing."
+    },
+    {
+     "headline": "New book details how North Philly shaped Dawn Staley’s path to basketball greatness",
+     "url": "https://www.inquirer.com/college-sports/dawn-staley-philly-hoops-book-excerpt-mike-jensen-20261213.html",
+     "outlet": "Inquirer.com",
+     "date": "2026-12-13",
+     "note": "Stories of how a neighborhood shapes a person can inspire anyone chasing a goal."
+    },
+    {
+     "headline": "2027 housing market predictions",
+     "url": "https://www.inquirer.com/real-estate/housing-market-predictions-2027-economists-gingerbread-house-workshop-designphiladelphia-20261210.html",
+     "outlet": "Inquirer.com",
+     "date": "2026-12-10",
+     "note": "Predictions for the year ahead help buyers and sellers plan with a clearer view."
+    }
+   ],
+   "takeaway": "Builders, bakers and authors all gave Philadelphia something to talk about this week. Whatever your goal, it helps to learn from people who started where you are. If a home purchase or sale is part of your 2027 plan, real estate coaching can help you get ready."
+  },
+  {
+   "area": "philadelphia",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "Philadelphia launched a new app for housing help, welcomed a new book on Philly hoops and got ready for a big Free Library event. Here are the picks.",
+   "stories": [
+    {
+     "headline": "Philadelphia launches app to connect residents with housing, financial resources",
+     "url": "https://statescoop.com/philadelphia-launches-app-to-connect-residents-with-housing-financial-resources/",
+     "outlet": "StateScoop",
+     "date": "2026-12-17",
+     "note": "Making resources easier to find can help residents take the next step on housing."
+    },
+    {
+     "headline": "Mike Jensen Discusses Philly Hoops in His New Book",
+     "url": "https://mainlinetoday.com/life-style/mike-jensen-philly-hoops/",
+     "outlet": "Main Line Today",
+     "date": "2026-12-15",
+     "note": "A local writer is sharing the story of Philly basketball in a new book."
+    },
+    {
+     "headline": "Talk show host and Temple grad Tamron Hall to appear at Free Library event",
+     "url": "https://www.phillyvoice.com/tamron-hall-philadelphia-free-library-book-tour-2027/",
+     "outlet": "PhillyVoice",
+     "date": "2026-12-16",
+     "note": "Author events at the Free Library bring readers face to face with voices they admire."
+    }
+   ],
+   "takeaway": "Help with housing, local sports history and a love of reading all came together in Philadelphia this week. Growth often starts with one good resource or one good story. The free Daily Newsletter is an easy way to keep both coming."
+  },
+  {
+   "area": "san-antonio",
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "published": "2026-11-29",
+   "intro": "San Antonio started the holiday season with AI research news, two pushes to shop small, and a look at the apartment market. It was a week about local people building things, from labs to storefronts.",
+   "stories": [
+    {
+     "headline": "CPRIT funding fuels AI-powered cancer discovery at UT San Antonio Health Science Center",
+     "url": "https://www.eurekalert.org/news-releases/1153118",
+     "outlet": "UT Health San Antonio",
+     "date": "2026-11-23",
+     "note": "AI is being put to work on hard health questions right here in the city."
+    },
+    {
+     "headline": "San Antonio creator launches campaign to spotlight and support small businesses",
+     "url": "https://www.ksat.com/news/local/2026/11/28/san-antonio-creator-launches-campaign-to-spotlight-and-support-small-businesses/",
+     "outlet": "KSAT",
+     "date": "2026-11-27",
+     "note": "One local creator is using their platform to send customers to small shops."
+    },
+    {
+     "headline": "City program lets San Antonio shoppers win prizes for supporting small businesses",
+     "url": "https://www.sacurrent.com/news/san-antonio-news/city-program-lets-san-antonio-shoppers-win-prizes-for-supporting-small-businesses/",
+     "outlet": "San Antonio Current",
+     "date": "2026-11-23",
+     "note": "The city is giving shoppers a fun reason to spend locally this season."
+    },
+    {
+     "headline": "San Antonio ranks No. 6 for new apartments in 2026 despite slowdown",
+     "url": "https://www.msn.com/en-us/news/other/san-antonio-ranks-no-6-for-new-apartments-in-2026-despite-slowdown/ar-AA2ipMIy",
+     "outlet": "San Antonio Express-News",
+     "date": "2026-11-28",
+     "note": "New apartment supply matters for renters weighing their next move."
+    }
+   ],
+   "takeaway": "If you run a small business, the shop-local energy this season is real, so make it easy for neighbors to find you. If you rent, a busy apartment market can give you room to compare. Want a short, useful read each morning? The free Daily Newsletter is a good place to start."
+  },
+  {
+   "area": "san-antonio",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "published": "2026-12-06",
+   "intro": "This week brought good news for San Antonio writers, a fresh look at how long homes sit on the market, and a call for business award nominations. Books and local business led the way.",
+   "stories": [
+    {
+     "headline": "San Antonio publisher signs 3 area authors for new books",
+     "url": "https://www.msn.com/en-us/entertainment/general/san-antonio-publisher-signs-three-area-authors-for-new-books/ar-AA2iIbDI",
+     "outlet": "Axios",
+     "date": "2026-12-02",
+     "note": "Local authors getting signed is a win for the whole city's book scene."
+    },
+    {
+     "headline": "San Antonio military family releases first children's book starring beloved cat",
+     "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/san-antonio-military-family-releases-165850673.html",
+     "outlet": "kens5.com",
+     "date": "2026-12-01",
+     "note": "A family project turned into a first book, which is a story worth cheering."
+    },
+    {
+     "headline": "San Antonio Homes Are Spending More Time on the Market",
+     "url": "https://www.realtor.com/news/local/san-antonio-tx/real-estate-market-san-antonio-tx-november-2026/",
+     "outlet": "Realtor.com",
+     "date": "2026-12-04",
+     "note": "More time on the market can change how buyers and sellers plan."
+    },
+    {
+     "headline": "Recognizing excellence: San Antonio Business Journal opens nominations for Business of the Year awards",
+     "url": "https://www.bizjournals.com/sanantonio/news/2026/11/30/nominate-sabj-business-of-the-year-awards.html",
+     "outlet": "The Business Journals",
+     "date": "2026-11-30",
+     "note": "Award nominations are a chance to spotlight a business you believe in."
+    }
+   ],
+   "takeaway": "Every one of these stories started with someone deciding to put their work out there. If you have a book, a business, or a home sale in mind, start with one small step this week. Not sure where you stand? The free assessment can help you see your next move."
+  },
+  {
+   "area": "san-antonio",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-13",
+   "intro": "San Antonio celebrated a beloved library, invited young poets to share their work, and packed a coliseum with entrepreneurs. Housing and early-career jobs rounded out the week.",
+   "stories": [
+    {
+     "headline": "Landa Branch Library celebrates 80 years with family event",
+     "url": "https://www.msn.com/en-us/news/other/landa-branch-library-celebrates-80-years-with-family-event/ar-AA2jqlvj",
+     "outlet": "WOAI",
+     "date": "2026-12-12",
+     "note": "A library reaching 80 years shows how much a neighborhood values reading."
+    },
+    {
+     "headline": "Young Pegasus Anthology seeking poets for 100th anniversary in San Antonio",
+     "url": "https://www.kens5.com/article/news/community/young-pegasus-anthology-poetry-competition-san-antonio-centennial/273-34c7dc32-b3a6-46f2-8f6a-bf9bc7835bc6",
+     "outlet": "kens5.com",
+     "date": "2026-12-08",
+     "note": "Young writers have a real stage to share their poems."
+    },
+    {
+     "headline": "4,000-plus entrepreneurs pack Freeman Coliseum for 26th Bexar County conference",
+     "url": "https://www.msn.com/en-us/news/other/4000-plus-entrepreneurs-pack-freeman-coliseum-for-26th-bexar-county-conference/ar-AA2jdPFl",
+     "outlet": "KABB",
+     "date": "2026-12-09",
+     "note": "A crowd that size shows how many people here are building something of their own."
+    },
+    {
+     "headline": "Opinion: San Antonio can't afford to stop hiring beginners",
+     "url": "https://www.expressnews.com/opinion/commentary/article/build-economy-create-opportunity-experience-22576637.php",
+     "outlet": "San Antonio Express-News",
+     "date": "2026-12-13",
+     "note": "This piece makes the case for giving beginners a first shot at work."
+    },
+    {
+     "headline": "New 336-unit complex targets San Antonio's affordable housing gap",
+     "url": "https://www.msn.com/en-us/news/other/new-336-unit-complex-targets-san-antonio-s-affordable-housing-gap/ar-AA2jindf",
+     "outlet": "CultureMap San Antonio",
+     "date": "2026-12-10",
+     "note": "New units aimed at affordability matter for families looking for a place to live."
+    }
+   ],
+   "takeaway": "Growth often starts small: a first poem, a first job, a first booth at a conference. Whatever stage you are at, show up and keep learning. The free Daily Newsletter can keep that momentum going each morning."
+  },
+  {
+   "area": "san-antonio",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "A local author's new book, a question about AI and home buying, and fresh numbers on small business lending shaped the week in San Antonio. A new local shop opening added a happy note.",
+   "stories": [
+    {
+     "headline": "San Antonio author's new book explores family, heritage",
+     "url": "https://www.msn.com/en-us/news/other/san-antonio-authors-new-book-explores-family-heritage/ar-AA2jGRcg",
+     "outlet": "Axios",
+     "date": "2026-12-16",
+     "note": "A new book about family and heritage is a nice gift idea from a local voice."
+    },
+    {
+     "headline": "POLL: How comfortable are you using AI to help buy a home?",
+     "url": "https://foxsanantonio.com/news/local/poll-how-comfortable-are-you-using-ai-to-help-buy-a-home",
+     "outlet": "WOAI",
+     "date": "2026-12-19",
+     "note": "This poll asks how people feel about using AI when they shop for a home."
+    },
+    {
+     "headline": "Restaurants and food businesses claim 27% of San Antonio SBA lending in third quarter",
+     "url": "https://www.bizjournals.com/sanantonio/research/lists/2026/sba-loan-approvals-q3.html",
+     "outlet": "The Business Journals",
+     "date": "2026-12-18",
+     "note": "It shows where small business lending is going in the city."
+    },
+    {
+     "headline": "Local Entrepreneur Recently Opened New Pet Supplies Plus Location in San Antonio-Park North",
+     "url": "https://finance.yahoo.com/small-business/articles/local-entrepreneur-recently-opened-pet-165300922.html",
+     "outlet": "PR Newswire",
+     "date": "2026-12-18",
+     "note": "A local entrepreneur opening a new store is good news for the area."
+    }
+   ],
+   "takeaway": "Tools like AI can help with a home search, but a clear plan and good guidance still matter most. If you are thinking about buying or selling in the new year, real estate coaching can help you get ready."
+  },
+  {
+   "area": "san-diego",
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "published": "2026-11-29",
+   "intro": "San Diego had a local author talking about a new novel, a fresh read on home prices, and a full guide to shopping small. It was a warm start to the holiday season.",
+   "stories": [
+    {
+     "headline": "Ally Bloom discusses upcoming novel “Lost in London” | Read All About It!",
+     "url": "https://www.yahoo.com/entertainment/articles/ally-bloom-discusses-upcoming-novel-200802101.html",
+     "outlet": "FOX 5 San Diego & KUSI News",
+     "date": "2026-11-27",
+     "note": "A new novel is a good reason to support local writers this season."
+    },
+    {
+     "headline": "San Diego home prices rising faster than much of the U.S.",
+     "url": "https://www.msn.com/en-us/money/real-estate/san-diego-home-prices-rising-faster-than-much-of-the-us/ar-AA2i9WLD",
+     "outlet": "San Diego Union-Tribune",
+     "date": "2026-11-24",
+     "note": "Rising prices matter for anyone planning a move here."
+    },
+    {
+     "headline": "Think big, shop small: San Diego County guide to Small Business Saturday and Museum Store Sunday",
+     "url": "https://timesofsandiego.com/business/2026/11/26/san-diego-county-guide-small-business-saturday-museum-store-sunday/",
+     "outlet": "Times of San Diego",
+     "date": "2026-11-26",
+     "note": "This guide makes it easy to find and support local shops and museums."
+    }
+   ],
+   "takeaway": "Shopping small and reading local both keep money and ideas in the community. If you are watching home prices, stay informed and go at your own pace. The free Daily Newsletter is a simple way to keep learning each day."
+  },
+  {
+   "area": "san-diego",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "published": "2026-12-06",
+   "intro": "San Diego got a look at new Ocean Beach Library designs, an update on list prices, and a new coffee shop in Ramona. UC San Diego also shared an AI tool built to help fact-checkers.",
+   "stories": [
+    {
+     "headline": "City releases new Ocean Beach Library designs ahead of 2027 construction",
+     "url": "https://www.msn.com/en-us/news/other/city-releases-new-ocean-beach-library-designs-ahead-of-2027-construction/ar-AA2izGyX",
+     "outlet": "Times of San Diego",
+     "date": "2026-11-30",
+     "note": "New library designs are exciting news for Ocean Beach readers."
+    },
+    {
+     "headline": "San Diego List Prices Slip as Homes Spend More Time on the Market",
+     "url": "https://www.realtor.com/news/local/san-diego-ca/real-estate-market-san-diego-ca-november-2026/",
+     "outlet": "Realtor.com",
+     "date": "2026-12-04",
+     "note": "Softer list prices and longer market times can open doors for buyers."
+    },
+    {
+     "headline": "Manzanita Roasting Co. and Coffee House opens a shop in Ramona",
+     "url": "https://www.sandiegouniontribune.com/2026/12/04/manzanita-roasting-co-and-coffee-house-opens-a-shop-in-ramona/",
+     "outlet": "San Diego Union-Tribune",
+     "date": "2026-12-05",
+     "note": "A new local coffee shop is a small business win for Ramona."
+    },
+    {
+     "headline": "New AI-powered Tool Aims to Support Professional Fact-checkers",
+     "url": "https://www.newswise.com/articles/new-ai-powered-tool-aims-to-support-professional-fact-checkers",
+     "outlet": "UC San Diego Today",
+     "date": "2026-12-02",
+     "note": "AI that helps people check facts is a useful kind of tech to watch."
+    }
+   ],
+   "takeaway": "A slower market can give buyers time to think and sellers a reason to plan well. Learning how to use new tools wisely helps in any career. If you want a clear picture of your own strengths, try the free assessment."
+  },
+  {
+   "area": "san-diego",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-13",
+   "intro": "AI showed up in two hopeful San Diego stories this week, from a new course for every major to smart glasses for veterans. A local children's book and a busy real estate market rounded it out.",
+   "stories": [
+    {
+     "headline": "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines",
+     "url": "https://today.ucsd.edu/story/ai-is-for-every-major-new-uc-san-diego-course-brings-artificial-intelligence-across-disciplines",
+     "outlet": "UC San Diego Today",
+     "date": "2026-12-08",
+     "note": "AI skills are being opened up to students in every field."
+    },
+    {
+     "headline": "AI glasses help sight-impaired San Diego vets experience the world around them",
+     "url": "https://www.kpbs.org/news/military/2026/12/08/ai-glasses-help-sight-impaired-san-diego-vets-experience-the-world-around-them",
+     "outlet": "KPBS",
+     "date": "2026-12-08",
+     "note": "Here, technology is helping veterans see the world around them."
+    },
+    {
+     "headline": "OB’s Jefferson Jay salutes season with sequel to ‘Hunt for Holiday Spirit’ children’s book",
+     "url": "https://www.msn.com/en-us/news/other/ob-s-jefferson-jay-salutes-season-with-sequel-to-hunt-for-holiday-spirit-children-s-book/ar-AA2j80rA",
+     "outlet": "Times of San Diego",
+     "date": "2026-12-08",
+     "note": "A neighborhood author is back with a sequel for young readers."
+    },
+    {
+     "headline": "San Diego is completing more real estate transactions than ever. Is this a turnaround?",
+     "url": "https://www.msn.com/en-us/money/real-estate/san-diego-is-completing-more-real-estate-transactions-than-ever-is-this-a-turnaround/ar-AA2jeaOR",
+     "outlet": "San Diego Union-Tribune",
+     "date": "2026-12-09",
+     "note": "More transactions could be a sign the market is moving again."
+    }
+   ],
+   "takeaway": "AI is becoming a tool for everyone, not just tech workers, and it is worth learning the basics now. If a home purchase is on your list, keep an eye on how the market moves. Real estate coaching can help buyers and sellers plan with confidence."
+  },
+  {
+   "area": "san-diego",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "San Diego booksellers shared their favorite reads of the year, and local researchers looked at AI in heart care. A home price outlook and a free tutoring program closed out the week.",
+   "stories": [
+    {
+     "headline": "San Diego booksellers share their favorite books of 2026",
+     "url": "https://www.kpbs.org/news/arts-culture/2026/12/16/san-diego-booksellers-share-their-favorite-books-of-2026",
+     "outlet": "KPBS",
+     "date": "2026-12-17",
+     "note": "Bookseller picks are a great way to find your next read."
+    },
+    {
+     "headline": "UC San Diego Health Leads Research for AI in Heart Failure Treatment",
+     "url": "https://www.newswise.com/articles/uc-san-diego-health-leads-research-for-ai-in-heart-failure-treatment",
+     "outlet": "UC San Diego Health",
+     "date": "2026-12-14",
+     "note": "AI research in heart care shows tech being used to help patients."
+    },
+    {
+     "headline": "San Diego home prices could dip in 2027 — just not by much",
+     "url": "https://www.msn.com/en-us/news/other/san-diego-home-prices-could-dip-in-2027-just-not-by-much/ar-AA2jwSN6",
+     "outlet": "Axios",
+     "date": "2026-12-14",
+     "note": "A small dip, if it comes, could matter for buyers planning ahead."
+    },
+    {
+     "headline": "Free San Diego tutoring program boosts student literacy, breaks cycle of poverty",
+     "url": "https://www.10news.com/lifestyle/exploring-san-diego/community/project-literacy/free-san-diego-tutoring-program-boosts-student-literacy-breaks-cycle-of-poverty",
+     "outlet": "10News.com",
+     "date": "2026-12-17",
+     "note": "Free tutoring that builds reading skills can change a young person's path."
+    }
+   ],
+   "takeaway": "Reading, learning, and planning ahead all add up over time. Pick one book or one goal for the new year and stick with it. The free Daily Newsletter can help you stay on track."
+  },
+  {
+   "area": "dallas",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "published": "2026-12-06",
+   "intro": "Dallas had a new local biography, a well-known chocolatier opening its first Texas shop, and a look at what AI means for jobs. A real estate firm deal rounded out the week.",
+   "stories": [
+    {
+     "headline": "Author Dave Lieber talks new Don Meredith biography",
+     "url": "https://www.msn.com/en-us/entertainment/general/author-dave-lieber-talks-new-don-meredith-biography/vi-AA2iOSTE",
+     "outlet": "FOX 4 News Dallas-Fort Worth",
+     "date": "2026-12-03",
+     "note": "A new biography gives local readers a fresh story to enjoy."
+    },
+    {
+     "headline": "La Maison du Chocolat opens its first Texas shop in Dallas",
+     "url": "https://www.msn.com/en-us/food-and-drink/desserts/la-maison-du-chocolat-opens-its-first-texas-shop-in-dallas/ar-AA2iOuHX",
+     "outlet": "CW33.com",
+     "date": "2026-12-03",
+     "note": "A first Texas shop shows Dallas is still a draw for new businesses."
+    },
+    {
+     "headline": "The AI Effect: Will Artificial Intelligence take your job?",
+     "url": "https://www.msn.com/en-us/money/general/the-ai-effect-will-artificial-intelligence-take-your-job/ar-AA2iysy2",
+     "outlet": "WFAA",
+     "date": "2026-11-30",
+     "note": "It asks a question many workers are thinking about."
+    },
+    {
+     "headline": "Partners Real Estate buys Dallas-based capital adviser",
+     "url": "https://www.bizjournals.com/houston/news/2026/12/01/partners-real-estate-acquires-legacy-25-capital.html",
+     "outlet": "The Business Journals",
+     "date": "2026-12-01",
+     "note": "Deals like this show the local real estate business is still active."
+    }
+   ],
+   "takeaway": "Change in the job market is a good reason to keep learning new skills. Businesses keep choosing Dallas, which can mean new chances for local workers and owners. Curious where your strengths fit? The free assessment is a good first step."
+  },
+  {
+   "area": "dallas",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-13",
+   "intro": "A Dallas native released a new coffee table book, the DFW housing market showed signs of slowing, and the city put a spotlight on health care AI. It was a mix of books, homes, and tech.",
+   "stories": [
+    {
+     "headline": "Dallas native Gray Malin captures winter wonders in new coffee table book ‘Snow’",
+     "url": "https://www.msn.com/en-us/entertainment/general/dallas-native-gray-malin-captures-winter-wonders-in-new-coffee-table-book-snow/ar-AA2ji4iH",
+     "outlet": "Dallas News",
+     "date": "2026-12-10",
+     "note": "A local artist's new book makes a nice holiday gift idea."
+    },
+    {
+     "headline": "DFW housing market slows as prices dip and homes sit longer, Realtor.com report shows",
+     "url": "https://www.msn.com/en-us/news/other/dfw-housing-market-slows-as-prices-dip-and-homes-sit-longer-realtorcom-report-shows/ar-AA2j2Hg3",
+     "outlet": "WFAA",
+     "date": "2026-12-07",
+     "note": "Lower prices and longer listings can give buyers more room to decide."
+    },
+    {
+     "headline": "Dallas investing big in health care AI",
+     "url": "https://www.msn.com/en-us/news/other/dallas-investing-big-in-health-care-ai/ar-AA2jbyjN",
+     "outlet": "Axios",
+     "date": "2026-12-09",
+     "note": "Health care AI is a growing field that could bring new opportunities."
+    }
+   ],
+   "takeaway": "A slower market can work in a buyer's favor if you are ready. New fields like health care AI can be worth learning about for your career. If you are thinking about a move, real estate coaching for buyers and sellers can help you plan."
+  },
+  {
+   "area": "dallas",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "Dallas readers got a new Article Club and libraries that are growing gardens. New children's books about emotions and a round of dining updates rounded out the week.",
+   "stories": [
+    {
+     "headline": "The News, Bird's Bookstore team up for new Article Club in Dallas",
+     "url": "https://www.yahoo.com/news/articles/news-birds-bookstore-team-article-133000668.html",
+     "outlet": "Dallas News",
+     "date": "2026-12-15",
+     "note": "A reading club is a simple way to meet people and keep learning."
+    },
+    {
+     "headline": "How Dallas libraries are growing green thumbs",
+     "url": "https://www.dallascitynews.net/how-dallas-libraries-are-growing-green-thumbs",
+     "outlet": "Dallas City News",
+     "date": "2026-12-17",
+     "note": "Libraries keep finding fresh ways to serve their neighbors."
+    },
+    {
+     "headline": "New Children's Books To Talk About Emotions | The Post",
+     "url": "https://www.fox4news.com/video/fmc-1x24rnl61quh4b0o",
+     "outlet": "FOX 4 News Dallas-Fort Worth",
+     "date": "2026-12-17",
+     "note": "Books that help kids talk about feelings support growth at home."
+    },
+    {
+     "headline": "Chicken tikka, tropical drinks: Check out 7 Dallas-Fort Worth dining updates",
+     "url": "https://communityimpact.com/allen/dining/chicken-tikka-tropical-drinks-check-out-7-dallas-fort-worth-dining-updates/",
+     "outlet": "Community Impact Newspaper",
+     "date": "2026-12-18",
+     "note": "New dining spots show local food businesses are busy."
+    }
+   ],
+   "takeaway": "Small habits like joining a club or reading with your kids can make a real difference. Local food businesses keep opening, which is a good sign for owners and fans alike. The free Daily Newsletter is an easy way to keep growing each day."
+  },
+  {
+   "area": "jacksonville",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "published": "2026-12-13",
+   "intro": "Jacksonville students explored AI for their future careers, and a new spot opened downtown. The city also moved to speed up business permits and looked at a surprise cost for homebuyers.",
+   "stories": [
+    {
+     "headline": "Jacksonville students explore AI for their future careers",
+     "url": "https://www.news4jax.com/video/tech/2026/12/11/jacksonville-students-explore-ai-for-their-future-careers/",
+     "outlet": "News4JAX",
+     "date": "2026-12-11",
+     "note": "Getting students comfortable with AI early helps them plan their careers."
+    },
+    {
+     "headline": "Kookaburra opens in Downtown Jacksonville",
+     "url": "https://www.jaxdailyrecord.com/news/2026/dec/11/kookaburra-opens-in-downtown-jacksonville/",
+     "outlet": "Jacksonville Daily Record",
+     "date": "2026-12-11",
+     "note": "A new downtown opening adds life to the city center."
+    },
+    {
+     "headline": "Jacksonville launches permitting changes to speed approvals for businesses",
+     "url": "https://www.news4jax.com/news/local/2026/12/10/jacksonville-launches-permitting-changes-to-speed-approvals-for-businesses/",
+     "outlet": "News4JAX",
+     "date": "2026-12-10",
+     "note": "Faster approvals can help business owners open their doors sooner."
+    },
+    {
+     "headline": "Did you know buying a Jacksonville home could come with a surprise sidewalk bill? A new plan aims to change that",
+     "url": "https://www.news4jax.com/news/local/2026/12/11/did-you-know-buying-a-jacksonville-home-could-come-with-a-surprise-sidewalk-bill-a-new-plan-aims-to-change-that/",
+     "outlet": "News4JAX",
+     "date": "2026-12-11",
+     "note": "Homebuyers will want to know about this cost before they buy."
+    }
+   ],
+   "takeaway": "Learning new tools early, and knowing the costs before a big purchase, both pay off. If you run or plan to start a business, faster permits could help. Buying a home soon? Real estate coaching can help you spot details like this before closing."
+  },
+  {
+   "area": "jacksonville",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-20",
+   "intro": "Northeast Florida home prices dipped in November as affordability improved. A home builder bought land in North Jacksonville, and First Coast home sales slowed further.",
+   "stories": [
+    {
+     "headline": "Northeast Florida home prices fall in November as affordability improves",
+     "url": "https://www.news4jax.com/news/local/2026/12/14/northeast-florida-home-prices-fall-in-november-as-affordability-improves/",
+     "outlet": "News4JAX",
+     "date": "2026-12-14",
+     "note": "Better affordability can open the door for more buyers."
+    },
+    {
+     "headline": "D.R. Horton subsidiary purchases North Jacksonville land",
+     "url": "https://www.jaxdailyrecord.com/news/2026/dec/18/dr-horton-subsidiary-purchases-north-jacksonville-land/",
+     "outlet": "Jacksonville Daily Record",
+     "date": "2026-12-18",
+     "note": "New land purchases can point to future homes in the area."
+    },
+    {
+     "headline": "November sees further slowdown in home sales on First Coast",
+     "url": "https://www.bizjournals.com/jacksonville/news/2026/12/15/november-sees-further-slowdown-in-home-sales.html",
+     "outlet": "The Business Journals",
+     "date": "2026-12-15",
+     "note": "A slower sales pace can give buyers more time to decide."
+    }
+   ],
+   "takeaway": "For buyers, a cooler market can mean more choices and less pressure. For sellers, good preparation matters more when things slow down. If you are planning a move in the new year, real estate coaching can help you get ready."
   }
  ]
 }
