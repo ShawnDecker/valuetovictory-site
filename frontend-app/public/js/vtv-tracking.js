@@ -18,6 +18,10 @@
  *   X-VTV-Event-Id (and X-VTV-Consent once accepted) so browser + server events share one event id
  *   and Meta counts them once. Purchase uses the Stripe session id on both sides.
  *
+ * - Microsoft Clarity (heatmaps + session recordings, project "Value to Victory" on valuetovictory@):
+ *   same consent gate, Strict masking set in the Clarity project, never on data-pixel="off"
+ *   (member + report) pages, never for your own ?vtv_internal=1 browser.
+ *
  * An empty ID disables that tracker.
  */
 (function () {
@@ -26,6 +30,7 @@
 
   var CONFIG = {
     META_PIXEL_ID: '1853993735559855', // web pixel "Value to Victory" in portfolio Shawn E Decker (1377...232 was an app ID, never received events)
+    CLARITY_ID: 'zwoi38otl4',       // Microsoft Clarity project "Value to Victory" (all 3 sites)
     GA4_ID: 'G-MJ1SXZJ399',         // the one GA4 property; pages keep only a queue stub, GA loads here after consent
     TRACK_URL: location.host === 'assessment.valuetovictory.com' ? '/api/track' : '', // first-party attribution endpoint; only the assessment site has the API
     ASSESSMENT_HOST: 'assessment.valuetovictory.com'
@@ -33,7 +38,7 @@
   // <script src="/js/vtv-tracking.js" data-pixel="off"> = GA only (member + report pages never load the Meta Pixel).
   try {
     var self = document.currentScript;
-    if (self && self.getAttribute('data-pixel') === 'off') CONFIG.META_PIXEL_ID = '';
+    if (self && self.getAttribute('data-pixel') === 'off') { CONFIG.META_PIXEL_ID = ''; CONFIG.CLARITY_ID = ''; }
   } catch (e) {}
 
   var LS_ATTR = 'vtv_attribution';
@@ -109,6 +114,12 @@
       loadScript('https://connect.facebook.net/en_US/fbevents.js');
       window.fbq('init', CONFIG.META_PIXEL_ID);
       window.fbq('track', 'PageView');
+    }
+    // Clarity: not on member/report pages (data-pixel="off") and not for your own visits.
+    if (CONFIG.CLARITY_ID && !isInternal() && !window.clarity) {
+      window.clarity = function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+      loadScript('https://www.clarity.ms/tag/' + encodeURIComponent(CONFIG.CLARITY_ID));
+      window.clarity('consent'); // the visitor accepted cookies, or this would not run
     }
   }
   function consentState() { return ls(LS_CONSENT); }
