@@ -5,28 +5,28 @@ import { PAGES } from '@/lib/site-pages';
 const DOORS = [
   {
     href: PAGES.coaching,
-    img: '/brand/door-coaching.jpg', pos: 'object-[50%_30%]', tag: 'One on one with Shawn',
+    img: '/brand/door-coaching.jpg', alt: 'Coaching with Shawn Decker', pos: 'object-[50%_30%]', tag: 'One on one with Shawn',
     kicker: 'Coaching',
     title: 'Six Paths to Transformation',
     text: 'Life coaching and real estate consulting with Shawn. See the rates and book a free call.',
   },
   {
     href: PAGES.memberships,
-    img: '/brand/door-membership.jpg', pos: 'object-[50%_30%]', tag: 'VictoryPath · Value Builder · VIP',
+    img: '/brand/door-membership.jpg', alt: 'Value to Victory memberships', pos: 'object-[50%_30%]', tag: 'VictoryPath · Value Builder · VIP',
     kicker: 'Membership',
     title: 'Join the Value Revolution',
     text: 'VictoryPath, Value Builder and Victory VIP side by side, plus the member workbooks and free tools.',
   },
   {
     href: PAGES.business,
-    img: '/brand/door-business.jpg', pos: 'object-[50%_30%]', tag: 'Websites · AI · Video & Design',
+    img: '/brand/door-business.jpg', alt: 'Websites, AI and design services', pos: 'object-[50%_30%]', tag: 'Websites · AI · Video & Design',
     kicker: 'For Your Business',
     title: 'Websites, AI skills, video and social posts',
     text: 'Website design, practical AI for small business owners, video design help, and ready-made social posts.',
   },
   {
     href: PAGES.books,
-    img: '/brand/door-books.jpg', pos: 'object-center', tag: 'One free. One new.',
+    img: '/brand/door-books.jpg', alt: 'Books by Shawn Decker', pos: 'object-center', tag: 'One free. One new.',
     kicker: 'Books',
     title: 'Running From Miracles and The Lost Art of Value',
     text: "Shawn's two books: the free e-book, the audiobook, and the P.I.N.K. framework in full.",
@@ -56,7 +56,7 @@ const Doorways = () => (
           >
             {/* Photo thumbnail in the Newsletter card style: navy wash, gold frame line, label (Shawn 12-19). */}
             <div className="relative aspect-[16/10] overflow-hidden bg-[#0b1220]">
-              <img src={d.img} alt="" aria-hidden="true" loading="lazy" className={`absolute inset-0 w-full h-full object-cover ${d.pos} transition-transform duration-700 group-hover:scale-105`} />
+              <img src={d.img} alt={d.alt} aria-hidden="true" loading="lazy" className={`absolute inset-0 w-full h-full object-cover ${d.pos} transition-transform duration-700 group-hover:scale-105`} />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0b1220] via-[#0b1220]/40 to-transparent" />
               <div className="absolute inset-2 border border-[#c9952e]/50 pointer-events-none" />
               <div className="absolute left-4 right-4 bottom-3">

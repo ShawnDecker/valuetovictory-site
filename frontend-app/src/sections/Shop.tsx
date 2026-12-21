@@ -118,7 +118,7 @@ const Shop = () => {
                   return (
                     <button key={b.slug} type="button" role="checkbox" aria-checked={on} onClick={() => toggle(b.slug)} className={cardClass(on)}>
                       <div className="flex gap-4">
-                        <img src={b.img} alt="" className="w-20 h-28 object-cover rounded-md shadow flex-shrink-0" loading="lazy" />
+                        <img src={b.img} alt={`${p.name} cover`} className="w-20 h-28 object-cover rounded-md shadow flex-shrink-0" loading="lazy" />
                         <div className="flex-1 min-w-0">
                           <div className="flex items-start justify-between gap-2">
                             <p className="font-semibold text-black leading-snug">{p.name}</p>
@@ -146,7 +146,7 @@ const Shop = () => {
                   return (
                     <div key={slug} className={cardClass(on)}>
                       <button type="button" role="checkbox" aria-checked={on} onClick={() => toggle(slug)} className="w-full text-left">
-                        <img src={COACHING_THUMB[slug]} alt="" aria-hidden="true" loading="lazy" className={`w-full aspect-[16/9] object-cover rounded-lg mb-3 ${slug === 'life-coaching-60' ? 'object-[50%_15%]' : ''}`} />
+                        <img src={COACHING_THUMB[slug]} alt={r.name} aria-hidden="true" loading="lazy" className={`w-full aspect-[16/9] object-cover rounded-lg mb-3 ${slug === 'life-coaching-60' ? 'object-[50%_15%]' : ''}`} />
                         <div className="flex items-start justify-between gap-2">
                           <p className="font-semibold text-black leading-snug">{r.name}</p>
                           <Tick on={on} />
@@ -193,7 +193,7 @@ const Shop = () => {
                   return (
                     <button key={plan.monthly} type="button" role="radio" aria-checked={on} onClick={() => toggle(slug)} className={cardClass(on)}>
                       <div className="flex items-start justify-between gap-2">
-                        <img src={TIER_CREST[plan.monthly]} alt="" aria-hidden="true" width="56" height="56" loading="lazy" className="w-14 h-14 object-contain drop-shadow-md" />
+                        <img src={TIER_CREST[plan.monthly]} alt={`${p.name} crest`} aria-hidden="true" width="56" height="56" loading="lazy" className="w-14 h-14 object-contain drop-shadow-md" />
                         <Tick on={on} />
                       </div>
                       <p className="font-semibold text-black leading-snug mt-2">{p.name.replace(' membership', '')}</p>

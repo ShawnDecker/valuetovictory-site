@@ -27,9 +27,9 @@ const CoachingPrices = () => (
           <div key={`${r.name}-${r.minutes}`} className="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col">
             {r.name.startsWith('Real Estate') ? (
               // Needs Work vs Market-Ready house (Shawn 12-19).
-              <img src="/brand/real-estate-needs-work-market-ready.jpg" alt="" aria-hidden="true" width={1200} height={805} loading="lazy" className="w-full aspect-[3/2] object-cover object-center bg-[#1b1d22]" />
+              <img src="/brand/real-estate-needs-work-market-ready.jpg" alt="A house that needs work beside a market-ready house" aria-hidden="true" width={1200} height={805} loading="lazy" className="w-full aspect-[3/2] object-cover object-center bg-[#1b1d22]" />
             ) : (
-              <img src="/brand/shawn-seated-chair.jpg" alt="" aria-hidden="true" width={1000} height={1000} loading="lazy" className="w-full aspect-[3/2] object-cover object-[50%_35%] bg-black" />
+              <img src="/brand/shawn-seated-chair.jpg" alt="Shawn Decker seated in a chair" aria-hidden="true" width={1000} height={1000} loading="lazy" className="w-full aspect-[3/2] object-cover object-[50%_35%] bg-black" />
             )}
             <div className="p-7 border-t-[3px] border-t-[var(--burgundy)] flex-1 flex flex-col">
             <h3 className="text-xl font-bold text-black mb-1">{r.name}</h3>
