@@ -19,6 +19,7 @@ import StartBlock from './sections/StartBlock';
 import Doorways from './sections/Doorways';
 import BooksBar from './sections/BooksBar';
 import WelcomePopup from './sections/WelcomePopup';
+import RelatedArticles from './sections/RelatedArticles';
 import type { ReactElement } from 'react';
 import type { PageKey } from './lib/site-pages';
 
@@ -46,7 +47,12 @@ const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
       <Doorways />
     </>
   ),
-  books: () => <Book />,
+  books: () => (
+    <>
+      <Book />
+      <RelatedArticles page="books" />
+    </>
+  ),
   // Coaching first, membership smaller underneath (the reverse of /memberships). Shawn 12-19.
   coaching: () => (
     <>
@@ -55,6 +61,7 @@ const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
       <Services />
       <CoachingFAQ />
       <MembershipCompact />
+      <RelatedArticles page="coaching" />
     </>
   ),
   business: () => (
@@ -62,6 +69,7 @@ const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
       <AISkills />
       <WebsiteDesign />
       <VideoDesign />
+      <RelatedArticles page="business" />
     </>
   ),
   memberships: () => (
