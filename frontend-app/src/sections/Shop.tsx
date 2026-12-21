@@ -1,8 +1,8 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ArrowRight, Check, Lock, Minus, Plus, ShoppingCart } from 'lucide-react';
 import { COACHING_RATES, FIRST_SESSION_CODE } from '@/lib/coaching';
 import {
-  CATALOG, COACHING_SLUGS, MAX_SESSIONS, addToCart, cartCount, cartTotal, checkout, money, openCart,
+  CATALOG, COACHING_SLUGS, MAX_SESSIONS, addToCart, noteViewed, cartCount, cartTotal, checkout, money, openCart,
   removeFromCart, setQuantity, useCart,
 } from '@/lib/cart';
 
@@ -68,6 +68,7 @@ const cardClass = (on: boolean) =>
 
 const Shop = () => {
   const { lines } = useCart();
+  useEffect(() => { Object.keys(CATALOG).forEach(noteViewed); }, []);
   const [yearly, setYearly] = useState(() => lines.some((l) => l.slug.endsWith('-annual')));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
