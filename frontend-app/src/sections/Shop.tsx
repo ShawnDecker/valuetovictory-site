@@ -14,7 +14,7 @@ import {
 
 // Coaching card thumbnails (Shawn 12-21): photos already used on the site.
 const COACHING_THUMB: Record<string, string> = {
-  'life-coaching-60': '/brand/shawn-coaching-studio.jpg',
+  'life-coaching-60': '/brand/shawn-seated-chair.jpg',
   're-consulting-30': '/brand/real-estate-needs-work-market-ready.jpg',
   're-consulting-60': '/brand/door-business.jpg',
 };
@@ -145,7 +145,7 @@ const Shop = () => {
                   return (
                     <div key={slug} className={cardClass(on)}>
                       <button type="button" role="checkbox" aria-checked={on} onClick={() => toggle(slug)} className="w-full text-left">
-                        <img src={COACHING_THUMB[slug]} alt="" aria-hidden="true" loading="lazy" className="w-full aspect-[16/9] object-cover rounded-lg mb-3" />
+                        <img src={COACHING_THUMB[slug]} alt="" aria-hidden="true" loading="lazy" className={`w-full aspect-[16/9] object-cover rounded-lg mb-3 ${slug === 'life-coaching-60' ? 'object-[50%_15%]' : ''}`} />
                         <div className="flex items-start justify-between gap-2">
                           <p className="font-semibold text-black leading-snug">{r.name}</p>
                           <Tick on={on} />
