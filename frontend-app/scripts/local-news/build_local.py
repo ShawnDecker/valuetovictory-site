@@ -78,8 +78,22 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:26px 20px 40p
 """
 
 
+def fit(title, desc):
+    """Bing flags titles over 70 and descriptions over 160 characters: drop the brand
+    suffix from a long title, and clip a long description at a word boundary."""
+    suffix = " | Value to Victory"
+    if len(title) > 70 and title.endswith(suffix):
+        title = title[: -len(suffix)]
+    if len(title) > 70:
+        title = title.replace(" news recap: week of ", " news: week of ")
+    if len(desc) > 160:
+        desc = desc[:157].rsplit(" ", 1)[0].rstrip(",;:") + "\u2026"
+    return title, desc
+
+
 def page(title, desc, canon, body_hero, body_main, ld, g=None):
     g = g or GROUPS["va"]
+    title, desc = fit(title, desc)
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -165,7 +179,7 @@ GROUPS = {
         "footer": 'Value to Victory · Vinton, Virginia · <a href="/">valuetovictory.com</a> · <a href="/local/">Local news recaps</a> · <a href="/roanoke/">Roanoke Valley</a> · <a href="/city-news/">Big-city recaps</a>',
         "archive_intro": "Each recap links to the original stories, plus a short note on what it means for people running a business here.",
         "hub_title": "Weekly local news recaps for the Roanoke Valley | Value to Victory",
-        "hub_desc": "Weekly recaps of local news for Roanoke, Franklin County, Smith Mountain Lake, Bedford, Botetourt, Lynchburg, Forest and the New River Valley, Virginia, with links to every original story.",
+        "hub_desc": "Weekly local news recaps for Roanoke, Franklin County, Smith Mountain Lake, Bedford, Botetourt, Lynchburg and the New River Valley, with links to every story.",
         "hub_hero": """<p class="kicker">Roanoke Valley and beyond</p><h1>Local news, recapped every week</h1><p class="sub">The week's stories from around Roanoke, Franklin County, Bedford, Botetourt, Lynchburg and the New River Valley, in one place.</p>""",
         "hub_intro": "<p>Value to Victory is a Vinton, Virginia company. Every week we read what local outlets reported in the areas we serve and put the best of it in one short recap, with a link to every original story. Pick your area:</p>",
         "hub_who": """<h2>Who we are</h2>
@@ -178,7 +192,7 @@ GROUPS = {
         "footer": 'Value to Victory · <a href="/">valuetovictory.com</a> · <a href="/city-news/">Big-city weekly recaps</a> · <a href="/coaching">Life coaching</a> · <a href="/books">Books</a>',
         "archive_intro": "Each recap links to the original stories: AI and tech, small business and social media, books and authors, personal growth, and real estate.",
         "hub_title": "Weekly news recaps for the 10 largest US cities | Value to Victory",
-        "hub_desc": "Weekly recaps for New York, Los Angeles, Chicago, Houston, Phoenix, Philadelphia, San Antonio, San Diego, Dallas and Jacksonville: AI, small business, social media, books, personal growth and real estate.",
+        "hub_desc": "Weekly news recaps for the 10 largest US cities, New York to Jacksonville: AI, small business, social media, books, personal growth and real estate.",
         "hub_hero": """<p class="kicker">America's ten largest cities</p><h1>The week in AI, business, books and growth</h1><p class="sub">One short recap per city, every week, with a link to every original story.</p>""",
         "hub_intro": "<p>Every week we read what outlets reported in the ten largest US cities about AI and tech, small business and social media, books and authors, personal growth, and real estate, and put the best of it in one short recap. Pick your city:</p>",
         "hub_who": """<h2>Who we are</h2>
@@ -269,7 +283,7 @@ def build_group(gk, g, areas, posts, urls):
               "publisher": {"@type": "Organization", "name": "Value to Victory", "url": SITE + "/"}}
         (out / slug).mkdir(exist_ok=True)
         (out / slug / "index.html").write_text(
-            page(f"{a['name']} weekly news recap | Value to Victory", f"Weekly roundup of news for {a['name']} ({', '.join(a['places'][:4])}), with links to every original story.", canon, hero, mainb, ld, g),
+            page(f"{a['name']} weekly news recap | Value to Victory", (lambda d: d if len(d) <= 160 else f"Weekly roundup of news for {a['name']}, with links to every original story.")(f"Weekly roundup of news for {a['name']} ({', '.join(a['places'][:4])}), with links to every original story."), canon, hero, mainb, ld, g),
             encoding="utf-8")
         latest = plist[-1]["published"] if plist and plist[-1].get("published") else (plist[-1]["week_end"] if plist else "")
         group_urls.append((canon, latest, "weekly", "0.6"))

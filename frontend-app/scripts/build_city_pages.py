@@ -75,9 +75,9 @@ def page(c, others):
     s, city, st = c["slug"], c["city"], c["state"]
     cs = f"{city}, {st}"
     url = f"{SITE}/{s}/"
-    title = f"{city} {st} Life Coaching, AI for Small Business &amp; Social Media | Value to Victory"
+    title = f"{city} {st} Life Coaching, AI for Small Business &amp; Social Media"  # under 70 chars for Bing
     desc = (f"Online life and business coaching, AI integration and social media marketing for {cs} "
-            f"and {c['metro']}, from Value to Victory and Shawn E. Decker.")
+            f"and {c['metro']}, from Shawn E. Decker.")
     og_title = f"Value to Victory · {city}, {c['state_long']}"
     og_desc = f"Coaching, AI integration and social media marketing for {cs}, online by video."
     q = [

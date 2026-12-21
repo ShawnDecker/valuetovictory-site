@@ -76,11 +76,19 @@ const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
   shop: () => <Shop />,
 };
 
+// Pages whose first section opens with an h2: give them one h1 (screen readers + search engines; Bing flags a missing h1).
+const PAGE_H1: Partial<Record<PageKey, string>> = {
+  books: 'Books by Shawn E. Decker',
+  business: 'AI Skills, Websites and Video for Small Business',
+  memberships: 'Value to Victory Memberships',
+};
+
 function App({ page }: { page: PageKey }) {
   const Sections = PAGE_SECTIONS[page];
   return (
     <>
       <SiteLayout page={page}>
+        {PAGE_H1[page] && <h1 className="sr-only">{PAGE_H1[page]}</h1>}
         <Sections />
       </SiteLayout>
       {page === 'home' && <WelcomePopup />}
