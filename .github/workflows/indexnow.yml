@@ -1,0 +1,49 @@
+# After every successful Production deploy on Vercel, tell Bing (IndexNow) which pages changed.
+# Only pages in the live sitemap whose file changed in this deploy, or whose <lastmod> is today or
+# yesterday, are sent. Run it by hand from the Actions tab (dry run by default) to see what it would send.
+name: IndexNow
+
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Only print what would be sent
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha || github.sha }}
+          fetch-depth: 2
+
+      - name: Files changed in this deploy
+        run: |
+          git diff --name-only HEAD^ HEAD > changed.txt 2>/dev/null || : > changed.txt
+          echo "$(wc -l < changed.txt) file(s) changed"
+
+      - name: Let the production domain switch to the new deploy
+        if: github.event_name == 'deployment_status'
+        run: sleep 45
+
+      - name: Submit changed pages to IndexNow
+        run: >-
+          python3 .github/scripts/indexnow.py
+          --sitemap https://www.valuetovictory.com/sitemap.xml
+          --since-days 1
+          --changed-files changed.txt
+          --map 'frontend-app/public/=>/' --map 'frontend-app/prerender/=>/'
+          ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
