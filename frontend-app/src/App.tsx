@@ -3,6 +3,7 @@ import Hero from './sections/Hero';
 import About from './sections/About';
 import Book from './sections/Book';
 import Services from './sections/Services';
+import CoachingFAQ from './sections/CoachingFAQ';
 import CoachingPrices from './sections/CoachingPrices';
 import CoachingHero from './sections/CoachingHero';
 import MembershipCompact from './sections/MembershipCompact';
@@ -52,6 +53,7 @@ const PAGE_SECTIONS: Record<PageKey, () => ReactElement> = {
       <CoachingHero />
       <CoachingPrices />
       <Services />
+      <CoachingFAQ />
       <MembershipCompact />
     </>
   ),
