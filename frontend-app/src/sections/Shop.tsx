@@ -12,7 +12,7 @@ import {
 // cart as the Add to cart buttons on /books, /coaching and /memberships.
 
 
-// Sold on their own pages: the Command Center dashboard (commandcenter.valuetovictory.com, $97, own
+// Opened on their own pages (the free prompt kit is email-gated at /webinar-kit): the Command Center dashboard (commandcenter.valuetovictory.com, $97, own
 // license + download) and the White-Label AI Starter Kit (assessment site, $197, portal delivery).
 const DIGITAL_TOOLS = [
   { name: 'Command Center VTV', detail: 'Two-screen dashboard for Windows', price: 97, icon: '▦',
@@ -21,6 +21,9 @@ const DIGITAL_TOOLS = [
   { name: 'White-Label AI Starter Kit', detail: 'Sell AI services under your own name', price: 197, icon: '✦',
     blurb: '11 step-by-step files, setup prompts for every step and a setup skill to build websites, logos and short videos with AI and sell them under your own name.',
     href: 'https://assessment.valuetovictory.com/white-label?utm_source=valuetovictory&utm_medium=web&utm_campaign=shop' },
+  { name: 'Social Media AI Prompt Kit', detail: 'One webinar, eight posts', price: 0, icon: '◈',
+    blurb: 'Turn one recorded video into a week of content: reels, a feed post, quote cards, a carousel, a LinkedIn post and an email. Copy the prompts, paste your transcript.',
+    href: 'https://assessment.valuetovictory.com/webinar-kit?utm_source=valuetovictory&utm_medium=web&utm_campaign=shop' },
 ];
 
 const BOOKS = [
@@ -188,8 +191,8 @@ const Shop = () => {
 
             {/* 4. Digital tools: each has its own checkout, license and delivery, so they open their own page (Shawn 12-21). */}
             <div>
-              <h2 className="text-2xl font-bold text-black mb-1"><span className="text-[var(--gold-text)]">4.</span> Digital tools <span className="text-base font-normal text-[var(--text-body)]">(one-time purchase)</span></h2>
-              <p className="text-sm text-[var(--text-body)] mb-5">Each has its own checkout and download, so the button opens its page. All sales final.</p>
+              <h2 className="text-2xl font-bold text-black mb-1"><span className="text-[var(--gold-text)]">4.</span> Digital tools <span className="text-base font-normal text-[var(--text-body)]">(each opens its own page)</span></h2>
+              <p className="text-sm text-[var(--text-body)] mb-5">Paid tools have their own checkout and download (all sales final). The prompt kit is free with your name and email.</p>
               <div className="grid sm:grid-cols-2 gap-4">
                 {DIGITAL_TOOLS.map((t) => (
                   <a key={t.name} href={t.href} className="group rounded-2xl border-2 border-[var(--border-light)] bg-white p-5 flex flex-col hover:border-black hover:shadow-md transition-all">
@@ -202,8 +205,8 @@ const Shop = () => {
                     </div>
                     <p className="text-sm text-[var(--text-body)] mb-4 flex-1">{t.blurb}</p>
                     <div className="flex items-center justify-between">
-                      <p className="text-xl font-bold text-black">${t.price}<span className="text-sm font-normal text-[var(--text-body)]"> one time</span></p>
-                      <span className="inline-flex items-center gap-1 text-sm font-semibold text-[var(--burgundy)]">See it and buy <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" /></span>
+                      <p className="text-xl font-bold text-black">{t.price ? <>${t.price}<span className="text-sm font-normal text-[var(--text-body)]"> one time</span></> : <span className="text-[var(--gold-text)]">Free</span>}</p>
+                      <span className="inline-flex items-center gap-1 text-sm font-semibold text-[var(--burgundy)]">{t.price ? 'See it and buy' : 'Get it free'} <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" /></span>
                     </div>
                   </a>
                 ))}
