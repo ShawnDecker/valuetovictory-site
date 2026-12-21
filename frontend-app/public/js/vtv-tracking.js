@@ -16,7 +16,7 @@
 
   var CONFIG = {
     META_PIXEL_ID: '1853993735559855', // web pixel "Value to Victory" in portfolio Shawn E Decker (1377...232 was an app ID, never received events)
-    GA4_ID: 'G-TT6PYLPP31',         // same GA4 property the existing page tags already use
+    GA4_ID: 'G-MJ1SXZJ399',         // same GA4 property the existing page tags already use
     TRACK_URL: '',        // first-party attribution endpoint; '' = off (main site has no API)
     ASSESSMENT_HOST: 'assessment.valuetovictory.com'
   };
