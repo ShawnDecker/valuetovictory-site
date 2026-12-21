@@ -297,17 +297,26 @@ export const StartBanners = ({ page = 'page' }: { page?: string }) => {
 
         {/* Then the assessment: cream panel with the gauge and the T P I N K pillars, like the assessment hero. */}
         <div className="relative overflow-hidden rounded-2xl bg-[#faf7f1] border border-[var(--gold)]/50 shadow-[0_18px_40px_-28px_rgba(20,33,61,.6)] flex flex-row items-stretch">
-          <div className="hidden sm:flex flex-col items-center justify-center gap-1.5 bg-[radial-gradient(ellipse_at_50%_20%,#1d2b4a,#0b1220_80%)] border-r-2 border-[#c9952e] px-5 py-4">
-            <img src="/brand/assessment-gauge.svg" alt="" width={48} height={48} className="w-12 h-12 drop-shadow-xl" />
-            <div className="flex gap-1" aria-hidden="true">
-              {PILLAR_ROWS.map(([l]) => <span key={l} className="w-5 h-5 rounded text-[10px] font-bold flex items-center justify-center bg-white/10 text-[#e7c27a]">{l}</span>)}
+          <div className="hidden sm:flex flex-row items-center gap-3 bg-[radial-gradient(ellipse_at_30%_20%,#1d2b4a,#0b1220_80%)] border-r-2 border-[#c9952e] px-4 py-3" aria-hidden="true">
+            {/* Small copy of the assessment card's panel (Shawn 12-21): gauge plus the T P I N K score rows. */}
+            <img src="/brand/assessment-gauge.svg" alt="" width={44} height={44} className="w-11 h-11 drop-shadow-xl flex-shrink-0" />
+            <div className="w-36 flex flex-col gap-[3px]">
+              {PILLAR_ROWS.map(([l, name, v], k) => (
+                <div key={l} className={`rounded px-1.5 py-[2px] flex items-center gap-1.5 ${k === 0 ? 'bg-white' : 'bg-white/10'}`}>
+                  <span className={`text-[9px] font-bold w-2 ${k === 0 ? 'text-[var(--burgundy)]' : 'text-[#e7c27a]'}`}>{l}</span>
+                  <span className={`text-[8px] w-11 truncate ${k === 0 ? 'text-black' : 'text-white/80'}`}>{name}</span>
+                  <span className={`flex-1 h-1 rounded-full ${k === 0 ? 'bg-black/10' : 'bg-white/10'}`}>
+                    <span className="block h-full rounded-full bg-gradient-to-r from-[#8b5a2b] to-[#e7c27a]" style={{ width: `${v}%` }} />
+                  </span>
+                </div>
+              ))}
             </div>
           </div>
           <div className="flex-1 min-w-0 flex flex-row items-center gap-3 sm:gap-6 px-4 py-4 sm:px-6 lg:px-8 lg:py-5">
             <div className="min-w-0 flex-1">
               <div className="text-[10px] sm:text-[11px] font-semibold tracking-[0.22em] uppercase text-[#9a6b1f]">Free 5-minute assessment</div>
               <div className="text-[#14213d] font-extrabold text-lg sm:text-2xl leading-tight">What&rsquo;s your <span className="font-serif italic font-normal text-[#a07a2c]">Master Value</span> Score?</div>
-              <div className="hidden sm:block text-sm text-black/60 mt-1">25 questions across Time, People, Influence, Numbers and Knowledge. No credit card.</div>
+              <div className="hidden sm:block text-sm text-black/60 mt-1">25 questions, about 5 minutes. No credit card.</div>
             </div>
             <button onClick={() => go(VTV.join)} className="flex-shrink-0 inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3 rounded-xl bg-[var(--burgundy)] text-white text-sm sm:text-base font-semibold whitespace-nowrap shadow-[0_8px_24px_-12px_rgba(139,26,55,.8)] hover:opacity-90 transition group">
               <span className="sm:hidden">Start free</span><span className="hidden sm:inline">Take the Free Assessment</span>
