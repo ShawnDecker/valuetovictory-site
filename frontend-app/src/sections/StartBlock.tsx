@@ -61,7 +61,8 @@ const NewsletterThumb = () => (
       <span className="flex-1 h-px bg-gradient-to-r from-transparent to-[#d9a640]" /><span className="text-[#d9a640] text-[10px]">✦</span><span className="flex-1 h-px bg-gradient-to-l from-transparent to-[#d9a640]" />
     </div>
     <div className="font-serif italic text-sm sm:text-base text-[#f1dfb6]">Master Your Value</div>
-    <div className="absolute left-4 bottom-3 text-[10px] uppercase tracking-[0.16em] text-[var(--gold)] font-semibold">Free · every day</div>
+    {/* Phones: its own line under the tagline (in the corner it ran into "Master Your Value"). */}
+    <div className="mt-1 sm:mt-0 sm:absolute sm:left-4 sm:bottom-3 text-[9px] sm:text-[10px] uppercase tracking-[0.16em] text-[var(--gold)] font-semibold">Free · every day</div>
   </div>
 );
 
