@@ -258,7 +258,7 @@ def page(c, others):
 
   <footer>
     Value to Victory · Based in Vinton, Virginia · Serving {e(c['metro'])} online<br />
-    <a href="{SITE}/">valuetovictory.com</a>
+    <a href="{SITE}/">valuetovictory.com</a> · <a href="https://shawnedecker.com/">Shawn E. Decker</a>
   </footer>
 </body>
 </html>

@@ -19,7 +19,8 @@ const Footer = () => {
       { label: 'The Books', href: PAGES.books },
       { label: 'Free Assessment', href: VTV.assessment },
       { label: 'Free Newsletter', href: `${VTV.newsletter}?utm_source=valuetovictory&utm_medium=web&utm_campaign=site-footer&utm_content=footer_newsletter` },
-      { label: 'Links & Socials', href: '/links' }
+      { label: 'Links & Socials', href: '/links' },
+      { label: "Shawn's Author Site", href: 'https://shawnedecker.com/' }
     ],
     services: [
       { label: 'Life Coaching', href: PAGES.coaching },
