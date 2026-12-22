@@ -5,7 +5,8 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const PAGES = { home: 'dist/index.html', books: 'dist/books/index.html',
-  coaching: 'dist/coaching/index.html', business: 'dist/business/index.html', memberships: 'dist/memberships/index.html' };
+  coaching: 'dist/coaching/index.html', business: 'dist/business/index.html', memberships: 'dist/memberships/index.html',
+  shop: 'dist/shop/index.html' };
 const marker = '<div id="root"></div>';
 
 for (const [page, out] of Object.entries(PAGES)) {
