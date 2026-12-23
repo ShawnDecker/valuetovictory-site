@@ -197,7 +197,7 @@ GROUPS = {
         "hub_hero": """<p class="kicker">Roanoke Valley and beyond</p><h1>Local news, recapped every week</h1><p class="sub">The week's stories from around Roanoke, Franklin County, Bedford, Botetourt, Lynchburg and the New River Valley, in one place.</p>""",
         "hub_intro": "<p>Value to Victory is a Vinton, Virginia company. Every week we read what local outlets reported in the areas we serve and put the best of it in one short recap, with a link to every original story. Pick your area:</p>",
         "hub_who": """<h2>Who we are</h2>
-<p>Shawn E. Decker runs Value to Victory from Vinton: one-on-one <a href="/coaching">life coaching</a>, <a href="/business#ai-skills">AI tools</a> and <a href="/business#video-design">social media reels</a> for small businesses, and <a href="/books">books</a> on time, value and the choices that shape a life. See <a href="/roanoke/">what we do for the Roanoke Valley</a>, or read our <a href="/city-news/">weekly recaps for the ten largest US cities</a>.</p>""",
+<p>Shawn E. Decker runs Value to Victory from Vinton: one-on-one <a href="/coaching">life coaching</a>, <a href="/business#ai-skills">AI tools</a> and <a href="/business#video-design">social media reels</a> for small businesses, and <a href="/books">books</a> on time, value and the choices that shape a life. See <a href="/roanoke/">what we do for the Roanoke Valley</a>, or read our <a href="/city-news/">weekly recaps for 13 US cities</a>.</p>""",
         "hub_name": "Local news recaps",
     },
     "city": {
@@ -205,10 +205,10 @@ GROUPS = {
         "cta": cta_city, "geo": "",
         "footer": 'Value to Victory · <a href="/">valuetovictory.com</a> · <a href="/city-news/">Big-city weekly recaps</a> · <a href="/coaching">Life coaching</a> · <a href="/books">Books</a> · <a href="https://shawnedecker.com/">Shawn E. Decker</a>',
         "archive_intro": "Each recap links to the original stories: AI and tech, small business and social media, books and authors, personal growth, and real estate.",
-        "hub_title": "Weekly news recaps for the 10 largest US cities | Value to Victory",
-        "hub_desc": "Weekly news recaps for the 10 largest US cities, New York to Jacksonville: AI, small business, social media, books, personal growth and real estate.",
-        "hub_hero": """<p class="kicker">America's ten largest cities</p><h1>The week in AI, business, books and growth</h1><p class="sub">One short recap per city, every week, with a link to every original story.</p>""",
-        "hub_intro": "<p>Every week we read what outlets reported in the ten largest US cities about AI and tech, small business and social media, books and authors, personal growth, and real estate, and put the best of it in one short recap. Pick your city:</p>",
+        "hub_title": "Weekly news recaps for 13 US cities | Value to Victory",
+        "hub_desc": "Weekly news recaps for the 10 largest US cities plus Richmond, Charlotte and Raleigh: AI, small business, books, personal growth and real estate.",
+        "hub_hero": """<p class="kicker">America's ten largest cities, plus Richmond, Charlotte and Raleigh</p><h1>The week in AI, business, books and growth</h1><p class="sub">One short recap per city, every week, with a link to every original story.</p>""",
+        "hub_intro": "<p>Every week we read what outlets reported in the ten largest US cities, plus Richmond, Charlotte and Raleigh, about AI and tech, small business and social media, books and authors, personal growth, and real estate, and put the best of it in one short recap. Pick your city:</p>",
         "hub_who": """<h2>Who we are</h2>
 <p>Value to Victory is Shawn E. Decker's company. He works with people anywhere by video: one-on-one <a href="/coaching">life coaching</a>, <a href="/business#ai-skills">AI for your business</a>, <a href="/business#video-design">social media reels</a>, <a href="/coaching#coaching-prices">real estate coaching</a>, and his <a href="/books">books</a>.</p>""",
         "hub_name": "Big-city weekly recaps",
