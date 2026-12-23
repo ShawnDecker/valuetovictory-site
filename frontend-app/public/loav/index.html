@@ -316,28 +316,23 @@ main:focus{outline:none}
     <p style="max-width:56ch">No drip sequence, no daily email. Just a note when there is something new
       worth your time.</p>
 
-    <form action="https://formsubmit.co/danddappraisal+loav@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="LOAV LIST - new signup">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://valuetovictory.com/loav/thanks.html">
-      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-      <input type="hidden" name="Source" value="loav-december landing page">
+    <form id="loavList" novalidate>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 
       <div class="row">
         <div class="field">
           <label for="nm">First name</label>
-          <input id="nm" type="text" name="First name" required autocomplete="given-name">
+          <input id="nm" type="text" name="name" required autocomplete="given-name">
         </div>
         <div class="field">
           <label for="em">Email</label>
-          <input id="em" type="email" name="Email" required autocomplete="email">
+          <input id="em" type="email" name="email" required autocomplete="email">
         </div>
       </div>
 
       <div class="field">
         <label for="wh">What made you pick this up? (optional)</label>
-        <select id="wh" name="Interest">
+        <select id="wh" name="interest">
           <option value="Just want updates">Just want updates</option>
           <option value="I work in real estate or appraisal">I work in real estate or appraisal</option>
           <option value="I run a business">I run a business</option>
@@ -347,6 +342,8 @@ main:focus{outline:none}
       </div>
 
       <button class="btn" type="submit">Keep me posted</button>
+      <p id="loavErr" role="alert" style="display:none;color:#b3261e;font-weight:600"></p>
+      <noscript><p>To join the list, email <a href="mailto:hello@valuetovictory.com?subject=The%20Lost%20Art%20of%20Value%20list">hello@valuetovictory.com</a>.</p></noscript>
       <p class="fineprint">Rare emails. Unsubscribe in a click. Your address is not
         sold, rented, or added to anything else.</p>
     </form>
@@ -364,6 +361,42 @@ main:focus{outline:none}
   </div>
 </footer>
 
+<script>
+// The list saves to our own sign-up database (counted in the CEO report). If that fails, it goes to our inbox instead.
+(function () {
+  var form = document.getElementById('loavList'); if (!form) return;
+  var API = 'https://assessment.valuetovictory.com/api/giveaway-signup', FS = 'https://formsubmit.co/ajax/hello@valuetovictory.com';
+  var btn = form.querySelector('button'), err = document.getElementById('loavErr'), LABEL = btn.textContent;
+  var q; try { q = new URLSearchParams(location.search); } catch (e) { q = { get: function () { return null; } }; }
+  function show(m) { err.textContent = m; err.style.display = 'block'; btn.disabled = false; btn.textContent = LABEL; }
+  function done() { location.href = '/loav/thanks.html'; }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var el = form.elements, data = { source: 'loav-list', name: el['name'].value.trim(), email: el['email'].value.trim(), interest: el['interest'].value };
+    if (el['_honey'].value) return done();
+    if (!data.name) return show('Please enter your first name.');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(data.email)) return show('Please enter a valid email.');
+    data.utm_source = q.get('utm_source') || 'valuetovictory';
+    data.utm_medium = q.get('utm_medium') || 'web';
+    data.utm_campaign = q.get('utm_campaign') || 'loav-page';
+    data.utm_content = q.get('utm_content') || 'loav_list_form';
+    btn.disabled = true; btn.textContent = 'Saving...'; err.style.display = 'none';
+    fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+      .then(function (r) {
+        if (r.status === 400 || r.status === 429) return r.json().then(function (j) { show(j.error || 'Please check your name and email.'); return 'shown'; });
+        return r.ok ? r.json() : Promise.reject(new Error('server ' + r.status));
+      })
+      .then(function (res) { if (res === 'shown') return; if (!res || !res.ok) throw new Error('not saved'); done(); })
+      .catch(function () {
+        data._subject = '[SIGN-UP DID NOT GO THROUGH ON SITE] LOAV list - ' + data.name;
+        fetch(FS, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
+          .then(function (r) { return r.json(); })
+          .then(function (j) { if (String(j.success) === 'true') done(); else throw 0; })
+          .catch(function () { show('Sorry, that did not go through. Please try again in a minute.'); });
+      });
+  });
+})();
+</script>
 <script src="/js/inapp-escape.js" defer></script>
 </body>
 </html>
