@@ -246,6 +246,9 @@ def page(c, others):
     <h2>Areas we serve online</h2>
     <p class="areas">{" · ".join(e(a) for a in c['areas'])}. Coaching, AI and social media work are available online anywhere.</p>
 
+    <h2>{e(city)} news, recapped weekly</h2>
+    <p>Every week we round up what outlets reported about {e(city)} on AI, small business, books, personal growth and real estate, with a link to every original story: <a href="/city-news/{s}/">read the {e(city)} recaps</a>.</p>
+
     <h2>Common questions</h2>
     {faq_html}
 

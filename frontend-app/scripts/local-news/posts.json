@@ -152,6 +152,34 @@
     "Duval County"
    ],
    "group": "city"
+  },
+  "richmond": {
+   "name": "Richmond",
+   "blurb": "Richmond, Virginia, with Henrico and Chesterfield counties.",
+   "places": [
+    "Richmond",
+    "Henrico County",
+    "Chesterfield County"
+   ],
+   "group": "city"
+  },
+  "charlotte": {
+   "name": "Charlotte",
+   "blurb": "Charlotte, North Carolina, and Mecklenburg County.",
+   "places": [
+    "Charlotte",
+    "Mecklenburg County"
+   ],
+   "group": "city"
+  },
+  "raleigh": {
+   "name": "Raleigh",
+   "blurb": "Raleigh, North Carolina, and Wake County.",
+   "places": [
+    "Raleigh",
+    "Wake County"
+   ],
+   "group": "city"
   }
  },
  "posts": [
@@ -6633,6 +6661,156 @@
     }
    ],
    "takeaway": "A new year is close, and this week's stories are full of fresh starts: a wellness event, new jobs and a teen who wrote her own books. Pick one small habit you want to carry into January and start it this week."
+  },
+  {
+   "area": "richmond",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-23",
+   "intro": "Henrico is looking at AI for nonemergency calls and building reviews, and Richmond's apartment boom is standing out nationally. A yearbook-style look at local creatives and a big holiday dinner added some heart to the week.",
+   "stories": [
+    {
+     "headline": "Scoop: Henrico eyes AI for nonemergency calls, building reviews",
+     "url": "https://www.msn.com/en-us/news/other/scoop-henrico-eyes-ai-for-nonemergency-calls-building-reviews/ar-AA2jG5hj",
+     "outlet": "Axios",
+     "date": "2026-12-16",
+     "note": "Routine calls and paperwork are a common place to start with AI.",
+     "topic": "ai"
+    },
+    {
+     "headline": "Class of 2026: Richmond Chronicle captures Central Virginia’s creative community in yearbook format",
+     "url": "https://www.wric.com/community/positively-richmond/richmond-chronicle-yearbook-2026/",
+     "outlet": "WRIC ABC 8News",
+     "date": "2026-12-17",
+     "note": "",
+     "topic": "ai"
+    },
+    {
+     "headline": "Bridging RVA Prepares to Serve 3,000 People at Annual Christmas Day Dinner",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOEJIOGpLQkw4ekJmWUs0clgxcTFwOFZQVVFNWE9FYVg5Z2hzRTRZeFNna1FwWE81dzdieEgwVmNVQjRxZlBuZE1lMENPRDZJdFlwWTdpRUh5UjhJUGh4X2tzVkttS01qOWhWcU1zYmNGaGhSaDloT3d2eWZxaW54eXRGZFBqT0FsZEF6OWlVQmg3bXRjSUo0c3dZbEtMaGZqNm5kSFBJaHNWc2hqOFQzQnhUWF9tZjlHTFAyWXFQU1JVZw?oc=5",
+     "outlet": "WTVR.com",
+     "date": "2026-12-14",
+     "note": "",
+     "topic": "growth"
+    },
+    {
+     "headline": "Henrico EDA buys 100 acres across from Amazon for industrial development site",
+     "url": "https://richmondbizsense.com/2026/12/15/henrico-eda-buys-100-acres-across-from-amazon-for-industrial-development-site/",
+     "outlet": "Richmond BizSense",
+     "date": "2026-12-15",
+     "note": "",
+     "topic": "realestate"
+    },
+    {
+     "headline": "Richmond's apartment building boom is a national standout",
+     "url": "https://www.msn.com/en-us/news/other/richmonds-apartment-building-boom-is-a-national-standout/ar-AA2jAyza",
+     "outlet": "Axios",
+     "date": "2026-12-15",
+     "note": "",
+     "topic": "realestate"
+    }
+   ],
+   "takeaway": "If a county office can look at AI for routine calls, a small shop can too. Write down the three questions customers ask you most, then have an AI tool draft clear answers you can check and reuse."
+  },
+  {
+   "area": "charlotte",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-23",
+   "intro": "AI and growth led the conversation in Charlotte this week, from business leaders talking about the city's future to a local company taking on \"AI chaos.\" The library also shared its most checked-out book of the year.",
+   "stories": [
+    {
+     "headline": "What’s next for Charlotte? David Tepper, business leaders weigh AI, population growth and city’s future",
+     "url": "https://www.msn.com/en-us/money/economy/what-s-next-for-charlotte-david-tepper-business-leaders-weigh-ai-population-growth-and-city-s-future/ar-AA2jD1mY",
+     "outlet": "WBTV",
+     "date": "2026-12-16",
+     "note": "",
+     "topic": "ai"
+    },
+    {
+     "headline": "Charlotte’s Flowchestra Aims to Tackle “AI chaos” for Businesses",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGlCN090cGl1ZHZYa1JKemNMUFdKYnEyR0NzWkZnTVFaS2hVdU5PRFhIdEJYempYdUsxVkhDOTJhYllNREZQSUc2eFp0RjVtM1Rrck1CRDk5aXBzMnBrMmthb0tteU8yYkN6ck9Dc0IwTURtcEJEdWxGRDNaejRuSnRMSk1icGhaTVk1UmdZaERUenZUVmtyWmZ3?oc=5",
+     "outlet": "GrepBeat",
+     "date": "2026-12-15",
+     "note": "A good reminder to keep your own tools simple.",
+     "topic": "ai"
+    },
+    {
+     "headline": "Kathryn Stockett Novel Tops Charlotte Mecklenburg Library’s 2026 Checkout List",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjh2NFdTOGhGSVV5R2ZibVNWX0FtVE9oX3B4MWRpYVVDalhjcTRqV1dpTXVuTVVXc2hsMDJrZXd0bG9GZDlLNVA2TWlBMXZqTTEyX2pjOFNWNGhOcnBYeDZiWFdvd1RET0FLQ0U0VGVUaWNEWm5fM3c4UTJ6azlhZUUwUUFRY3lpUFNsZnBVS2xwMkNFZG5mYTdYa3IzV3pSbmNRcXRaZUJaOGM2dUtESg?oc=5",
+     "outlet": "Power 98 FM",
+     "date": "2026-12-15",
+     "note": "",
+     "topic": "books"
+    },
+    {
+     "headline": "Convenience-store chains battle for prime Charlotte real estate and customers' dollars",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1FZVXFxaDhMamxqdXhndGxFX28tcmN2WFBvLXJxTV80eGctTklmU284Z0ZrZjNBX1NOVmgzeTludnBUOUhTNW12QnhiMk1YZGRzcWxTbG9KZE8wXzl4cVdIM2lvc2lrRGoyckxNWG9rRXc2YjdoMzRvMktIaW9pNHhPWVVqYl9sS1l0bXVkLVBhTDdxdFBFYjVqN1NoNWpVaHlJQ2UzcVAwZw?oc=5",
+     "outlet": "The Business Journals",
+     "date": "2026-12-18",
+     "note": "",
+     "topic": "realestate"
+    },
+    {
+     "headline": "Esen and Republic Break Ground on 700 Central Avenue in Charlotte’s Plaza Midwood, Announce Full Project Team",
+     "url": "https://finance.yahoo.com/real-estate/articles/esen-republic-break-ground-700-031400621.html",
+     "outlet": "Yahoo Finance",
+     "date": "2026-12-18",
+     "note": "",
+     "topic": "realestate"
+    }
+   ],
+   "takeaway": "Too many AI tools can slow you down as much as too few. Pick the one you use most, learn it well for a month, and let the others go until you need them."
+  },
+  {
+   "area": "raleigh",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "published": "2026-12-23",
+   "intro": "Raleigh drew national attention for its food scene this week, while some small businesses faced uncertainty over the S-Line. New apartments, a warehouse sale and a diaper bank hub rounded out the news.",
+   "stories": [
+    {
+     "headline": "Raleigh small businesses face S-Line uncertainty",
+     "url": "https://www.yahoo.com/news/us/articles/raleigh-small-businesses-face-line-231957409.html",
+     "outlet": "ABC11 News",
+     "date": "2026-12-18",
+     "note": "",
+     "topic": "business"
+    },
+    {
+     "headline": "Where to Eat in Raleigh, North Carolina's Burgeoning Culinary Powerhouse",
+     "url": "https://www.msn.com/en-us/news/other/where-to-eat-in-raleigh-north-carolinas-burgeoning-culinary-powerhouse/ar-AA2jBWHv",
+     "outlet": "Condé Nast Traveler",
+     "date": "2026-12-15",
+     "note": "",
+     "topic": "business"
+    },
+    {
+     "headline": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh",
+     "url": "https://finance.yahoo.com/healthcare/articles/carolina-complete-health-partners-diaper-171800786.html",
+     "outlet": "Yahoo Finance",
+     "date": "2026-12-17",
+     "note": "",
+     "topic": "ai"
+    },
+    {
+     "headline": "Distributor buys $24.5M Raleigh warehouse in latest North Carolina expansion",
+     "url": "https://www.bizjournals.com/triangle/news/2026/12/15/cregger-company-buys-raleigh-warehouse-stout.html",
+     "outlet": "The Business Journals",
+     "date": "2026-12-15",
+     "note": "",
+     "topic": "realestate"
+    },
+    {
+     "headline": "Middleburg Closes Financing to Begin Construction of Mosby North Hills, 250 Luxury Apartment Homes in Raleigh, North Carolina",
+     "url": "https://finance.yahoo.com/real-estate/articles/middleburg-closes-financing-begin-construction-133500972.html",
+     "outlet": "Yahoo Finance",
+     "date": "2026-12-14",
+     "note": "",
+     "topic": "realestate"
+    }
+   ],
+   "takeaway": "When something outside your control may affect your business, tell customers early. A short post or email that says you are open, where to find you and how to order keeps people coming back."
   }
  ]
 }
