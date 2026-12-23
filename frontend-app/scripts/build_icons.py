@@ -228,7 +228,7 @@ def main():
             "Request a call  →", brand="vtv").save(ROOT / "og-assess-coaching-v2.jpg", quality=88, optimize=True, progressive=True)
     og_card([("Value to", False), ("Victory", True)], "Roanoke Valley, Virginia", "valuetovictory.com/roanoke",
             ladder=[("Coaching", "for those who want to excel"), ("AI Integration", "for your business"),
-                    ("Value Consulting", "real estate, from Vinton")], brand="vtv").save(
+                    ("Value Consulting", "real estate, from Goodview")], brand="vtv").save(
         ROOT / "og-roanoke-v2.jpg", quality=88, optimize=True, progressive=True)
     city_og_cards()
     (ROOT / "site.webmanifest").write_text("""{
