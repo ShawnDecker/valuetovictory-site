@@ -4,6 +4,11 @@
   "installCommand": "npm install",
   "redirects": [
     {
+      "source": "/shawnedecker",
+      "destination": "https://shawnedecker.com/",
+      "permanent": true
+    },
+    {
       "source": "/newsletter",
       "destination": "https://assessment.valuetovictory.com/daily?utm_source=valuetovictory&utm_medium=short-link&utm_campaign=newsletter"
     },
