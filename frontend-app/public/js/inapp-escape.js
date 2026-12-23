@@ -36,11 +36,9 @@
   for (var i = 0; i < apps.length; i++) if (apps[i][1].test(ua)) { app = apps[i][0]; break; }
   // Testing hook: ?iab=instagram forces the in-app experience in a normal browser.
   var params; try { params = new URLSearchParams(location.search); } catch (e) { params = null; }
-  var forced = params && params.get('iab');
-  if (forced) {
-    app = forced;
-    for (var j = 0; j < apps.length; j++) if (apps[j][0].toLowerCase() === forced.toLowerCase()) app = apps[j][0];
-  }
+  // Only the app names above count: the value comes from the URL and is written into the banner's HTML.
+  var iab = ((params && params.get('iab')) || '').toLowerCase(), forced = false;
+  for (var j = 0; j < apps.length; j++) if (apps[j][0].toLowerCase() === iab) { app = apps[j][0]; forced = true; }
   if (!app) return;
   if (params && params.get('ib') === '1' && !forced) return; // already escaped once
 
