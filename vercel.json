@@ -15,6 +15,11 @@
       "permanent": true
     },
     {
+      "source": "/shawnedecker",
+      "destination": "https://shawnedecker.com/",
+      "permanent": true
+    },
+    {
       "source": "/go/alignable",
       "destination": "/roanoke/?utm_source=alignable&utm_medium=directory&utm_campaign=listings"
     },
