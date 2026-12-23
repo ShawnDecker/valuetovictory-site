@@ -1,4 +1,4 @@
-"""Snapshot every rendered page (home, about, books, coaching, business, memberships) so search engines and AI crawlers can read it.
+"""Snapshot every rendered page (home, about, books, coaching, business, memberships, shop) so search engines and AI crawlers can read it.
 
 AI crawlers (GPTBot, ClaudeBot, PerplexityBot) do not run JavaScript, so the
 React homepage looked empty to them (~1,100 characters). This script renders the
@@ -79,7 +79,8 @@ class Text(HTMLParser):
 
 
 PAGES = [("home", ""), ("books", "books/"), ("coaching", "coaching/"),
-         ("business", "business/"), ("memberships", "memberships/")]
+         ("business", "business/"), ("memberships", "memberships/"),
+         ("shop", "shop/")]
 
 
 def visible_text(inner):
