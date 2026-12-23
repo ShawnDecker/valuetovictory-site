@@ -190,14 +190,14 @@ GROUPS = {
     "va": {
         "base": "local", "crumb": "Local news", "kicker": "Weekly local recap", "take": "What it means for local business",
         "cta": cta, "geo": '<meta name="geo.region" content="US-VA" />\n',
-        "footer": 'Value to Victory · Vinton, Virginia · <a href="/">valuetovictory.com</a> · <a href="/local/">Local news recaps</a> · <a href="/roanoke/">Roanoke Valley</a> · <a href="/city-news/">Big-city recaps</a> · <a href="https://shawnedecker.com/">Shawn E. Decker</a>',
+        "footer": 'Value to Victory · Goodview, Virginia · <a href="/">valuetovictory.com</a> · <a href="/local/">Local news recaps</a> · <a href="/roanoke/">Roanoke Valley</a> · <a href="/city-news/">Big-city recaps</a> · <a href="https://shawnedecker.com/">Shawn E. Decker</a>',
         "archive_intro": "Each recap links to the original stories, plus a short note on what it means for people running a business here.",
         "hub_title": "Weekly local news recaps for the Roanoke Valley | Value to Victory",
         "hub_desc": "Weekly local news recaps for Roanoke, Franklin County, Smith Mountain Lake, Bedford, Botetourt, Lynchburg and the New River Valley, with links to every story.",
         "hub_hero": """<p class="kicker">Roanoke Valley and beyond</p><h1>Local news, recapped every week</h1><p class="sub">The week's stories from around Roanoke, Franklin County, Bedford, Botetourt, Lynchburg and the New River Valley, in one place.</p>""",
-        "hub_intro": "<p>Value to Victory is a Vinton, Virginia company. Every week we read what local outlets reported in the areas we serve and put the best of it in one short recap, with a link to every original story. Pick your area:</p>",
+        "hub_intro": "<p>Value to Victory is a Goodview, Virginia company. Every week we read what local outlets reported in the areas we serve and put the best of it in one short recap, with a link to every original story. Pick your area:</p>",
         "hub_who": """<h2>Who we are</h2>
-<p>Shawn E. Decker runs Value to Victory from Vinton: one-on-one <a href="/coaching">life coaching</a>, <a href="/business#ai-skills">AI tools</a> and <a href="/business#video-design">social media reels</a> for small businesses, and <a href="/books">books</a> on time, value and the choices that shape a life. See <a href="/roanoke/">what we do for the Roanoke Valley</a>, or read our <a href="/city-news/">weekly recaps for 13 US cities</a>.</p>""",
+<p>Shawn E. Decker runs Value to Victory from Goodview: one-on-one <a href="/coaching">life coaching</a>, <a href="/business#ai-skills">AI tools</a> and <a href="/business#video-design">social media reels</a> for small businesses, and <a href="/books">books</a> on time, value and the choices that shape a life. See <a href="/roanoke/">what we do for the Roanoke Valley</a>, or read our <a href="/city-news/">weekly recaps for 13 US cities</a>.</p>""",
         "hub_name": "Local news recaps",
     },
     "city": {

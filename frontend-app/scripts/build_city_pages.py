@@ -4,7 +4,7 @@ Run:  python scripts/build_city_pages.py   (from frontend-app/)   -> writes publ
 Edit the CITIES data or the TEMPLATE here, never the generated HTML.
 
 Rules baked in:
-- Honest: Value to Victory is based in Vinton, VA. These cities are served ONLINE (video), with
+- Honest: Value to Victory is based in Goodview, VA. These cities are served ONLINE (video), with
   in-person speaking/workshops by arrangement. No local address, no fake office, no LocalBusiness in the city.
 - Real estate value consulting is NOT offered here (it is Roanoke Valley only); appraisal is not pitched.
 - Every outbound CTA carries UTM: utm_campaign=city-page, utm_content=<slug>_<cta>.
@@ -26,7 +26,7 @@ CITIES = [
                   "Midlothian", "Mechanicsville", "Ashland", "Petersburg"],
         "intro": ("Richmond is a city of small businesses, state agencies, hospitals and universities, and a lot of "
                   "people working hard without a clear picture of where their time and money actually go. "
-                  "Value to Victory works with Richmond-area people and owners online, from Vinton, Virginia, "
+                  "Value to Victory works with Richmond-area people and owners online, from Goodview, Virginia, "
                   "about three hours down the road."),
         "why": ("Same state, same Virginia business climate. Shawn has spent 24 years in Virginia real estate "
                 "as a Certified Residential Appraiser and built his businesses here, so the advice comes from "
@@ -42,7 +42,7 @@ CITIES = [
                   "Concord", "Gastonia", "Ballantyne"],
         "intro": ("Charlotte grows fast, and fast growth means busy owners, crowded calendars and more competition "
                   "for attention online. Value to Victory helps Charlotte-area people and small businesses get "
-                  "their time back and show up better on social media, working online from Vinton, Virginia."),
+                  "their time back and show up better on social media, working online from Goodview, Virginia."),
         "why": ("You get one person who coaches, builds the AI tools and makes the reels, not three vendors. "
                 "Shawn is a Navy veteran, author and business owner who uses every tool he recommends in his own companies."),
         "faq_local": ("Do you work with Charlotte businesses even though you're in Virginia?",
@@ -56,7 +56,7 @@ CITIES = [
                   "Holly Springs", "Chapel Hill"],
         "intro": ("The Triangle is full of people who are good at their jobs and still feel stretched thin, and small "
                   "businesses competing with well-funded startups for the same attention. Value to Victory works "
-                  "with Raleigh, Durham and Cary people and owners online, from Vinton, Virginia."),
+                  "with Raleigh, Durham and Cary people and owners online, from Goodview, Virginia."),
         "why": ("No tech jargon and no long contracts. Shawn starts with a free 5-minute assessment, shows you the "
                 "one area costing you the most, and builds from there, whether that's coaching, AI or social media."),
         "faq_local": ("Can you help a Raleigh or Durham small business set up AI?",
@@ -196,7 +196,7 @@ def page(c, others):
     <img class="face" src="/brand/shawn-links-headshot-real-a.jpg" alt="Shawn E. Decker, founder of Value to Victory" width="132" height="132" />
     <h1>Coaching, AI and social media marketing for {e(city)}</h1>
     <p class="sub">Shawn E. Decker helps {e(city)} people and businesses put the right value on their time, money and work.</p>
-    <p class="where">Serving {e(c['metro'])} online by video · Based in Vinton, Virginia</p>
+    <p class="where">Serving {e(c['metro'])} online by video · Based in Goodview, Virginia</p>
   </header>
 
   <main>
@@ -256,11 +256,11 @@ def page(c, others):
       <a class="btn" href="{utm(ASSESS + '/', s, 'assessment_bottom')}">Start with the free assessment</a>
       <a class="btn ghost" href="{utm(ASSESS + '/consult', s, 'consult_bottom')}">Book a call</a>
     </p>
-    <p class="areas" style="margin-top:28px">Also serving online: {other_links} · Local to Vinton: <a href="/roanoke/">Roanoke Valley, VA</a></p>
+    <p class="areas" style="margin-top:28px">Also serving online: {other_links} · Local to Goodview: <a href="/roanoke/">Roanoke Valley, VA</a></p>
   </main>
 
   <footer>
-    Value to Victory · Based in Vinton, Virginia · Serving {e(c['metro'])} online<br />
+    Value to Victory · Based in Goodview, Virginia · Serving {e(c['metro'])} online<br />
     <a href="{SITE}/">valuetovictory.com</a> · <a href="https://shawnedecker.com/">Shawn E. Decker</a>
   </footer>
 </body>
