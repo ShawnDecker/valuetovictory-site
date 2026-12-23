@@ -4,14 +4,14 @@
   "installCommand": "cd frontend-app && npm install",
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.valuetovictory.com"
         }
       ],
-      "destination": "https://valuetovictory.com/:path*",
+      "destination": "https://valuetovictory.com/$1",
       "permanent": true
     },
     {
