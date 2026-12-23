@@ -14,14 +14,14 @@ const CoachingHero = () => (
     <div className="section-container relative z-10 grid lg:grid-cols-2 gap-10 items-center py-14 lg:py-20">
       <div>
         <div className="inline-flex items-center gap-2 mb-5">
-          <div className="w-8 h-[2px] bg-[var(--gold)]" />
-          <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold)]">Coaching with Shawn</span>
+          <div className="w-8 h-[2px] shrink-0 bg-[var(--gold)]" />
+          <span className="text-sm font-semibold uppercase tracking-wider text-[var(--gold)]">Life coaching in Roanoke, Smith Mountain Lake and online</span>
         </div>
         <h1 id="coaching-hero-title" className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-5">
           One hour can change <span className="text-[var(--gold-text)]">what you do next.</span>
         </h1>
         <p className="text-lg text-white/75 mb-7 max-w-xl">
-          Life coaching and real estate consulting, one on one with Shawn E. Decker. Bring the decision you are stuck on and leave with a plan.
+          Life coaching and real estate consulting, one on one with Shawn E. Decker. Bring the decision you are stuck on and leave with a plan. Coaching for individuals, couples and business owners, with a faith-based option if you want it.
         </p>
         <ul className="space-y-2 mb-8 text-white/80">
           {[`Sessions from $${lowest}`, `Your first session is ${Math.round(FIRST_SESSION_DISCOUNT * 100)}% off`, `Not sure yet? A free ${COACHING_LINKS.freeCallMinutes}-minute call`].map((t) => (
