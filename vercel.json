@@ -4,6 +4,11 @@
   "installCommand": "cd frontend-app && npm install",
   "redirects": [
     {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/newsletter",
       "destination": "https://assessment.valuetovictory.com/daily?utm_source=valuetovictory&utm_medium=short-link&utm_campaign=newsletter"
     },

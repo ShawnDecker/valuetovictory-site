@@ -91,6 +91,20 @@ def fit(title, desc):
     return title, desc
 
 
+def area_desc(a):
+    """Area hub description, 120-160 characters (Bing flags short ones): name the most
+    places that fit, then pad with a closing line if it still runs short."""
+    places = [x for x in a["places"] if x != a["name"]]
+    for n in range(len(places), -1, -1):
+        where = f" ({', '.join(places[:n])})" if n else ""
+        d = f"Weekly news recap for {a['name']}{where}: the top local stories of the week in one place, with links to every original story."
+        if len(d) <= 160:
+            break
+    if len(d) < 120:
+        d = d.replace("of the week in one place", "of the week, from city hall to small business, in one place")
+    return d
+
+
 def page(title, desc, canon, body_hero, body_main, ld, g=None):
     g = g or GROUPS["va"]
     title, desc = fit(title, desc)
@@ -283,7 +297,7 @@ def build_group(gk, g, areas, posts, urls):
               "publisher": {"@type": "Organization", "name": "Value to Victory", "url": SITE + "/"}}
         (out / slug).mkdir(exist_ok=True)
         (out / slug / "index.html").write_text(
-            page(f"{a['name']} weekly news recap | Value to Victory", (lambda d: d if len(d) <= 160 else f"Weekly roundup of news for {a['name']}, with links to every original story.")(f"Weekly roundup of news for {a['name']} ({', '.join(a['places'][:4])}), with links to every original story."), canon, hero, mainb, ld, g),
+            page(f"{a['name']} weekly news recap | Value to Victory", area_desc(a), canon, hero, mainb, ld, g),
             encoding="utf-8")
         latest = plist[-1]["published"] if plist and plist[-1].get("published") else (plist[-1]["week_end"] if plist else "")
         group_urls.append((canon, latest, "weekly", "0.6"))
