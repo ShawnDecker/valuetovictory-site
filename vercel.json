@@ -15,6 +15,74 @@
       "permanent": true
     },
     {
+      "source": "/go/alignable",
+      "destination": "/roanoke/?utm_source=alignable&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/merchantcircle",
+      "destination": "/roanoke/?utm_source=merchantcircle&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/hotfrog",
+      "destination": "/roanoke/?utm_source=hotfrog&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/nextdoor",
+      "destination": "/roanoke/?utm_source=nextdoor&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/yelp",
+      "destination": "/roanoke/?utm_source=yelp&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/ezlocal",
+      "destination": "/roanoke/?utm_source=ezlocal&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/cylex",
+      "destination": "/roanoke/?utm_source=cylex&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/citysquares",
+      "destination": "/roanoke/?utm_source=citysquares&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/opendi",
+      "destination": "/roanoke/?utm_source=opendi&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/brownbook",
+      "destination": "/roanoke/?utm_source=brownbook&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/bing",
+      "destination": "/roanoke/?utm_source=bing&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/apple",
+      "destination": "/roanoke/?utm_source=apple&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/google",
+      "destination": "/roanoke/?utm_source=google&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/veteranownedbusiness",
+      "destination": "/roanoke/?utm_source=veteranownedbusiness&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/speakerhub",
+      "destination": "/?utm_source=speakerhub&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/gigsalad",
+      "destination": "/?utm_source=gigsalad&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "source": "/go/noomii",
+      "destination": "/?utm_source=noomii&utm_medium=directory&utm_campaign=listings"
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true

@@ -61,6 +61,9 @@
   function isInternal() { return ls(LS_INTERNAL) === '1'; }
 
   // ---------- first-touch attribution ----------
+  // Address the visitor landed on, kept before the directory tags are cleaned out of the
+  // address bar, so GA still reads the source when it loads after cookie consent.
+  var LANDING_URL = location.href;
   function captureAttribution() {
     var p;
     try { p = new URLSearchParams(location.search); } catch (e) { return; }
@@ -108,7 +111,9 @@
     if (CONFIG.GA4_ID && !gaOnPage) {
       loadScript('https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(CONFIG.GA4_ID));
       window.gtag('js', new Date());
-      window.gtag('config', CONFIG.GA4_ID, isInternal() ? { traffic_type: 'internal' } : {});
+      var gaConfig = isInternal() ? { traffic_type: 'internal' } : {};
+      if (LANDING_URL !== location.href) gaConfig.page_location = LANDING_URL;
+      window.gtag('config', CONFIG.GA4_ID, gaConfig);
     }
     if (CONFIG.META_PIXEL_ID) {
       loadScript('https://connect.facebook.net/en_US/fbevents.js');
@@ -385,6 +390,16 @@
 
   captureAttribution();
   decorateLinks();
+  // Directory listings arrive through /go/<directory> with utm_medium=directory. Once the
+  // source is stored above, drop the tags from the address bar so visitors see a clean link.
+  try {
+    var sp = new URLSearchParams(location.search);
+    if (sp.get('utm_medium') === 'directory' && window.history && history.replaceState) {
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) { sp.delete(k); });
+      var rest = sp.toString();
+      history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+    }
+  } catch (e) {}
   var c = consentState();
   if (c === 'accepted') {
     loadTrackers();
