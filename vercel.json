@@ -1,4 +1,27 @@
 {
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self' https://valuetovictory.com https://www.valuetovictory.com https://assessment.valuetovictory.com https://shawnedecker.com https://www.shawnedecker.com"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(self \"https://assessment.valuetovictory.com\"), geolocation=(self \"https://assessment.valuetovictory.com\")"
+        }
+      ]
+    }
+  ],
   "buildCommand": "cd frontend-app && npm run build",
   "outputDirectory": "frontend-app/dist",
   "installCommand": "cd frontend-app && npm install",
